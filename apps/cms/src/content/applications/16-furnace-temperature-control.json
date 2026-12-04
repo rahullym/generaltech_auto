@@ -24,7 +24,7 @@
       "actions": [
         {
           "label": "Book a free furnace assessment",
-          "url": "tel:+97165436933",
+          "url": "tel:+971501082323",
           "appearance": "primary"
         },
         {
@@ -549,8 +549,8 @@
       "body": "Thermocouple verification, a temperature uniformity survey of the working volume, and a tuning and recording plan based on the results.",
       "actions": [
         {
-          "label": "Call +971 6 543 6933",
-          "url": "tel:+97165436933",
+          "label": "Call +971 50 108 2323",
+          "url": "tel:+971501082323",
           "appearance": "primary"
         },
         {

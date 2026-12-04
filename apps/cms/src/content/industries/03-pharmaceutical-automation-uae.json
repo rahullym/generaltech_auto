@@ -18,7 +18,7 @@
       "actions": [
         {
           "label": "Book a site assessment",
-          "url": "tel:+97165436933",
+          "url": "tel:+971501082323",
           "appearance": "primary"
         },
         {
@@ -287,8 +287,8 @@
       "body": "Tell us about your plant, your products and the problem you need solved. Our team will arrange a survey and return a clear, documented scope for your pharmaceutical automation UAE project.",
       "actions": [
         {
-          "label": "Call: +971 6 543 6933",
-          "url": "tel:+97165436933",
+          "label": "Call: +971 50 108 2323",
+          "url": "tel:+971501082323",
           "appearance": "primary"
         },
         {

@@ -24,7 +24,7 @@
       "actions": [
         {
           "label": "Book a free flow survey",
-          "url": "tel:+97165436933",
+          "url": "tel:+971501082323",
           "appearance": "primary"
         },
         {
@@ -634,8 +634,8 @@
       "body": "A flow and exception survey, a zoning and control design, and a cut-over plan that keeps you despatching throughout.",
       "actions": [
         {
-          "label": "Call +971 6 543 6933",
-          "url": "tel:+97165436933",
+          "label": "Call +971 50 108 2323",
+          "url": "tel:+971501082323",
           "appearance": "primary"
         },
         {

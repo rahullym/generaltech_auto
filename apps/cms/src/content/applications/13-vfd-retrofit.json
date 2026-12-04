@@ -24,7 +24,7 @@
       "actions": [
         {
           "label": "Book a free duty survey",
-          "url": "tel:+97165436933",
+          "url": "tel:+971501082323",
           "appearance": "primary"
         },
         {
@@ -568,8 +568,8 @@
       "body": "A duty survey with logged power, flow and pressure, and an honest answer about whether a drive is worth fitting.",
       "actions": [
         {
-          "label": "Call +971 6 543 6933",
-          "url": "tel:+97165436933",
+          "label": "Call +971 50 108 2323",
+          "url": "tel:+971501082323",
           "appearance": "primary"
         },
         {
