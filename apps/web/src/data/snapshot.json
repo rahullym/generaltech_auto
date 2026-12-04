@@ -72857,6 +72857,1231 @@
         "updatedAt": "2026-12-04T12:30:44.480Z",
         "createdAt": "2026-12-04T12:30:44.475Z",
         "_status": "published"
+      },
+      {
+        "id": 24,
+        "title": "Industrial Repair Services in UAE",
+        "slug": "industrial-repair-services-uae",
+        "kind": "service",
+        "layout": [
+          {
+            "id": "6ac76b7f3e641e9db4df5e24",
+            "variant": "centered",
+            "eyebrow": "Services",
+            "heading": "Industrial Repair Services *in UAE*",
+            "subheading": "Industrial Repair Services in UAE for VFDs, servo drives, PLCs and CNC electronics. Serving Dubai, Sharjah & Abu Dhabi. Get a quote.",
+            "image": {
+              "id": 77,
+              "alt": "Technician soldering a component onto an industrial drive control board",
+              "caption": null,
+              "updatedAt": "2026-08-19T02:29:24.990Z",
+              "createdAt": "2026-08-19T02:29:24.990Z",
+              "url": "https://qnxwmdpf5xvk7vjy.public.blob.vercel-storage.com/board-repair.jpg",
+              "thumbnailURL": "https://www.generaltechautomation.ae/api/media/file/board-repair-400x266.jpg",
+              "filename": "board-repair.jpg",
+              "mimeType": "image/jpeg",
+              "filesize": 97690,
+              "width": 1000,
+              "height": 666,
+              "focalX": 50,
+              "focalY": 50,
+              "sizes": {
+                "thumbnail": {
+                  "url": "https://qnxwmdpf5xvk7vjy.public.blob.vercel-storage.com/board-repair-400x266.jpg",
+                  "width": 400,
+                  "height": 266,
+                  "mimeType": "image/jpeg",
+                  "filesize": 24054,
+                  "filename": "board-repair-400x266.jpg"
+                },
+                "card": {
+                  "url": "https://qnxwmdpf5xvk7vjy.public.blob.vercel-storage.com/board-repair-768x511.jpg",
+                  "width": 768,
+                  "height": 511,
+                  "mimeType": "image/jpeg",
+                  "filesize": 62494,
+                  "filename": "board-repair-768x511.jpg"
+                },
+                "wide": {
+                  "url": null,
+                  "width": null,
+                  "height": null,
+                  "mimeType": null,
+                  "filesize": null,
+                  "filename": null
+                }
+              }
+            },
+            "blockName": null,
+            "images": [],
+            "marqueeLogos": [],
+            "actions": [
+              {
+                "id": "6ac76b7f3e641e9db4df5e22",
+                "link": {
+                  "type": "custom",
+                  "label": "Arrange an assessment",
+                  "url": "tel:+971501082323",
+                  "newTab": null,
+                  "appearance": "primary"
+                }
+              },
+              {
+                "id": "6ac76b7f3e641e9db4df5e23",
+                "link": {
+                  "type": "custom",
+                  "label": "Email mathews@generaltechuae.com",
+                  "url": "mailto:mathews@generaltechuae.com",
+                  "newTab": null,
+                  "appearance": "secondary"
+                }
+              }
+            ],
+            "blockType": "hero"
+          },
+          {
+            "id": "6ac76b7f3e641e9db4df5e26",
+            "layout": "editorial",
+            "width": "prose",
+            "eyebrow": null,
+            "heading": null,
+            "numbered": false,
+            "mediaPosition": "left",
+            "lede": true,
+            "collapsible": false,
+            "content": {
+              "root": {
+                "type": "root",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Industrial Repair Services in UAE cover the drives, controllers, and electronic systems that keep production lines and process plants running, repaired by technicians who work on this equipment every day rather than treating it as a side specialty. General Tech Automation diagnoses and repairs industrial electronics across Dubai, Sharjah, Abu Dhabi, and the wider UAE, backed by warranty on completed repairs.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  },
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Clients requesting industrial electronics repair Sharjah and industrial electronics repair Abu Dhabi services receive the same diagnostic standard and warranty terms as our Dubai clients, with our Sharjah-based repair facility positioned to serve the northern emirates without the delays of relying on a distant regional office.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  }
+                ],
+                "direction": "ltr"
+              }
+            },
+            "blockName": null,
+            "media": [
+              {
+                "id": "6ac76b7f3e641e9db4df5e25",
+                "image": {
+                  "id": 3,
+                  "alt": "Industrial plant floor with automated production line",
+                  "caption": null,
+                  "updatedAt": "2026-08-19T01:56:42.219Z",
+                  "createdAt": "2026-08-19T01:56:42.219Z",
+                  "url": "https://qnxwmdpf5xvk7vjy.public.blob.vercel-storage.com/industrial-slider.jpg",
+                  "thumbnailURL": "https://www.generaltechautomation.ae/api/media/file/industrial-slider-400x300.jpg",
+                  "filename": "industrial-slider.jpg",
+                  "mimeType": "image/jpeg",
+                  "filesize": 110950,
+                  "width": 1500,
+                  "height": 839,
+                  "focalX": 50,
+                  "focalY": 50,
+                  "sizes": {
+                    "thumbnail": {
+                      "url": "https://qnxwmdpf5xvk7vjy.public.blob.vercel-storage.com/industrial-slider-400x300.jpg",
+                      "width": 400,
+                      "height": 300,
+                      "mimeType": "image/jpeg",
+                      "filesize": 30055,
+                      "filename": "industrial-slider-400x300.jpg"
+                    },
+                    "card": {
+                      "url": "https://qnxwmdpf5xvk7vjy.public.blob.vercel-storage.com/industrial-slider-768x512.jpg",
+                      "width": 768,
+                      "height": 512,
+                      "mimeType": "image/jpeg",
+                      "filesize": 81625,
+                      "filename": "industrial-slider-768x512.jpg"
+                    },
+                    "wide": {
+                      "url": "https://qnxwmdpf5xvk7vjy.public.blob.vercel-storage.com/industrial-slider-1440x810.jpg",
+                      "width": 1440,
+                      "height": 810,
+                      "mimeType": "image/jpeg",
+                      "filesize": 191470,
+                      "filename": "industrial-slider-1440x810.jpg"
+                    }
+                  }
+                }
+              }
+            ],
+            "blockType": "richText",
+            "footprint": {
+              "label": null,
+              "rows": []
+            }
+          },
+          {
+            "id": "6ac76b7f3e641e9db4df5e27",
+            "layout": "editorial",
+            "width": "prose",
+            "eyebrow": null,
+            "heading": "What Falls Under *Industrial Electronics Repair*",
+            "numbered": false,
+            "mediaPosition": "left",
+            "lede": false,
+            "collapsible": false,
+            "content": {
+              "root": {
+                "type": "root",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Industrial electronics repair Dubai clients bring us spans several distinct equipment categories, each with its own failure patterns and diagnostic approach. VFD repair services UAE and AC drive repair UAE cover variable frequency and AC drives, which typically fail due to capacitor aging, overheating, or input power quality issues rather than a single obvious cause.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  },
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "DC drive repair UAE addresses older but still common DC drive systems, particularly in facilities that haven't yet migrated to AC drive technology. Servo drive repair UAE covers the motion-control side, where encoder faults and drive-to-motor communication errors are the most frequent culprits behind an axis that suddenly stops responding correctly.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  },
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Grouping these categories under one Industrial Repair Services in UAE relationship means a facility running a mix of AC drives, servo systems, and older DC equipment doesn't need three separate vendor relationships to keep everything running — one team, one point of contact, and one consistent diagnostic standard across all of it.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  }
+                ],
+                "direction": "ltr"
+              }
+            },
+            "blockName": null,
+            "media": [],
+            "blockType": "richText",
+            "footprint": {
+              "label": null,
+              "rows": []
+            }
+          },
+          {
+            "id": "6ac76b7f3e641e9db4df5e29",
+            "layout": "editorial",
+            "width": "prose",
+            "eyebrow": null,
+            "heading": "Controller and Logic *System Repairs*",
+            "numbered": false,
+            "mediaPosition": "right",
+            "lede": false,
+            "collapsible": false,
+            "content": {
+              "root": {
+                "type": "root",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "PLC module repair UAE handles CPU, power supply, and communication module failures within programmable controllers, while industrial controller repair UAE extends the same diagnostic approach to other control hardware beyond PLCs specifically. CNC electronics repair UAE focuses on the controllers, drives, and feedback systems inside CNC machining centers, where a single faulty board can bring an entire multi-axis machine to a standstill.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  },
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "HMI repair services UAE cover operator interface panels and touchscreens, which see heavy daily use and often fail at the display or touch layer well before the underlying electronics do. Encoder repair UAE addresses the feedback devices that both servo drives and CNC systems depend on for accurate position and speed data.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  },
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "A failed encoder is a good example of why proper diagnosis matters before any repair decision: the symptom often looks identical to a drive fault, with an axis that won't move correctly or reports a position error, yet the actual cause and the fix are completely different depending on which component is really at fault.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  }
+                ],
+                "direction": "ltr"
+              }
+            },
+            "blockName": null,
+            "media": [
+              {
+                "id": "6ac76b7f3e641e9db4df5e28",
+                "image": {
+                  "id": 76,
+                  "alt": "Engineer thermal-imaging a live control panel on site",
+                  "caption": null,
+                  "updatedAt": "2026-08-19T02:29:24.966Z",
+                  "createdAt": "2026-08-19T02:29:24.966Z",
+                  "url": "https://qnxwmdpf5xvk7vjy.public.blob.vercel-storage.com/panel-inspection.jpg",
+                  "thumbnailURL": "https://www.generaltechautomation.ae/api/media/file/panel-inspection-400x200.jpg",
+                  "filename": "panel-inspection.jpg",
+                  "mimeType": "image/jpeg",
+                  "filesize": 106483,
+                  "width": 1440,
+                  "height": 720,
+                  "focalX": 50,
+                  "focalY": 50,
+                  "sizes": {
+                    "thumbnail": {
+                      "url": "https://qnxwmdpf5xvk7vjy.public.blob.vercel-storage.com/panel-inspection-400x200.jpg",
+                      "width": 400,
+                      "height": 200,
+                      "mimeType": "image/jpeg",
+                      "filesize": 14539,
+                      "filename": "panel-inspection-400x200.jpg"
+                    },
+                    "card": {
+                      "url": "https://qnxwmdpf5xvk7vjy.public.blob.vercel-storage.com/panel-inspection-768x384.jpg",
+                      "width": 768,
+                      "height": 384,
+                      "mimeType": "image/jpeg",
+                      "filesize": 40065,
+                      "filename": "panel-inspection-768x384.jpg"
+                    },
+                    "wide": {
+                      "url": "https://qnxwmdpf5xvk7vjy.public.blob.vercel-storage.com/panel-inspection-1440x720.jpg",
+                      "width": 1440,
+                      "height": 720,
+                      "mimeType": "image/jpeg",
+                      "filesize": 100048,
+                      "filename": "panel-inspection-1440x720.jpg"
+                    }
+                  }
+                }
+              }
+            ],
+            "blockType": "richText",
+            "footprint": {
+              "label": null,
+              "rows": []
+            }
+          },
+          {
+            "id": "6ac76b7f3e641e9db4df5e2a",
+            "layout": "split",
+            "width": "prose",
+            "eyebrow": "Bench work",
+            "heading": "Component-Level Diagnostics *and Repair*",
+            "numbered": false,
+            "mediaPosition": "left",
+            "lede": false,
+            "collapsible": false,
+            "content": {
+              "root": {
+                "type": "root",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Amplifier repair services UAE and circuit board repair industrial UAE both rely on component-level diagnostics rather than simply swapping the entire assembly. Power supply repair UAE follows the same principle: identifying which specific component failed, whether a capacitor, a rectifier, or a switching transistor, rather than replacing a working unit alongside the failed one.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  },
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Industrial electronics troubleshooting UAE at this level requires proper test equipment and documented fault patterns for each equipment type, which is why component-level repair UAE work is carried out in a dedicated repair facility rather than attempted on-site under time pressure.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  }
+                ],
+                "direction": "ltr"
+              }
+            },
+            "blockName": null,
+            "media": [],
+            "blockType": "richText",
+            "footprint": {
+              "label": null,
+              "rows": []
+            }
+          },
+          {
+            "id": "6ac76b7f3e641e9db4df5e2b",
+            "layout": "editorial",
+            "width": "prose",
+            "eyebrow": null,
+            "heading": "Turnaround Times *and Emergency Repairs*",
+            "numbered": false,
+            "mediaPosition": "left",
+            "lede": false,
+            "collapsible": false,
+            "content": {
+              "root": {
+                "type": "root",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Most drive and controller repairs are assessed within 24 to 48 hours of arrival, with a written diagnostic report and repair quote provided before any work begins. Industrial repair turnaround time UAE for straightforward component-level repairs typically runs three to five working days once approved, while more involved rebuilds or units requiring imported parts can extend to two to three weeks.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  },
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Same-day electronics repair UAE is available for select common faults on frequently serviced drive and controller models, where the failure pattern and required parts are already well understood from prior repairs. Emergency industrial repair UAE call-outs are prioritized for active production stoppages, with technicians dispatched to assess whether an on-site fix is possible or whether the unit needs to come into the workshop.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  }
+                ],
+                "direction": "ltr"
+              }
+            },
+            "blockName": null,
+            "media": [],
+            "blockType": "richText",
+            "footprint": {
+              "label": null,
+              "rows": []
+            }
+          },
+          {
+            "id": "6ac76b7f3e641e9db4df5e2c",
+            "layout": "editorial",
+            "width": "prose",
+            "eyebrow": null,
+            "heading": "Repair Versus *Replacement*",
+            "numbered": false,
+            "mediaPosition": "left",
+            "lede": false,
+            "collapsible": false,
+            "content": {
+              "root": {
+                "type": "root",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Repair versus replacement UAE decisions are made on genuine cost comparison, not a default push toward whichever option is more profitable to sell. A drive or controller with isolated component damage is usually far cheaper to repair than replace, while a unit with widespread damage from a power surge may genuinely cost more to repair than to swap for new.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  },
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Obsolete drive repair UAE and legacy electronics repair UAE often make this comparison more favorable toward repair, since replacement units for discontinued models can be expensive to source or unavailable altogether, making skilled repair the only realistic option for keeping older equipment running.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  }
+                ],
+                "direction": "ltr"
+              }
+            },
+            "blockName": null,
+            "media": [],
+            "blockType": "richText",
+            "footprint": {
+              "label": null,
+              "rows": []
+            }
+          },
+          {
+            "id": "6ac76b7f3e641e9db4df5e2d",
+            "layout": "editorial",
+            "width": "prose",
+            "eyebrow": null,
+            "heading": "Multi-Brand *Coverage*",
+            "numbered": false,
+            "mediaPosition": "left",
+            "lede": false,
+            "collapsible": false,
+            "content": {
+              "root": {
+                "type": "root",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Multi-brand electronics repair UAE work spans the major manufacturers found across UAE industrial sites rather than supporting only one brand exclusively. This matters because most facilities accumulate equipment from several vendors over the years, and a repair provider limited to a single brand leaves gaps that eventually become a real operational problem.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  },
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Our warranty-backed electronics repair UAE terms apply consistently across brands, so the coverage a client receives doesn't depend on which manufacturer's equipment happens to be on the bench.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  },
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "This consistency matters more than it might seem. Facilities that source repairs from whichever vendor happens to support a particular brand often end up with different warranty periods, different documentation standards, and different turnaround expectations for equipment sitting in the very same panel. Standardizing on one Industrial Repair Services in UAE provider removes that inconsistency entirely.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  }
+                ],
+                "direction": "ltr"
+              }
+            },
+            "blockName": null,
+            "media": [],
+            "blockType": "richText",
+            "footprint": {
+              "label": null,
+              "rows": []
+            }
+          },
+          {
+            "id": "6ac76b7f3e641e9db4df5e2f",
+            "layout": "editorial",
+            "width": "prose",
+            "eyebrow": null,
+            "heading": "Inside the *Repair Facility*",
+            "numbered": false,
+            "mediaPosition": "left",
+            "lede": false,
+            "collapsible": false,
+            "content": {
+              "root": {
+                "type": "root",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Our industrial repair facility UAE houses in-house repair lab UAE test rigs built for specific drive and controller families, allowing repair diagnostics testing UAE to simulate real operating loads rather than relying on static bench tests alone. This catches intermittent faults that only appear under actual working conditions, which static testing alone often misses.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  },
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Field service electronics repair UAE complements the in-house facility for situations where a unit can't easily be removed from its installation, such as embedded drives wired directly into large panel assemblies. In these cases, initial diagnostics happen on-site, with the affected module removed for bench repair only if necessary.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  },
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Deciding between an on-site fix and a workshop repair usually comes down to accessibility and downtime cost. A drive that can be safely isolated and swapped in under an hour is often better handled on-site, while a deeply embedded system may need the full diagnostic capability of the workshop to resolve properly the first time.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  }
+                ],
+                "direction": "ltr"
+              }
+            },
+            "blockName": null,
+            "media": [
+              {
+                "id": "6ac76b7f3e641e9db4df5e2e",
+                "image": {
+                  "id": 77,
+                  "alt": "Technician soldering a component onto an industrial drive control board",
+                  "caption": null,
+                  "updatedAt": "2026-08-19T02:29:24.990Z",
+                  "createdAt": "2026-08-19T02:29:24.990Z",
+                  "url": "https://qnxwmdpf5xvk7vjy.public.blob.vercel-storage.com/board-repair.jpg",
+                  "thumbnailURL": "https://www.generaltechautomation.ae/api/media/file/board-repair-400x266.jpg",
+                  "filename": "board-repair.jpg",
+                  "mimeType": "image/jpeg",
+                  "filesize": 97690,
+                  "width": 1000,
+                  "height": 666,
+                  "focalX": 50,
+                  "focalY": 50,
+                  "sizes": {
+                    "thumbnail": {
+                      "url": "https://qnxwmdpf5xvk7vjy.public.blob.vercel-storage.com/board-repair-400x266.jpg",
+                      "width": 400,
+                      "height": 266,
+                      "mimeType": "image/jpeg",
+                      "filesize": 24054,
+                      "filename": "board-repair-400x266.jpg"
+                    },
+                    "card": {
+                      "url": "https://qnxwmdpf5xvk7vjy.public.blob.vercel-storage.com/board-repair-768x511.jpg",
+                      "width": 768,
+                      "height": 511,
+                      "mimeType": "image/jpeg",
+                      "filesize": 62494,
+                      "filename": "board-repair-768x511.jpg"
+                    },
+                    "wide": {
+                      "url": null,
+                      "width": null,
+                      "height": null,
+                      "mimeType": null,
+                      "filesize": null,
+                      "filename": null
+                    }
+                  }
+                }
+              }
+            ],
+            "blockType": "richText",
+            "footprint": {
+              "label": null,
+              "rows": []
+            }
+          },
+          {
+            "id": "6ac76b7f3e641e9db4df5e30",
+            "layout": "editorial",
+            "width": "prose",
+            "eyebrow": null,
+            "heading": "Industries We *Serve*",
+            "numbered": false,
+            "mediaPosition": "left",
+            "lede": false,
+            "collapsible": false,
+            "content": {
+              "root": {
+                "type": "root",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Manufacturing equipment repair UAE and process industry electronics repair UAE make up the bulk of our repair workload, spanning oil and gas, chemical processing, food and beverage, and general manufacturing facilities across the UAE and wider GCC. Industrial electronics repair GCC coverage extends beyond the UAE for clients operating multi-country facilities under one maintenance relationship.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  },
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Whatever the industry, the underlying need is the same: minimize the time between a failure and a working repair, since every hour a drive, controller, or CNC system sits down usually means lost production rather than just an inconvenience.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  },
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "For clients running critical processes around the clock, a repair provider that understands this urgency without cutting corners on diagnosis is the real differentiator. Rushing a repair without proper root-cause analysis often means the same fault returns within weeks, costing more in repeated downtime than a thorough first-time fix would have. This is the standard every Industrial Repair Services in UAE engagement is measured against internally, regardless of how small or large the job is.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  }
+                ],
+                "direction": "ltr"
+              }
+            },
+            "blockName": null,
+            "media": [],
+            "blockType": "richText",
+            "footprint": {
+              "label": null,
+              "rows": []
+            }
+          },
+          {
+            "id": "6ac76b7f3e641e9db4df5e31",
+            "layout": "editorial",
+            "width": "prose",
+            "eyebrow": null,
+            "heading": "Explore Our *Repair Services*",
+            "numbered": false,
+            "mediaPosition": "left",
+            "lede": false,
+            "collapsible": false,
+            "content": {
+              "root": {
+                "type": "root",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "This page covers the breadth of what industrial electronics repair includes. For equipment-specific detail, our dedicated pages go deeper: AC and DC drive repair, servo motor repair, CNC machine repair services, and PLC maintenance and troubleshooting each cover their own diagnostic process, common fault patterns, and typical repair timelines in more depth than a single overview page can.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  },
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Starting here gives a full picture of what we cover before narrowing in on the specific equipment type giving you trouble — useful if you're not yet certain whether a fault sits with the drive, the controller, or the feedback system feeding both of them.",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr"
+                  }
+                ],
+                "direction": "ltr"
+              }
+            },
+            "blockName": null,
+            "media": [],
+            "blockType": "richText",
+            "footprint": {
+              "label": null,
+              "rows": []
+            }
+          },
+          {
+            "id": "6ac76b7f3e641e9db4df5e38",
+            "eyebrow": null,
+            "heading": "Frequently Asked *Questions*",
+            "intro": null,
+            "blockName": null,
+            "items": [
+              {
+                "id": "6ac76b7f3e641e9db4df5e32",
+                "question": "Who repairs industrial electronics in UAE?",
+                "answer": {
+                  "root": {
+                    "type": "root",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "type": "paragraph",
+                        "format": "",
+                        "indent": 0,
+                        "version": 1,
+                        "children": [
+                          {
+                            "mode": "normal",
+                            "text": "General Tech Automation repairs VFDs, servo drives, PLCs, CNC electronics, and related industrial control equipment across Dubai, Sharjah, and Abu Dhabi, working across multiple manufacturer brands rather than a single one.",
+                            "type": "text",
+                            "style": "",
+                            "detail": 0,
+                            "format": 0,
+                            "version": 1
+                          }
+                        ],
+                        "direction": "ltr"
+                      }
+                    ],
+                    "direction": "ltr"
+                  }
+                }
+              },
+              {
+                "id": "6ac76b7f3e641e9db4df5e33",
+                "question": "What is the best industrial repair company Dubai has available?",
+                "answer": {
+                  "root": {
+                    "type": "root",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "type": "paragraph",
+                        "format": "",
+                        "indent": 0,
+                        "version": 1,
+                        "children": [
+                          {
+                            "mode": "normal",
+                            "text": "The right provider supports multiple equipment types and brands under one relationship, backs completed repairs with a warranty, and provides a written diagnostic report before work begins rather than an unexplained quote.",
+                            "type": "text",
+                            "style": "",
+                            "detail": 0,
+                            "format": 0,
+                            "version": 1
+                          }
+                        ],
+                        "direction": "ltr"
+                      }
+                    ],
+                    "direction": "ltr"
+                  }
+                }
+              },
+              {
+                "id": "6ac76b7f3e641e9db4df5e34",
+                "question": "How long does industrial electronics repair take?",
+                "answer": {
+                  "root": {
+                    "type": "root",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "type": "paragraph",
+                        "format": "",
+                        "indent": 0,
+                        "version": 1,
+                        "children": [
+                          {
+                            "mode": "normal",
+                            "text": "Most repairs are diagnosed within 24 to 48 hours of arrival, with straightforward component-level repairs completed in three to five working days once approved. More complex rebuilds or repairs needing imported parts can take two to three weeks.",
+                            "type": "text",
+                            "style": "",
+                            "detail": 0,
+                            "format": 0,
+                            "version": 1
+                          }
+                        ],
+                        "direction": "ltr"
+                      }
+                    ],
+                    "direction": "ltr"
+                  }
+                }
+              },
+              {
+                "id": "6ac76b7f3e641e9db4df5e35",
+                "question": "Is it better to repair or replace a failed drive?",
+                "answer": {
+                  "root": {
+                    "type": "root",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "type": "paragraph",
+                        "format": "",
+                        "indent": 0,
+                        "version": 1,
+                        "children": [
+                          {
+                            "mode": "normal",
+                            "text": "It depends on the extent of the damage. Isolated component failures are usually cheaper to repair, while widespread damage from a power surge may cost more to repair than replace. A proper diagnostic assessment settles this before any decision is made.",
+                            "type": "text",
+                            "style": "",
+                            "detail": 0,
+                            "format": 0,
+                            "version": 1
+                          }
+                        ],
+                        "direction": "ltr"
+                      }
+                    ],
+                    "direction": "ltr"
+                  }
+                }
+              },
+              {
+                "id": "6ac76b7f3e641e9db4df5e36",
+                "question": "Do you repair equipment that's no longer manufactured?",
+                "answer": {
+                  "root": {
+                    "type": "root",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "type": "paragraph",
+                        "format": "",
+                        "indent": 0,
+                        "version": 1,
+                        "children": [
+                          {
+                            "mode": "normal",
+                            "text": "Yes. Obsolete and legacy drives and controllers are often better candidates for repair than replacement, since new units for discontinued models can be difficult or expensive to source.",
+                            "type": "text",
+                            "style": "",
+                            "detail": 0,
+                            "format": 0,
+                            "version": 1
+                          }
+                        ],
+                        "direction": "ltr"
+                      }
+                    ],
+                    "direction": "ltr"
+                  }
+                }
+              },
+              {
+                "id": "6ac76b7f3e641e9db4df5e37",
+                "question": "What information should I have ready when requesting a repair quote?",
+                "answer": {
+                  "root": {
+                    "type": "root",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "children": [
+                      {
+                        "type": "paragraph",
+                        "format": "",
+                        "indent": 0,
+                        "version": 1,
+                        "children": [
+                          {
+                            "mode": "normal",
+                            "text": "The equipment's make, model, and serial number speed up the initial assessment considerably, along with a description of the fault symptoms and, if known, what conditions preceded the failure — a power outage, a control fault, or unusual noise beforehand, for example.",
+                            "type": "text",
+                            "style": "",
+                            "detail": 0,
+                            "format": 0,
+                            "version": 1
+                          }
+                        ],
+                        "direction": "ltr"
+                      }
+                    ],
+                    "direction": "ltr"
+                  }
+                }
+              }
+            ],
+            "blockType": "faq"
+          },
+          {
+            "id": "6ac76b7f3e641e9db4df5e3b",
+            "variant": "dark",
+            "eyebrow": "Get a repair quote",
+            "heading": "Get a Repair *Quote*",
+            "body": "Have a drive, controller, or CNC system that needs diagnosing? Call General Tech Automation at +971 50 108 2323 or email mathews@generaltechuae.com to arrange an assessment and a quote for Industrial Repair Services in UAE.\n\nWhether it's a single failed drive holding up a production line or a full facility audit of aging control equipment, the same standard applies: proper diagnosis, honest repair-versus-replace advice, and a warranty that means something. That's what keeps Industrial Repair Services in UAE worth calling on, not just once, but every time equipment fails.",
+            "blockName": null,
+            "actions": [
+              {
+                "id": "6ac76b7f3e641e9db4df5e39",
+                "link": {
+                  "type": "custom",
+                  "label": "Call +971 50 108 2323",
+                  "url": "tel:+971501082323",
+                  "newTab": null,
+                  "appearance": "primary"
+                }
+              },
+              {
+                "id": "6ac76b7f3e641e9db4df5e3a",
+                "link": {
+                  "type": "custom",
+                  "label": "Email mathews@generaltechuae.com",
+                  "url": "mailto:mathews@generaltechuae.com",
+                  "newTab": null,
+                  "appearance": "secondary"
+                }
+              }
+            ],
+            "blockType": "cta"
+          }
+        ],
+        "service": {
+          "order": 14,
+          "serviceType": "Industrial electronics repair",
+          "aliases": [
+            {
+              "id": "6ac76b7f3e641e9db4df5e3c",
+              "path": "service/repair-services"
+            }
+          ]
+        },
+        "application": {
+          "order": null,
+          "cardTitle": null,
+          "cardBlurb": null,
+          "cardImage": null,
+          "sectors": []
+        },
+        "meta": {
+          "title": "Industrial Repair Services in UAE | GTA",
+          "description": "Industrial Repair Services in UAE for VFDs, servo drives, PLCs and CNC electronics. Serving Dubai, Sharjah & Abu Dhabi. Get a quote.",
+          "image": null
+        },
+        "updatedAt": "2026-12-04T12:48:20.462Z",
+        "createdAt": "2026-10-08T10:07:59.038Z",
+        "_status": "published"
       }
     ],
     "posts": [
