@@ -27,7 +27,7 @@
       "actions": [
         {
           "label": "Arrange an assessment",
-          "url": "tel:+97165436933",
+          "url": "tel:+971501082323",
           "appearance": "primary"
         },
         {
@@ -201,8 +201,8 @@
       "body": "Cracked touchscreens and dead LCDs are more often fixable than clients expect, including on hardware manufacturers stopped supporting years ago. Send us the model and symptom, and we'll tell you honestly whether repair makes sense before you commit to anything.",
       "actions": [
         {
-          "label": "Call +971 6 5436933",
-          "url": "tel:+97165436933",
+          "label": "Call +971 50 108 2323",
+          "url": "tel:+971501082323",
           "appearance": "primary"
         },
         {

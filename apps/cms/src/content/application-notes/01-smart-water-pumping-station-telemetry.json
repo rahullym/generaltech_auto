@@ -1,0 +1,240 @@
+{
+  "order": 1,
+  "title": "Smart Water Grid and Pumping Station Telemetry with Advantech ADAM-3600 (MEA)",
+  "slug": "solutions/application-notes/smart-water-pumping-station-telemetry",
+  "cardTitle": "Smart Water Grid & Pump Station Telemetry",
+  "cardBlurb": "Flow, pressure, level, vibration and energy from unmanned booster and drainage stations on intermittent 4G — logged locally, delivered when the link returns.",
+  "cardImage": "industrial-slider.jpg",
+  "sectors": [
+    "Water",
+    "Municipal",
+    "Utilities"
+  ],
+  "meta": {
+    "title": "Advantech ADAM-3600 Pump Station SCADA & Water Telemetry UAE | General Tech Automation",
+    "description": "Application note: Advantech ADAM-3600-C2G RTU, ADAM-4117, ICR-3200 LTE router, WebAccess/SCADA and IPC-610H for smart water grid and pumping station telemetry across the UAE and MEA. Exact part numbers, architecture and BOM."
+  },
+  "layout": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "eyebrow": "Application note · Advantech",
+      "heading": "Smart Water Grid and Pumping Station Telemetry *with Advantech ADAM-3600*",
+      "subheading": "Municipal Distribution • Booster Stations • Flood Drainage • DNP3 / IEC 60870-5-104 • UAE & MEA",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "Inquire on WhatsApp (+971 50 108 2323)",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20I%20am%20interested%20in%20the%20ADAM-3600%20smart%20water%20telemetry%20application%20note.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "lede": true,
+      "mediaPosition": "left",
+      "body": [
+        "A water utility runs dozens of booster and drainage stations that nobody stands at. Each one has flow on the main, pressure on both sides of the pumps, level in the wet well, a motor that vibrates a little more every month, and an energy meter that is read when someone drives there. Cellular coverage at the station is real but not constant, and a telemetry design that needs a permanent link leaves holes in the record exactly when the station is working hardest.",
+        "**The challenge** is to bring flow, pump motor vibration, pressure, water level and energy consumption from every station onto one SCADA screen, over 4G that comes and goes, without losing a reading — and to do it with a station kit that a technician can configure remotely rather than by visiting.",
+        "This note sets out the Advantech reference architecture General Tech Automation deploys for it: an **ADAM-3600-C2G** intelligent RTU at each station, **ADAM-4117** isolated analog input where more channels are needed, an **ICR-3200** industrial LTE router, and **WebAccess/SCADA** on an **IPC-610H** at the control centre. It builds on the arrangement in our [pump station telemetry example](/applications/pump-station-telemetry) and our [plant energy monitoring example](/applications/plant-energy-monitoring), with the parts named."
+      ],
+      "footprint": {
+        "label": "At each station and at the centre",
+        "rows": [
+          {
+            "have": "Station panel and pumps",
+            "haveIcon": "cabinet",
+            "how": "wired into",
+            "add": "ADAM-3600-C2G RTU",
+            "addIcon": "gateway"
+          },
+          {
+            "have": "4–20 mA flow, pressure, level",
+            "haveIcon": "transmitter",
+            "how": "landed on",
+            "add": "ADAM-4117 analog input",
+            "addIcon": "logger"
+          },
+          {
+            "have": "Patchy 4G at the site",
+            "haveIcon": "signal",
+            "how": "carried by",
+            "add": "ICR-3200 LTE router",
+            "addIcon": "signal"
+          },
+          {
+            "have": "Control room",
+            "haveIcon": "building",
+            "how": "runs",
+            "add": "WebAccess/SCADA on IPC-610H",
+            "addIcon": "screen"
+          },
+          {
+            "have": "Pumps, starters, protection",
+            "haveIcon": "pump",
+            "how": "left as they are"
+          }
+        ]
+      }
+    },
+    {
+      "type": "diagram",
+      "variant": "chain",
+      "eyebrow": "System architecture",
+      "heading": "From the wet well *to the control room*",
+      "intro": "Everything the RTU reads is timestamped and logged at the station first; the network only has to carry it.",
+      "nodes": [
+        {
+          "icon": "transmitter",
+          "title": "Field instruments",
+          "note": "Electromagnetic flow meter, pressure transmitters, hydrostatic level, motor vibration sensor, energy meter"
+        },
+        {
+          "icon": "gateway",
+          "title": "ADAM-3600-C2G RTU",
+          "via": "4–20 mA, DI/DO, Modbus RTU",
+          "note": "8 AI, 8 DI, 4 DO on board, four expansion slots, Linux, DNP3 / IEC 60870-5-104 / Modbus; buffers to local storage during an outage"
+        },
+        {
+          "icon": "logger",
+          "title": "ADAM-4117",
+          "via": "RS-485 Modbus",
+          "note": "8-channel isolated analog input for the stations with more loops than the RTU carries"
+        },
+        {
+          "icon": "signal",
+          "title": "ICR-3200 LTE router",
+          "via": "Ethernet",
+          "note": "Rugged 4G/LTE with VPN; the RTU re-transmits its buffered burst the moment the link returns"
+        },
+        {
+          "icon": "screen",
+          "title": "WebAccess/SCADA on IPC-610H",
+          "via": "DNP3 or IEC 104 over VPN",
+          "note": "Browser-based SCADA at the centre; redundant-PSU 4U rackmount with visual alarm"
+        },
+        {
+          "icon": "cloud",
+          "title": "Second centre or cloud",
+          "via": "Multi-centre reporting",
+          "note": "The same RTU reports to a backup SCADA or a cloud dashboard in parallel"
+        }
+      ],
+      "footnote": "A station that loses signal for six hours delivers those six hours when it reconnects, so the trend has no gap and the energy report still reconciles."
+    },
+    {
+      "type": "bom",
+      "eyebrow": "Bill of materials",
+      "heading": "Advantech parts *in this architecture*",
+      "intro": "One station kit, repeated across the network; the centre is bought once.",
+      "rows": [
+        {
+          "partNumber": "ADAM-3600-C2G",
+          "role": "Edge RTU / controller",
+          "description": "Intelligent wireless IoT RTU: 8× AI, 8× DI, 4× DO, 4 expansion slots, onboard Linux, DNP3, IEC 60870-5-104 and Modbus. Configured remotely with iRTU Studio."
+        },
+        {
+          "partNumber": "ADAM-4117",
+          "role": "Analog and level input module",
+          "description": "Robust 8-channel isolated analog input module with Modbus RTU, for stations with more 4–20 mA loops than the RTU carries."
+        },
+        {
+          "partNumber": "ICR-3200 (SmartFlex)",
+          "role": "Industrial wireless / cellular gateway",
+          "description": "Rugged 4G/LTE industrial cellular router with VPN, for the backhaul from each station."
+        },
+        {
+          "partNumber": "WebAccess/SCADA",
+          "role": "Central SCADA / HMI",
+          "description": "Browser-based IIoT SCADA software with a 100% web architecture; dashboards, trends, alarms and reports from any PC or phone."
+        },
+        {
+          "partNumber": "IPC-610H",
+          "role": "Central control IPC",
+          "description": "4U rackmount industrial computer with redundant power supply and visual alarm notification, hosting WebAccess/SCADA at the centre."
+        }
+      ],
+      "footnote": "Field instruments (flow, pressure, level, vibration, energy) are selected per station and quoted alongside; General Tech supplies and calibrates them."
+    },
+    {
+      "type": "features",
+      "heading": "What the station kit *gives the operator*",
+      "intro": "The capabilities that matter on an intermittent network.",
+      "columns": "2",
+      "items": [
+        {
+          "icon": "gauge",
+          "title": "Local data logging through outages",
+          "description": "The ADAM-3600 timestamps and stores every reading on the station, so a lost 4G link costs nothing but latency."
+        },
+        {
+          "icon": "signal",
+          "title": "Automatic burst re-transmission",
+          "description": "When the ICR-3200 brings the link back, the RTU sends the buffered history in one burst and the SCADA trend fills in behind."
+        },
+        {
+          "icon": "screen",
+          "title": "Multi-centre and cloud reporting",
+          "description": "One RTU reports to the main SCADA, a standby centre and a cloud dashboard in parallel, each over its own protocol if needed."
+        },
+        {
+          "icon": "cog",
+          "title": "Remote configuration with iRTU Studio",
+          "description": "Firmware, tag lists and logic are pushed from the centre; a new station is commissioned without a second site visit."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Common questions *about water telemetry*",
+      "items": [
+        {
+          "q": "Can the RTU talk to our existing SCADA?",
+          "a": [
+            "Yes. The ADAM-3600-C2G speaks DNP3, IEC 60870-5-104 and Modbus TCP natively, so it reports to an existing master without a protocol converter; WebAccess/SCADA is what we propose for a new centre."
+          ]
+        },
+        {
+          "q": "What happens when the 4G is down for a day?",
+          "a": [
+            "The station keeps logging to local storage and keeps running its own duty rotation. When the ICR-3200 reconnects, the RTU re-transmits the buffered burst and the record is whole."
+          ]
+        },
+        {
+          "q": "Do you supply and calibrate the instruments too?",
+          "a": [
+            "Yes. General Tech's [field instrumentation service](/service/field-instrumentation-services-and-support-uae) selects, supplies, installs and calibrates the flow, pressure, level and vibration measurements that feed the RTU."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "variant": "dark",
+      "eyebrow": "Next step",
+      "heading": "Tell us how many stations you run, and *we will size one Advantech kit for all of them.*",
+      "body": "A signal survey at the sites, a standard station design around the ADAM-3600, and a pilot proved end to end before the rollout starts.",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "WhatsApp +971 50 108 2323",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20please%20quote%20the%20ADAM-3600%20smart%20water%20telemetry%20architecture%20for%20my%20site.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    }
+  ]
+}

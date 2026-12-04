@@ -27,7 +27,7 @@
       "actions": [
         {
           "label": "Arrange an assessment",
-          "url": "tel:+97165436933",
+          "url": "tel:+971501082323",
           "appearance": "primary"
         },
         {
@@ -192,8 +192,8 @@
       "body": "A motor that's still mechanically sound rarely needs replacing outright. General Tech Automation's evaluation will tell you, within 24 to 48 hours, whether a rebuild makes financial sense versus buying new, and every rebuild we quote comes with every bearing changed as standard, no exceptions.",
       "actions": [
         {
-          "label": "Call +971 6 5436933",
-          "url": "tel:+97165436933",
+          "label": "Call +971 50 108 2323",
+          "url": "tel:+971501082323",
           "appearance": "primary"
         },
         {

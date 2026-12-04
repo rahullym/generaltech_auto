@@ -1,0 +1,66 @@
+{
+  "title": "Advantech Application Notes and Industrial IoT Solutions in the UAE",
+  "slug": "solutions/application-notes",
+  "meta": {
+    "title": "Advantech Application Notes & IIoT Solutions UAE | General Tech Automation",
+    "description": "Application notes built on Advantech reference architectures — ADAM-3600 water telemetry, ECU-4784 substation automation, WebAccess/MCM pump condition monitoring and WISE-4210 tank farm sensing — with exact part numbers, system architectures and bills of materials for UAE and MEA sites."
+  },
+  "layout": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "eyebrow": "Solutions",
+      "heading": "Advantech Application Notes *for UAE industry*",
+      "subheading": "Smart Water • Power & Substations • Remote Asset Monitoring • Factory Utilities",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "Inquire on WhatsApp (+971 50 108 2323)",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20I%20would%20like%20to%20discuss%20an%20Advantech%20solution.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "default",
+      "width": "prose",
+      "body": [
+        "Each note below is a worked reference architecture on Advantech's industrial IoT and automation platforms, as General Tech Automation deploys it in the Emirates: the field problem, the system topology, the exact part numbers in a bill of materials, and the capabilities the operator gets. They complement our [application examples](/applications), which describe the same kinds of installation without naming a vendor, and our [products](/products) and [brands](/brands) pages.",
+        "Every part listed can be quoted and supplied, and the field instruments that feed it selected and [calibrated](/service/field-instrumentation-services-and-support-uae) by the same team. Ask for a datasheet from any row, or send us the site and we will size the kit."
+      ]
+    },
+    {
+      "type": "applications",
+      "source": "notes",
+      "eyebrow": "Application notes",
+      "heading": "Four architectures, *with part numbers*",
+      "intro": "Open a note for the topology, the bill of materials and the questions each one usually raises."
+    },
+    {
+      "type": "cta",
+      "variant": "dark",
+      "eyebrow": "Next step",
+      "heading": "Tell us the site, and *we will send the architecture and the price.*",
+      "body": "A quotation after a short site review, with the reasoning behind each line item explained.",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "WhatsApp +971 50 108 2323",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20please%20quote%20the%20Advantech%20architecture%20for%20my%20site.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    }
+  ]
+}

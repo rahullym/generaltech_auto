@@ -158,7 +158,7 @@ const run = async () => {
       logoInverse: logoLight.id,
       contact: {
         email: 'mathews@generaltechuae.com',
-        phone: '+971 6 543 6933',
+        phone: '+971 50 108 2323',
         address: 'P.O. Box: 25898\nSharjah, U A E',
       },
     },
@@ -252,8 +252,8 @@ const run = async () => {
       {
         link: {
           type: 'custom',
-          label: 'Call +971 6 543 6933',
-          url: 'tel:+97165436933',
+          label: 'Call +971 50 108 2323',
+          url: 'tel:+971501082323',
           appearance: 'primary',
         },
       },

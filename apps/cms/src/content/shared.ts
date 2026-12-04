@@ -4,8 +4,8 @@
  * the link shape blocks expect. Stated once so a change lands everywhere.
  */
 
-export const PHONE = '+971 6 543 6933'
-export const TEL = 'tel:+97165436933'
+export const PHONE = '+971 50 108 2323'
+export const TEL = 'tel:+971501082323'
 export const EMAIL = 'mathews@generaltechuae.com'
 export const MAILTO = `mailto:${EMAIL}`
 export const ADDRESS = 'P.O. Box 25898, Sharjah, UAE'

@@ -1,0 +1,229 @@
+{
+  "order": 3,
+  "title": "Predictive Maintenance and Vibration Monitoring for Industrial Pumps with Advantech WebAccess/MCM",
+  "slug": "solutions/application-notes/pump-predictive-maintenance-vibration-monitoring",
+  "cardTitle": "Pump Predictive Maintenance & Vibration",
+  "cardBlurb": "Real-time FFT, ISO 10816 severity alarms and automatic shutdown triggers on desalination and treatment pumps — without rewiring the plant.",
+  "cardImage": "automation-machine.jpg",
+  "sectors": [
+    "Desalination",
+    "Wastewater",
+    "Utilities"
+  ],
+  "meta": {
+    "title": "Advantech WebAccess/MCM Pump Vibration Monitoring & PdM UAE | General Tech Automation",
+    "description": "Application note: Advantech MIC-1810 / SRP-PHM420 edge DAQ, WebAccess/MCM machine condition monitoring, TPC-1251T panel and EKI-7710G-2CP switch for predictive maintenance of pumps and rotating assets in UAE desalination and treatment plants."
+  },
+  "layout": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "eyebrow": "Application note · Advantech",
+      "heading": "Predictive Maintenance and Vibration Monitoring for Industrial Pumps *with Advantech WebAccess/MCM*",
+      "subheading": "Desalination • Wastewater Treatment • Industrial Utilities • ISO 10816 • Edge FFT • UAE",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "Inquire on WhatsApp (+971 50 108 2323)",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20I%20am%20interested%20in%20the%20WebAccess/MCM%20pump%20condition%20monitoring%20application%20note.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "lede": true,
+      "mediaPosition": "left",
+      "body": [
+        "A desalination plant's high-pressure pumps fail the same way every time: a bearing starts to go, the vibration signature changes weeks before anything can be heard, and the first anyone knows is a seized shaft and an unplanned outage. A monthly walk-round with a handheld meter catches some of it; a plant-wide rewiring to a central vibration system is what the budget will not stretch to.",
+        "**The challenge** is real-time, condition-based monitoring that prevents bearing failure and cavitation on pumps and other rotating assets, installed beside the machines rather than by pulling cable back to a central rack.",
+        "This note describes the Advantech architecture we deploy: an **MIC-1810** (or the pre-integrated **SRP-PHM420** solution-ready platform) as an edge data-acquisition and machine condition gateway at each pump group, **WebAccess/MCM** for FFT spectrum analysis and ISO severity limits, a **TPC-1251T** touch panel for the operator on the floor, and an **EKI-7710G-2CP** managed switch tying the groups together. It extends our [motor and drive condition monitoring example](/applications/motor-and-drive-condition-monitoring) and our [preventative measurement service](/service/measurement-preventative-services-uae)."
+      ],
+      "footprint": {
+        "label": "At each pump group",
+        "rows": [
+          {
+            "have": "Pump and motor bearings",
+            "haveIcon": "pump",
+            "how": "fitted with",
+            "add": "Accelerometers (IEPE)",
+            "addIcon": "sensor"
+          },
+          {
+            "have": "Local junction box",
+            "haveIcon": "cabinet",
+            "how": "houses",
+            "add": "MIC-1810 / SRP-PHM420 edge DAQ",
+            "addIcon": "logger"
+          },
+          {
+            "have": "Operator on the floor",
+            "haveIcon": "phone",
+            "how": "watches",
+            "add": "TPC-1251T touch panel",
+            "addIcon": "screen"
+          },
+          {
+            "have": "Plant Ethernet backbone",
+            "haveIcon": "network",
+            "how": "extended by",
+            "add": "EKI-7710G-2CP managed switch",
+            "addIcon": "network"
+          },
+          {
+            "have": "Pump control and VFD",
+            "haveIcon": "motor",
+            "how": "left as they are"
+          }
+        ]
+      }
+    },
+    {
+      "type": "diagram",
+      "variant": "chain",
+      "eyebrow": "System architecture",
+      "heading": "From a bearing *to a severity alarm*",
+      "intro": "The FFT happens at the edge; only the features and the alarms travel the network.",
+      "nodes": [
+        {
+          "icon": "sensor",
+          "title": "Accelerometers on each bearing",
+          "note": "Horizontal, vertical and axial points on drive end and non-drive end; speed from the VFD or a tacho"
+        },
+        {
+          "icon": "logger",
+          "title": "MIC-1810 / SRP-PHM420",
+          "via": "IEPE analog, high-speed sampling",
+          "note": "Compact embedded DAQ with built-in high-speed analog acquisition; runs WebAccess/MCM's edge analytics"
+        },
+        {
+          "icon": "dashboard",
+          "title": "WebAccess/MCM",
+          "via": "Edge features: velocity, acceleration, FFT bands",
+          "note": "Real-time FFT spectrum, velocity and acceleration tracking against ISO 10816 limits"
+        },
+        {
+          "icon": "network",
+          "title": "EKI-7710G-2CP managed switch",
+          "via": "Industrial Gigabit Ethernet",
+          "note": "Wide-temperature managed switch linking pump groups to the plant network"
+        },
+        {
+          "icon": "screen",
+          "title": "TPC-1251T operator panel",
+          "via": "Web client",
+          "note": "12.1-inch IP65 thin client beside the pumps for the shift operator"
+        },
+        {
+          "icon": "cloud",
+          "title": "Plant SCADA and cloud telemetry",
+          "via": "Modbus TCP / MQTT",
+          "note": "Severity alarms, shutdown triggers and trends into the plant system and a cloud dashboard"
+        }
+      ],
+      "footnote": "A severity alarm can close a contact to the pump's own control circuit, so a machine heading for failure is stopped before it takes the shaft with it."
+    },
+    {
+      "type": "bom",
+      "eyebrow": "Bill of materials",
+      "heading": "Advantech parts *in this architecture*",
+      "intro": "One edge gateway per pump group; the software licence scales by channel.",
+      "rows": [
+        {
+          "partNumber": "MIC-1810 / SRP-PHM420",
+          "role": "Edge DAQ and machine condition gateway",
+          "description": "Compact embedded data acquisition platform with built-in high-speed analog acquisition; SRP-PHM420 is the pre-integrated solution-ready platform with WebAccess/MCM."
+        },
+        {
+          "partNumber": "WebAccess/MCM",
+          "role": "Machine condition monitoring software",
+          "description": "Real-time FFT spectrum analysis, velocity and acceleration tracking, and ISO vibration severity limits with alarm and shutdown outputs."
+        },
+        {
+          "partNumber": "TPC-1251T",
+          "role": "Field operator touch panel",
+          "description": "12.1-inch XGA industrial thin client with Intel Atom and an IP65 flat bezel, mounted beside the pumps."
+        },
+        {
+          "partNumber": "EKI-7710G-2CP",
+          "role": "Industrial Ethernet switch",
+          "description": "Managed industrial Gigabit Ethernet switch with wide operating temperature, linking the pump groups to the plant network."
+        }
+      ],
+      "footnote": "Accelerometers and cabling are specified per machine from its bearing type and speed."
+    },
+    {
+      "type": "features",
+      "heading": "What the operator *gets from it*",
+      "intro": "Condition monitoring that acts, not just a chart.",
+      "columns": "2",
+      "items": [
+        {
+          "icon": "gauge",
+          "title": "Real-time velocity and acceleration tracking",
+          "description": "Overall and band values per bearing, trended continuously instead of sampled on a monthly round."
+        },
+        {
+          "icon": "shield",
+          "title": "ISO 10816 severity alerts",
+          "description": "Each machine is classed and alarmed against the standard's zones, so a warning means the same thing on every pump."
+        },
+        {
+          "icon": "cog",
+          "title": "Automatic shutdown triggers",
+          "description": "A danger-zone reading closes a contact to the pump control circuit or the VFD before the bearing seizes."
+        },
+        {
+          "icon": "signal",
+          "title": "Cloud telemetry integration",
+          "description": "Features and alarms publish over MQTT to a cloud dashboard, so the maintenance planner sees every site from one place."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Common questions *about pump condition monitoring*",
+      "items": [
+        {
+          "q": "Do we need to rewire the plant?",
+          "a": [
+            "No. The edge gateway sits in a junction box at the pump group and only Ethernet goes back; the EKI-7710G-2CP extends the existing backbone where there is no spare port."
+          ]
+        },
+        {
+          "q": "Can it detect cavitation as well as bearing wear?",
+          "a": [
+            "Yes. Cavitation shows as broadband high-frequency energy in the FFT, and WebAccess/MCM alarms on that band separately from the bearing fault frequencies."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "variant": "dark",
+      "eyebrow": "Next step",
+      "heading": "Name the pumps that keep you awake, and *we will instrument them first.*",
+      "body": "A criticality review, a channel count per machine, and a pilot group proved against ISO 10816 before the rest of the plant follows.",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "WhatsApp +971 50 108 2323",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20please%20quote%20the%20WebAccess/MCM%20pump%20condition%20monitoring%20architecture%20for%20my%20site.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    }
+  ]
+}

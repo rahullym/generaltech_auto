@@ -27,7 +27,7 @@
       "actions": [
         {
           "label": "Arrange an assessment",
-          "url": "tel:+97165436933",
+          "url": "tel:+971501082323",
           "appearance": "primary"
         },
         {
@@ -199,8 +199,8 @@
       "body": "If your scale is reading inconsistently, has failed outright, or is simply due for recalibration, our team can assess it and give you a clear picture of cost and timeline before any work begins. Reach out to General Tech Automation to arrange collection or an on-site visit, and get a weighing scale you can actually trust the numbers on.",
       "actions": [
         {
-          "label": "Call +971 6 5436933",
-          "url": "tel:+97165436933",
+          "label": "Call +971 50 108 2323",
+          "url": "tel:+971501082323",
           "appearance": "primary"
         },
         {

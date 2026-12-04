@@ -13,15 +13,18 @@ import SectionHeader from '../SectionHeader.astro'
 import { listApplications } from '@/lib/application-pages'
 
 interface Props {
+  /** Application notes live under /solutions/application-notes and are listed apart. */
+  source?: 'applications' | 'notes' | null
   eyebrow?: string
   heading?: string
   intro?: string
   footnote?: string
 }
 
-const { eyebrow, heading, intro, footnote } = Astro.props
+const { source, eyebrow, heading, intro, footnote } = Astro.props
 
-const items = await listApplications()
+const NOTES = '/solutions/application-notes/'
+const items = (await listApplications()).filter((item) => item.href.startsWith(NOTES) === (source === 'notes'))
 const pad = (value: number) => String(value).padStart(2, '0')
 ---
 

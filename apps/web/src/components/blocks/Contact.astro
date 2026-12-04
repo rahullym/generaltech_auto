@@ -57,6 +57,8 @@ const ICONS: Record<string, string> = {
 // page has one source for the address.
 const emailDetail = details.find((detail) => detail.iconName === 'email')
 const mailTo = emailDetail?.href?.replace(/^mailto:/, '') ?? emailDetail?.value ?? ''
+// Quoted in the form's confirmations so the reader always has a number to follow up on.
+const phone = details.find((detail) => detail.iconName === 'phone')?.value ?? ''
 
 const FIELDS = [
   { name: 'name', label: 'Your name', type: 'text', autocomplete: 'name', required: true },
@@ -194,6 +196,7 @@ const labelClass =
               action="https://api.web3forms.com/submit"
               data-contact-form
               data-mailto={mailTo}
+              data-phone={phone}
             >
               {/* Web3Forms emails the enquiry to the inbox this key was made
                   for; the name and email fields become the reply-to. */}
@@ -402,6 +405,7 @@ const labelClass =
       const button = form.querySelector<HTMLButtonElement>('button[type="submit"]')
       const label = form.querySelector<HTMLElement>('[data-contact-label]')
       const original = label?.textContent ?? 'Send enquiry'
+      const call = form.dataset.phone ? ` on ${form.dataset.phone}` : ''
 
       const say = (message: string, tone: 'ok' | 'error' = 'ok') => {
         if (!status) return
@@ -450,21 +454,21 @@ const labelClass =
 
           if (res.ok && body.success) {
             form.reset()
-            say('Thank you — your enquiry has been sent. We reply within one business day.')
+            say(`Thank you — your enquiry has been sent. We reply within one business day. For anything urgent, call us${call}.`)
           } else if (openMailClient(data)) {
             say(
-              'We could not send that automatically. Opening your email app instead — or call us and we will pick it up.',
+              `We could not send that automatically. Opening your email app instead — or call us${call} and we will pick it up.`,
             )
           } else {
             say(
-              'Something went wrong sending that. Please call or email us directly and we will pick it up.',
+              `Something went wrong sending that. Please call us${call} or email us directly and we will pick it up.`,
               'error',
             )
           }
         } catch {
           if (!openMailClient(data)) {
             say(
-              'Something went wrong sending that. Please call or email us directly and we will pick it up.',
+              `Something went wrong sending that. Please call us${call} or email us directly and we will pick it up.`,
               'error',
             )
           }

@@ -3,6 +3,7 @@ import type { CollectionConfig } from 'payload'
 import { editors, publishedOrAuthenticated } from '../access'
 import {
   ApplicationIndex,
+  BillOfMaterials,
   CallToAction,
   ContactBlock,
   Coverage,
@@ -79,6 +80,7 @@ export const Pages: CollectionConfig = {
                 FeatureGrid,
                 ServiceIndex,
                 ApplicationIndex,
+                BillOfMaterials,
                 Diagram,
                 Schematic,
                 Industries,

@@ -19,6 +19,19 @@ export const ApplicationIndex: Block = {
   labels: { singular: 'Application Index', plural: 'Application Indexes' },
   fields: [
     {
+      name: 'source',
+      type: 'select',
+      defaultValue: 'applications',
+      options: [
+        { label: 'Application examples (/applications/…)', value: 'applications' },
+        { label: 'Application notes (/solutions/application-notes/…)', value: 'notes' },
+      ],
+      admin: {
+        description:
+          'Application notes are example pages too, written around a named vendor\'s parts; they live under /solutions/application-notes and are listed apart from the general examples.',
+      },
+    },
+    {
       name: 'eyebrow',
       type: 'text',
       admin: {

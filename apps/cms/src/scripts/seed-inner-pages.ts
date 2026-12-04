@@ -19,7 +19,7 @@ import { fileURLToPath } from 'node:url'
 import config from '@payload-config'
 import { getPayload } from 'payload'
 
-import { doc, heading, list, listItem, paragraph, table, type TextRun } from '../content/lexical'
+import { doc, heading, link, list, listItem, paragraph, table, type TextRun } from '../content/lexical'
 import type { Page } from '../payload-types'
 
 const here = path.dirname(fileURLToPath(import.meta.url))
@@ -27,7 +27,15 @@ const contentDir = path.resolve(here, '../content')
 /** Images a page names that were never uploaded are committed with the site. */
 const publicMedia = path.resolve(here, '../../../web/public/cms')
 
-type Action = { label: string; url: string; appearance?: string }
+type Action = { label: string; url: string; appearance?: string; newTab?: boolean }
+
+/**
+ * Seed only these content folders (comma-separated), e.g.
+ * `SEED_ONLY=application-notes` — the other pages are left exactly as the
+ * admin panel has them, and the Services menu step is skipped.
+ */
+const ONLY = process.env.SEED_ONLY?.split(',').map((part) => part.trim()).filter(Boolean)
+const wanted = (folder: string) => !ONLY || ONLY.includes(folder)
 type Authored = Record<string, any>
 
 /** The icons the feature grid draws; a card naming any other shows its number. */
@@ -44,16 +52,18 @@ const FEATURE_ICONS = new Set([
   'gauge',
 ])
 
-/** `**bold**` marks a run as strong; nothing else is interpreted. */
-const runs = (value: string): (string | TextRun)[] =>
+/** `**bold**` marks a run as strong and `[label](url)` a link; nothing else is interpreted. */
+const runs = (value: string): (string | TextRun | ReturnType<typeof link>)[] =>
   value
-    .split(/(\*\*[^*]+\*\*)/g)
+    .split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)\s]+\))/g)
     .filter((part) => part.length > 0)
-    .map((part) =>
-      part.startsWith('**') && part.endsWith('**') && part.length > 4
+    .map((part) => {
+      const linked = /^\[([^\]]+)\]\(([^)\s]+)\)$/.exec(part)
+      if (linked) return link(linked[1]!, linked[2]!)
+      return part.startsWith('**') && part.endsWith('**') && part.length > 4
         ? { text: part.slice(2, -2), bold: true }
-        : part,
-    )
+        : part
+    })
 
 const richText = (paragraphs: string[]) => doc(...paragraphs.map((text) => paragraph(...runs(text))))
 
@@ -91,8 +101,8 @@ const buildProseContent = (block: Authored) => {
   return doc(...children)
 }
 
-const action = ({ label, url, appearance = 'primary' }: Action) => ({
-  link: { type: 'custom', label, url, appearance },
+const action = ({ label, url, appearance = 'primary', newTab }: Action) => ({
+  link: { type: 'custom', label, url, appearance, ...(newTab ? { newTab } : {}) },
 })
 
 const readAll = async (folder: string): Promise<Authored[]> => {
@@ -100,6 +110,44 @@ const readAll = async (folder: string): Promise<Authored[]> => {
   const files = (await readdir(dir)).filter((file) => file.endsWith('.json')).sort()
 
   return Promise.all(files.map(async (file) => JSON.parse(await readFile(path.join(dir, file), 'utf8'))))
+}
+
+const NOTES_PATH = '/solutions/application-notes'
+
+/**
+ * Puts the notes in front of visitors who never open the hub: a featured grid
+ * on the homepage after the services carousel, and a header item. Both are
+ * added only when absent, so an editor's later changes to either survive a
+ * re-run; the rest of the homepage is not touched.
+ */
+const featureNotes = async (payload: Awaited<ReturnType<typeof getPayload>>) => {
+  const home = await payload.find({ collection: 'pages', where: { slug: { equals: 'home' } }, limit: 1, depth: 0 })
+  const page = home.docs[0]
+  if (page && !page.layout.some((block) => block.blockType === 'applicationIndex' && block.source === 'notes')) {
+    const at = page.layout.findIndex((block) => block.blockType === 'featureGrid')
+    const layout = [...page.layout]
+    layout.splice(at === -1 ? layout.length : at + 1, 0, {
+      blockType: 'applicationIndex',
+      source: 'notes',
+      eyebrow: 'Featured application notes',
+      heading: 'Advantech reference architectures *we deploy in the UAE*',
+      intro:
+        'Worked designs with exact part numbers — RTUs, substation computers, condition-monitoring gateways and wireless sensor nodes — for water, power, utilities and oil and gas sites across the Emirates.',
+    })
+    await payload.update({ collection: 'pages', id: page.id, data: { layout } })
+    payload.logger.info('Homepage: featured notes grid added')
+  }
+
+  const header = await payload.findGlobal({ slug: 'header', depth: 0 })
+  const navItems = header.navItems ?? []
+  if (!navItems.some((item) => item.link?.url === NOTES_PATH)) {
+    const at = navItems.findIndex((item) => item.link?.url === '/applications')
+    navItems.splice(at === -1 ? navItems.length : at + 1, 0, {
+      link: { type: 'custom', label: 'Application Notes', url: NOTES_PATH },
+    })
+    await payload.updateGlobal({ slug: 'header', data: { navItems } })
+    payload.logger.info('Header: Application Notes item added')
+  }
 }
 
 const run = async () => {
@@ -276,6 +324,26 @@ const run = async () => {
           items: block.items.map((item: Authored) => ({ question: item.q, answer: richText(item.a) })),
         }
 
+      case 'bom':
+        return {
+          blockType: 'bom',
+          eyebrow: block.eyebrow,
+          heading: block.heading,
+          intro: block.intro,
+          footnote: block.footnote,
+          rows: block.rows,
+        }
+
+      case 'applications':
+        return {
+          blockType: 'applicationIndex',
+          source: block.source ?? 'applications',
+          eyebrow: block.eyebrow,
+          heading: block.heading,
+          intro: block.intro,
+          footnote: block.footnote,
+        }
+
       case 'cta':
         return {
           blockType: 'cta',
@@ -324,9 +392,12 @@ const run = async () => {
   }
 
   // --- The pages -----------------------------------------------------------
-  const services = await readAll('services')
-  const applications = await readAll('applications')
-  const industries = await readAll('industries')
+  const services = wanted('services') ? await readAll('services') : []
+  const applications = wanted('applications') ? await readAll('applications') : []
+  const industries = wanted('industries') ? await readAll('industries') : []
+  // Application notes are examples built around named vendor parts; the one
+  // file without card fields is their listing hub, an ordinary page.
+  const notes = wanted('application-notes') ? await readAll('application-notes') : []
 
   for (const service of services) {
     await upsert(service, {
@@ -356,6 +427,31 @@ const run = async () => {
     await upsert(industry, {
       kind: 'page',
     })
+  }
+
+  for (const note of notes) {
+    await upsert(
+      note,
+      note.cardTitle
+        ? {
+            kind: 'application',
+            application: {
+              order: note.order,
+              cardTitle: note.cardTitle,
+              cardBlurb: note.cardBlurb,
+              cardImage: await media(note.cardImage),
+              sectors: (note.sectors ?? []).map((name: string) => ({ name })),
+            },
+          }
+        : { kind: 'page' },
+    )
+  }
+
+  if (notes.length) await featureNotes(payload)
+
+  if (!wanted('services')) {
+    payload.logger.info('Done')
+    process.exit(0)
   }
 
   // --- The Services menu ----------------------------------------------------

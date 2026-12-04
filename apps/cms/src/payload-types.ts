@@ -155,6 +155,7 @@ export interface Page {
     | FeatureGridBlock
     | ServiceIndexBlock
     | ApplicationIndexBlock
+    | BillOfMaterialsBlock
     | DiagramBlock
     | SchematicBlock
     | IndustriesBlock
@@ -733,6 +734,10 @@ export interface ServiceIndexBlock {
  */
 export interface ApplicationIndexBlock {
   /**
+   * Application notes are example pages too, written around a named vendor's parts; they live under /solutions/application-notes and are listed apart from the general examples.
+   */
+  source?: ('applications' | 'notes') | null;
+  /**
    * Introduces the grid of application examples. The examples are not listed here — every published page whose type is "Application example" appears in the grid automatically.
    */
   eyebrow?: string | null;
@@ -748,6 +753,37 @@ export interface ApplicationIndexBlock {
   id?: string | null;
   blockName?: string | null;
   blockType: 'applicationIndex';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "BillOfMaterialsBlock".
+ */
+export interface BillOfMaterialsBlock {
+  eyebrow?: string | null;
+  /**
+   * Wrap the closing words in *asterisks* to set them in the red italic accent.
+   */
+  heading?: string | null;
+  intro?: string | null;
+  rows: {
+    /**
+     * The exact model code, e.g. ADAM-3600-C2G.
+     */
+    partNumber: string;
+    /**
+     * What it does in this architecture, e.g. Edge RTU / controller.
+     */
+    role: string;
+    description?: string | null;
+    id?: string | null;
+  }[];
+  /**
+   * Small print under the table.
+   */
+  footnote?: string | null;
+  id?: string | null;
+  blockName?: string | null;
+  blockType: 'bom';
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -1360,6 +1396,7 @@ export interface PagesSelect<T extends boolean = true> {
         featureGrid?: T | FeatureGridBlockSelect<T>;
         serviceIndex?: T | ServiceIndexBlockSelect<T>;
         applicationIndex?: T | ApplicationIndexBlockSelect<T>;
+        bom?: T | BillOfMaterialsBlockSelect<T>;
         diagram?: T | DiagramBlockSelect<T>;
         schematic?: T | SchematicBlockSelect<T>;
         industries?: T | IndustriesBlockSelect<T>;
@@ -1570,9 +1607,30 @@ export interface ServiceIndexBlockSelect<T extends boolean = true> {
  * via the `definition` "ApplicationIndexBlock_select".
  */
 export interface ApplicationIndexBlockSelect<T extends boolean = true> {
+  source?: T;
   eyebrow?: T;
   heading?: T;
   intro?: T;
+  footnote?: T;
+  id?: T;
+  blockName?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "BillOfMaterialsBlock_select".
+ */
+export interface BillOfMaterialsBlockSelect<T extends boolean = true> {
+  eyebrow?: T;
+  heading?: T;
+  intro?: T;
+  rows?:
+    | T
+    | {
+        partNumber?: T;
+        role?: T;
+        description?: T;
+        id?: T;
+      };
   footnote?: T;
   id?: T;
   blockName?: T;

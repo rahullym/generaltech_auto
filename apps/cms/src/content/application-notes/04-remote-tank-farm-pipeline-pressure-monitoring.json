@@ -1,0 +1,223 @@
+{
+  "order": 4,
+  "title": "Remote Tank Farm and Pipeline Pressure Monitoring with Advantech WISE-4210",
+  "slug": "solutions/application-notes/remote-tank-farm-pipeline-pressure-monitoring",
+  "cardTitle": "Remote Tank Farm & Pipeline Pressure",
+  "cardBlurb": "Battery and solar powered wireless sensing for tanks and pipelines with no mains power — Modbus sensors, MQTT over cellular, spill alarms in real time.",
+  "cardImage": "7_1.jpg",
+  "sectors": [
+    "Oil & Gas",
+    "Chemicals",
+    "Tank Storage"
+  ],
+  "meta": {
+    "title": "Advantech WISE-4210 Tank Farm & Pipeline Pressure Monitoring UAE | General Tech Automation",
+    "description": "Application note: Advantech WISE-4210 / WISE-4012 wireless sensor nodes, UTX-3117 fanless IoT gateway and WISE-PaaS / WebAccess dashboard for remote tank farm, pipeline pressure and tank inventory monitoring in the UAE. Low-power telemetry, BOM and architecture."
+  },
+  "layout": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "eyebrow": "Application note · Advantech",
+      "heading": "Remote Tank Farm and Pipeline Pressure Monitoring *with Advantech WISE-4210*",
+      "subheading": "Oil & Gas Storage • Remote Chemical Distribution • Tank Inventory • Sub-GHz Wireless • MQTT • UAE",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "Inquire on WhatsApp (+971 50 108 2323)",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20I%20am%20interested%20in%20the%20WISE-4210%20tank%20farm%20monitoring%20application%20note.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "lede": true,
+      "mediaPosition": "left",
+      "body": [
+        "A tank farm at the end of a desert road has no mains power at the far bund, a pipeline with pressure points kilometres apart, and a dipping round that tells the office yesterday's inventory. The sensor that would stop a spill is cheap; the trench, the cable and the power to reach it are not.",
+        "**The challenge** is ultra-low-power telemetry from hazardous and isolated locations without mains power: level and pressure from every tank and pipeline point, delivered over cellular in real time, with a high-level alarm that reaches someone before the bund fills.",
+        "This note describes the Advantech architecture we deploy: **WISE-4210** sub-GHz wireless sensor nodes (and **WISE-4012** Wi-Fi nodes where there is site power) on battery or a small solar panel, a **UTX-3117** fanless IoT gateway at the compound, and **WISE-PaaS** or a **WebAccess** dashboard at the centre. It builds on our [remote tank level monitoring example](/applications/remote-tank-level-monitoring) and our [wireless instrument network example](/applications/wireless-instrument-network)."
+      ],
+      "footprint": {
+        "label": "On the tank farm",
+        "rows": [
+          {
+            "have": "Tank and pipeline pressure points",
+            "haveIcon": "tank",
+            "how": "fitted with",
+            "add": "Modbus RTU level and pressure sensors",
+            "addIcon": "transmitter"
+          },
+          {
+            "have": "No power at the bund",
+            "haveIcon": "battery",
+            "how": "solved by",
+            "add": "WISE-4210 battery / solar node",
+            "addIcon": "signal"
+          },
+          {
+            "have": "Compound with site power",
+            "haveIcon": "building",
+            "how": "hosts",
+            "add": "UTX-3117 edge gateway",
+            "addIcon": "gateway"
+          },
+          {
+            "have": "Cellular backhaul",
+            "haveIcon": "cloud",
+            "how": "carries",
+            "add": "MQTT to WISE-PaaS / WebAccess",
+            "addIcon": "dashboard"
+          },
+          {
+            "have": "Tanks, valves and pipework",
+            "haveIcon": "pipe",
+            "how": "left as they are"
+          }
+        ]
+      }
+    },
+    {
+      "type": "diagram",
+      "variant": "chain",
+      "eyebrow": "System architecture",
+      "heading": "From a tank nobody visits *to a spill alarm*",
+      "intro": "The nodes sleep between readings; the gateway does the talking.",
+      "nodes": [
+        {
+          "icon": "transmitter",
+          "title": "Level and pressure sensors",
+          "note": "Radar or hydrostatic level, pipeline pressure transmitters, Modbus RTU or 4–20 mA"
+        },
+        {
+          "icon": "signal",
+          "title": "WISE-4210 / WISE-4012 wireless nodes",
+          "via": "Modbus RTU / analog",
+          "note": "Proprietary sub-GHz (WISE-4210) for kilometre-range links on battery or solar; Wi-Fi (WISE-4012) where there is power"
+        },
+        {
+          "icon": "gateway",
+          "title": "UTX-3117 IoT gateway",
+          "via": "Sub-GHz / Wi-Fi to the gateway",
+          "note": "Rugged fanless, wide-temperature gateway at the compound; aggregates the nodes and runs the edge logic"
+        },
+        {
+          "icon": "cloud",
+          "title": "Cellular MQTT backhaul",
+          "via": "MQTT over 4G",
+          "note": "Small payloads on a schedule, immediate publish on an alarm"
+        },
+        {
+          "icon": "dashboard",
+          "title": "WISE-PaaS / WebAccess dashboard",
+          "via": "Cloud or on-premise",
+          "note": "Tank inventory, pipeline pressure trends, high-level and rate-of-change spill alarms to a rota"
+        }
+      ],
+      "footnote": "A node reporting every fifteen minutes runs for years on its battery; an alarm wakes it immediately."
+    },
+    {
+      "type": "bom",
+      "eyebrow": "Bill of materials",
+      "heading": "Advantech parts *in this architecture*",
+      "intro": "One node per measurement point, one gateway per compound.",
+      "rows": [
+        {
+          "partNumber": "WISE-4210",
+          "role": "Battery / solar powered wireless sensing",
+          "description": "Proprietary sub-GHz IoT wireless sensor node with Modbus RTU and analog inputs; battery or solar powered for points with no mains."
+        },
+        {
+          "partNumber": "WISE-4012",
+          "role": "Wi-Fi wireless sensing",
+          "description": "Wi-Fi IoT wireless I/O node for measurement points within reach of site power and Wi-Fi."
+        },
+        {
+          "partNumber": "UTX-3117",
+          "role": "Hazardous area edge gateway",
+          "description": "Rugged fanless IoT gateway with wide-temperature operation, aggregating the nodes and publishing MQTT over cellular."
+        },
+        {
+          "partNumber": "WISE-PaaS / WebAccess Dashboard",
+          "role": "Cloud and edge interface",
+          "description": "Advantech's IoT cloud platform or WebAccess dashboard for tank inventory, pipeline pressure and real-time spill alarms."
+        }
+      ],
+      "footnote": "Hazardous-area certification of the sensors and node enclosures is confirmed against the zone drawing for each site."
+    },
+    {
+      "type": "features",
+      "heading": "What the farm *gains*",
+      "intro": "Telemetry that costs a battery, not a trench.",
+      "columns": "2",
+      "items": [
+        {
+          "icon": "gauge",
+          "title": "Modbus RTU sensor integration",
+          "description": "Existing Modbus level and pressure transmitters connect to the node directly; nothing proprietary is required at the tank."
+        },
+        {
+          "icon": "signal",
+          "title": "Cellular MQTT payload delivery",
+          "description": "Compact MQTT messages over 4G keep airtime and cost low while delivering every reading to the dashboard."
+        },
+        {
+          "icon": "shield",
+          "title": "Low power draw",
+          "description": "Sub-GHz nodes sleep between readings and run for years on battery, or indefinitely on a small solar panel."
+        },
+        {
+          "icon": "cog",
+          "title": "Real-time high-level spill prevention alarms",
+          "description": "High-level and rate-of-change alarms publish immediately and escalate to the standby engineer's phone."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Common questions *about tank farm telemetry*",
+      "items": [
+        {
+          "q": "How far will the sub-GHz link reach?",
+          "a": [
+            "Line-of-sight across a tank farm is typically kilometres; we confirm it with a site survey before quoting, and place the UTX-3117 where it sees every node."
+          ]
+        },
+        {
+          "q": "Can it run entirely in the cloud, with no server on site?",
+          "a": [
+            "Yes. The gateway publishes MQTT to WISE-PaaS and the dashboard is a browser; an on-premise WebAccess server is an option where data must stay on site."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "variant": "dark",
+      "eyebrow": "Next step",
+      "heading": "Send us the tank list and a site plan, and *we will place every node and the gateway.*",
+      "body": "A radio survey, a node per measurement point, and a spill-alarm rota configured with real names before handover.",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "WhatsApp +971 50 108 2323",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20please%20quote%20the%20WISE-4210%20tank%20farm%20monitoring%20architecture%20for%20my%20site.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    }
+  ]
+}

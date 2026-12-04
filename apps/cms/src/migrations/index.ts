@@ -4,6 +4,7 @@ import * as migration_20260820_023215_industries_blocks from './20260820_023215_
 import * as migration_20260905_074435_page_blocks from './20260905_074435_page_blocks';
 import * as migration_20261008_101130_inner_pages from './20261008_101130_inner_pages';
 import * as migration_20261031_081203_industries_links_logo_descriptions from './20261031_081203_industries_links_logo_descriptions';
+import * as migration_20261204_122551_bom_application_notes from './20261204_122551_bom_application_notes';
 
 export const migrations = [
   {
@@ -34,6 +35,11 @@ export const migrations = [
   {
     up: migration_20261031_081203_industries_links_logo_descriptions.up,
     down: migration_20261031_081203_industries_links_logo_descriptions.down,
-    name: '20261031_081203_industries_links_logo_descriptions'
+    name: '20261031_081203_industries_links_logo_descriptions',
+  },
+  {
+    up: migration_20261204_122551_bom_application_notes.up,
+    down: migration_20261204_122551_bom_application_notes.down,
+    name: '20261204_122551_bom_application_notes'
   },
 ];

@@ -1,0 +1,223 @@
+{
+  "order": 2,
+  "title": "Unmanned Electrical Substation and Energy Management with Advantech ECU-4784",
+  "slug": "solutions/application-notes/unmanned-substation-energy-management",
+  "cardTitle": "Unmanned Substation & Energy Management",
+  "cardBlurb": "Legacy serial transducers, IED relays and HV breakers consolidated into one IEC 61850-3 compliant SCADA, with sub-second trip logging.",
+  "cardImage": "oil-refinery.jpg",
+  "sectors": [
+    "Power",
+    "Utilities",
+    "Microgrid"
+  ],
+  "meta": {
+    "title": "Advantech ECU-4784 Substation Automation & IEC 61850 Gateway UAE | General Tech Automation",
+    "description": "Application note: Advantech ECU-4784 power automation server, ECU-4553 communication gateway, ADAM-3600 and ADAM-4055 for unmanned substation and microgrid monitoring in the UAE. DNP3 to IEC 61850 mapping, BOM and architecture."
+  },
+  "layout": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "eyebrow": "Application note · Advantech",
+      "heading": "Unmanned Electrical Substation and Energy Management *with Advantech ECU-4784*",
+      "subheading": "Transmission • Distribution Automation • Microgrid Monitoring • IEC 61850-3 / IEEE 1613 • UAE",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "Inquire on WhatsApp (+971 50 108 2323)",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20I%20am%20interested%20in%20the%20ECU-4784%20substation%20automation%20application%20note.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "lede": true,
+      "mediaPosition": "left",
+      "body": [
+        "A distribution substation that was built in three phases over twenty years has serial transducers from the first, IED protection relays from the second and a row of high-voltage breakers whose trip contacts go to a lamp panel nobody watches. Each generation speaks its own protocol, and the one thing the operator wants — every event, timestamped, on one screen — is the thing none of them does alone.",
+        "**The challenge** is to consolidate legacy serial transducers, IED relays and HV circuit breakers into a centralised SCADA, on hardware that meets IEC 61850-3 and IEEE 1613 for the electrical substation environment, and to log a protection trip to the sub-second so a fault can be sequenced afterwards.",
+        "This note describes the Advantech architecture we deploy: an **ECU-4784** power automation server as the substation computer, an **ECU-4553** communication gateway gathering the serial IEDs, and **ADAM-3600** and **ADAM-4055** for the transducers and breaker contacts that have no protocol at all. It pairs with our [plant energy monitoring example](/applications/plant-energy-monitoring) and our [custom control panel service](/service/custom-control-panel-design-manufacturing-uae)."
+      ],
+      "footprint": {
+        "label": "In the substation",
+        "rows": [
+          {
+            "have": "Serial IED relays",
+            "haveIcon": "cabinet",
+            "how": "gathered by",
+            "add": "ECU-4553 gateway",
+            "addIcon": "gateway"
+          },
+          {
+            "have": "Legacy 4–20 mA transducers",
+            "haveIcon": "meter",
+            "how": "read by",
+            "add": "ADAM-3600",
+            "addIcon": "logger"
+          },
+          {
+            "have": "Breaker trip and status contacts",
+            "haveIcon": "alert",
+            "how": "landed on",
+            "add": "ADAM-4055 isolated DI/O",
+            "addIcon": "logger"
+          },
+          {
+            "have": "Relay room rack",
+            "haveIcon": "building",
+            "how": "hosts",
+            "add": "ECU-4784 substation server",
+            "addIcon": "cpu"
+          },
+          {
+            "have": "Breakers and protection settings",
+            "haveIcon": "shield",
+            "how": "left as they are"
+          }
+        ]
+      }
+    },
+    {
+      "type": "diagram",
+      "variant": "chain",
+      "eyebrow": "System architecture",
+      "heading": "Three generations of equipment, *one SCADA*",
+      "intro": "The gateway and the I/O modules translate; the substation server consolidates and publishes IEC 61850 upward.",
+      "nodes": [
+        {
+          "icon": "meter",
+          "title": "Legacy transducers and breaker contacts",
+          "note": "kW, kVAr, current and voltage transducers; breaker open/closed/tripped contacts"
+        },
+        {
+          "icon": "logger",
+          "title": "ADAM-3600 and ADAM-4055",
+          "via": "4–20 mA, isolated DI/DO",
+          "note": "Analog transducers on the ADAM-3600; 16-channel isolated digital I/O for breaker status and trip notification on the ADAM-4055"
+        },
+        {
+          "icon": "gateway",
+          "title": "ECU-4553 communication gateway",
+          "via": "16× isolated COM, DNP3 / Modbus",
+          "note": "ARM Cortex-A8, 4× LAN, 16 isolated serial ports, RT-Linux; polls the IEDs and the ADAM modules"
+        },
+        {
+          "icon": "cpu",
+          "title": "ECU-4784 power automation server",
+          "via": "Redundant LAN",
+          "note": "IEC 61850-3 and IEEE 1613 certified, Intel Core i7, redundant power, isolated LAN and serial; maps DNP3.0 to IEC 61850"
+        },
+        {
+          "icon": "screen",
+          "title": "Centralised SCADA",
+          "via": "IEC 61850 MMS / IEC 104",
+          "note": "Sequence of events, energy management and alarm escalation at the control centre"
+        }
+      ],
+      "footnote": "Surge isolation on every serial and I/O port is what lets this hardware sit in the relay room rather than in a separate IT enclosure."
+    },
+    {
+      "type": "bom",
+      "eyebrow": "Bill of materials",
+      "heading": "Advantech parts *in this architecture*",
+      "intro": "Sized for one substation; the server scales to several bays.",
+      "rows": [
+        {
+          "partNumber": "ECU-4784",
+          "role": "Substation power automation computer",
+          "description": "IEC 61850-3 and IEEE 1613 certified power automation server with Intel Core i7, redundant power supplies, and isolated LAN and serial ports."
+        },
+        {
+          "partNumber": "ECU-4553",
+          "role": "Substation communication gateway",
+          "description": "ARM Cortex-A8 communication management computer with 4× LAN and 16× isolated COM ports on RT-Linux, for serial IEDs and transducers."
+        },
+        {
+          "partNumber": "ADAM-3600",
+          "role": "Protocol converter and analog I/O",
+          "description": "Intelligent RTU reading legacy analog transducers and converting Modbus to DNP3 / IEC 60870-5-104."
+        },
+        {
+          "partNumber": "ADAM-4055",
+          "role": "Breaker status and trip digital I/O",
+          "description": "16-channel isolated digital I/O module with Modbus, for breaker open/closed/trip contacts and automated trip notification."
+        }
+      ],
+      "footnote": "Protection relays, CTs and VTs remain the switchgear OEM's; this architecture reads them."
+    },
+    {
+      "type": "features",
+      "heading": "What the substation server *delivers*",
+      "intro": "The capabilities that justify certified hardware in the relay room.",
+      "columns": "2",
+      "items": [
+        {
+          "icon": "network",
+          "title": "DNP3.0 to IEC 61850 protocol mapping",
+          "description": "Legacy IEDs and ADAM I/O are presented upward as IEC 61850 logical nodes, so the centre sees one model regardless of what sits below."
+        },
+        {
+          "icon": "gauge",
+          "title": "Sub-second protection trip logging",
+          "description": "Breaker trips are timestamped at the ADAM-4055 and sequenced on the ECU-4784, which is what makes a post-fault analysis possible."
+        },
+        {
+          "icon": "shield",
+          "title": "High-voltage surge isolation",
+          "description": "Isolated serial, LAN and I/O ports rated for the substation environment, with redundant power on the server."
+        },
+        {
+          "icon": "cpu",
+          "title": "Automated breaker trip notification",
+          "description": "A trip raises an alarm to the SCADA and the standby engineer's phone within the same second it is logged."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Common questions *about substation automation*",
+      "items": [
+        {
+          "q": "Do we have to replace the old relays?",
+          "a": [
+            "No. The ECU-4553 polls them on their existing serial protocols and the ECU-4784 maps the result into IEC 61850, so the switchgear and its settings stay as they are."
+          ]
+        },
+        {
+          "q": "Is this suitable for a microgrid with solar and generators?",
+          "a": [
+            "Yes. The same server consolidates the inverters, the generator controllers and the utility incomer, and the energy management view runs on top of it."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "variant": "dark",
+      "eyebrow": "Next step",
+      "heading": "Send us the single-line diagram, and *we will map every device onto the ECU-4784.*",
+      "body": "A protocol audit of the existing relays and transducers, an IEC 61850 data model, and a panel built and tested in our workshop before it goes to site.",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "WhatsApp +971 50 108 2323",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20please%20quote%20the%20ECU-4784%20substation%20automation%20architecture%20for%20my%20site.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    }
+  ]
+}

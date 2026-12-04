@@ -1,4 +1,5 @@
 export { ApplicationIndex } from './ApplicationIndex'
+export { BillOfMaterials } from './BillOfMaterials'
 export { CallToAction } from './CallToAction'
 export { ContactBlock } from './ContactBlock'
 export { Coverage } from './Coverage'

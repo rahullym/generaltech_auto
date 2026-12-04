@@ -27,7 +27,7 @@
       "actions": [
         {
           "label": "Arrange an assessment",
-          "url": "tel:+97165436933",
+          "url": "tel:+971501082323",
           "appearance": "primary"
         },
         {
@@ -247,8 +247,8 @@
       "body": "A failed motor doesn't have to mean a full replacement. Reach out to General Tech Automation with the details of your motor and its fault, and our Servo Motor Specialist will call back with a diagnosis window and an estimate, typically within the same 24 to 48 hour window we quote every client.",
       "actions": [
         {
-          "label": "Call +971 6 5436933",
-          "url": "tel:+97165436933",
+          "label": "Call +971 50 108 2323",
+          "url": "tel:+971501082323",
           "appearance": "primary"
         },
         {

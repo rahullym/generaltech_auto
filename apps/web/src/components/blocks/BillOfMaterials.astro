@@ -1,0 +1,115 @@
+---
+/**
+ * The bill of materials on an application note.
+ *
+ * A table on a wide screen; on a phone each part becomes a card, because four
+ * columns of part numbers and descriptions do not fit in 360px and a table
+ * that scrolls sideways hides the column a visitor came for. Every row ends in
+ * a "Request datasheet" link that opens WhatsApp with the part already named,
+ * and the two enquiry buttons sit under the table — the datasheets themselves
+ * are not hosted here.
+ */
+import Button from '../Button.astro'
+import SectionHeader from '../SectionHeader.astro'
+
+interface Props {
+  eyebrow?: string | null
+  heading?: string | null
+  intro?: string | null
+  footnote?: string | null
+  rows: { id?: string; partNumber: string; role: string; description?: string | null }[]
+}
+
+const { eyebrow, heading, intro, footnote, rows = [] } = Astro.props
+
+// The enquiry mobile; wa.me needs the bare international number.
+const WHATSAPP = '971501082323'
+const TEL = 'tel:+971501082323'
+const parts = rows.map((row) => row.partNumber).join(', ')
+const whatsapp = (text: string) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`
+const actions = [
+  { type: 'custom', label: 'Request a technical quote', url: '/contact_us', appearance: 'primary' },
+  {
+    type: 'custom',
+    label: 'Inquire on WhatsApp (+971 50 108 2323)',
+    url: whatsapp(`Hello General Tech, I would like a quote for: ${parts}`),
+    appearance: 'secondary',
+    newTab: true,
+  },
+] as const
+---
+
+<section class="border-t border-gray-100 bg-white px-6 py-24 md:px-12 lg:py-32">
+  <div class="mx-auto max-w-7xl">
+    {
+      (heading || intro) && (
+        <SectionHeader eyebrow={eyebrow ?? 'Bill of materials'} heading={heading ?? ''} intro={intro ?? undefined} align="split" />
+      )
+    }
+
+    <div class="overflow-hidden rounded-[26px] border border-gray-200">
+      <table class="hidden w-full border-collapse text-left md:table">
+        <thead class="bg-gray-50 text-[11px] font-bold uppercase tracking-[0.2em] text-general-black">
+          <tr>
+            <th scope="col" class="px-6 py-4">Part number</th>
+            <th scope="col" class="px-6 py-4">Role</th>
+            <th scope="col" class="px-6 py-4">Description</th>
+            <th scope="col" class="px-6 py-4"><span class="sr-only">Datasheet</span></th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-100 text-[14.5px] leading-[1.7] text-general-black">
+          {
+            rows.map((row) => (
+              <tr class="align-top">
+                <th scope="row" class="whitespace-nowrap px-6 py-5 font-mono text-[15px] font-bold text-general-red">
+                  {row.partNumber}
+                </th>
+                <td class="px-6 py-5 font-semibold">{row.role}</td>
+                <td class="px-6 py-5">{row.description}</td>
+                <td class="whitespace-nowrap px-6 py-5">
+                  <a
+                    href={whatsapp(`Hello General Tech, please send the ${row.partNumber} datasheet.`)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-[12px] font-bold uppercase tracking-[0.12em] text-general-red hover:text-general-black"
+                  >
+                    Request datasheet
+                  </a>
+                </td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+
+      <ul class="divide-y divide-gray-100 md:hidden">
+        {
+          rows.map((row) => (
+            <li class="flex flex-col gap-2 p-5 text-[14.5px] leading-[1.7] text-general-black">
+              <span class="font-mono text-[15px] font-bold text-general-red">{row.partNumber}</span>
+              <span class="font-semibold">{row.role}</span>
+              {row.description && <span>{row.description}</span>}
+              <a
+                href={whatsapp(`Hello General Tech, please send the ${row.partNumber} datasheet.`)}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-1 text-[12px] font-bold uppercase tracking-[0.12em] text-general-red"
+              >
+                Request datasheet
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+
+    {footnote && <p class="mt-6 max-w-3xl text-[13.5px] leading-[1.8] text-general-black/70">{footnote}</p>}
+
+    <div class="mt-10 flex flex-col gap-4 sm:flex-row">
+      {actions.map((link) => <Button link={link} class="w-full sm:w-auto" />)}
+      <a href={TEL} class="self-center text-[13px] font-bold uppercase tracking-[0.1em] text-general-black hover:text-general-red">
+        Call +971 50 108 2323
+      </a>
+    </div>
+  </div>
+</section>

@@ -127,8 +127,8 @@ const PROCESS_STEPS: [string, string][] = [
   ],
 ]
 
-const PHONE = '+971 6 543 6933'
-const TEL = 'tel:+97165436933'
+const PHONE = '+971 50 108 2323'
+const TEL = 'tel:+971501082323'
 
 const callAction = (label: string) => ({
   link: { type: 'custom', label, url: TEL, appearance: 'primary' },
@@ -412,7 +412,7 @@ const run = async () => {
     meta: {
       title: 'Industrial Automation Engineering Company in UAE',
       description:
-        'General Tech Automation delivers PLC logic design, control architecture, HMI development and Industry 4.0 engineering across the UAE. Call +971 6 543 6933.',
+        'General Tech Automation delivers PLC logic design, control architecture, HMI development and Industry 4.0 engineering across the UAE. Call +971 50 108 2323.',
     },
   }
 
