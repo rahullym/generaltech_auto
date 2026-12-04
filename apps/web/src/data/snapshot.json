@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T12:39:34.322Z",
+  "generatedAt": "2026-12-04T12:44:44.540Z",
   "collections": {
     "pages": [
       {
@@ -1070,7 +1070,7 @@
           "description": "How conveyor and sortation control is built — zoned accumulation, barcode scanning and divert logic, VFD-driven sections, and safety that does not stop the whole hall.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.926Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.926Z",
         "_status": "published"
       },
@@ -2170,7 +2170,7 @@
           "description": "How a plant gets its instrument calibration under control — a verified instrument register, risk-based intervals, traceable field calibration and audit-ready records.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.889Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.889Z",
         "_status": "published"
       },
@@ -3181,7 +3181,7 @@
           "description": "How chemical dosing is automated — analysers for residual and pH, flow-paced and feedback control, dosing pump integration, and alarms that catch a failed dose.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.851Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.851Z",
         "_status": "published"
       },
@@ -4246,7 +4246,7 @@
           "description": "How a fixed gas detection system is designed and maintained — detector selection and placement, a certified controller, alarm and shutdown logic, and calibration records.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.816Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.815Z",
         "_status": "published"
       },
@@ -5232,7 +5232,7 @@
           "description": "How furnace and oven temperature control is put right — thermocouple selection and drift, multi-zone tuning, temperature uniformity surveys and recorded profiles.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.779Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.779Z",
         "_status": "published"
       },
@@ -6220,7 +6220,7 @@
           "description": "How OEE and downtime monitoring is put on a line — counting from the machines themselves, capturing a reason for every stop, and reporting losses that can be acted on.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.742Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.742Z",
         "_status": "published"
       },
@@ -7192,7 +7192,7 @@
           "description": "How an older machine is brought to a current safety standard — risk assessment, safety relays or controllers, guard interlocks and light curtains, and validation.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.705Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.704Z",
         "_status": "published"
       },
@@ -8202,7 +8202,7 @@
           "description": "How variable speed drives are retrofitted to fixed-speed pumps and fans — surveying the duty, sizing the drive, harmonics and cabling, and proving the saving.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.667Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.666Z",
         "_status": "published"
       },
@@ -9299,7 +9299,7 @@
           "description": "How batch control is put on a process — recipes held in the controller, phases and interlocks, and an electronic batch record produced as the batch runs.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.629Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.629Z",
         "_status": "published"
       },
@@ -10280,7 +10280,7 @@
           "description": "How continuous temperature monitoring is put on cold stores and chillers — calibrated probes, wireless logging, escalating alarms and audit-ready records.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.591Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.591Z",
         "_status": "published"
       },
@@ -11314,7 +11314,7 @@
           "description": "How unmanned pump stations are brought onto one SCADA screen — RTUs, cellular or radio telemetry, alarms that reach a standby engineer, and duty rotation.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.547Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.547Z",
         "_status": "published"
       },
@@ -12439,7 +12439,7 @@
           "description": "How compressed air monitoring is put on a plant — flow and pressure metering at the compressor and the branches, with out-of-hours logging that finds leaks.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.511Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.510Z",
         "_status": "published"
       },
@@ -13409,7 +13409,7 @@
           "description": "How a wireless instrument network is designed and installed across a tank farm — site survey, mesh design, gateway integration and the points where cable still wins.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.475Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.474Z",
         "_status": "published"
       },
@@ -14568,7 +14568,7 @@
           "description": "How plant-wide energy monitoring is built — sub-metering at the distribution boards, power quality logging, and dashboards that tie consumption to production.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.439Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.438Z",
         "_status": "published"
       },
@@ -15693,7 +15693,7 @@
           "description": "How a custom control panel and HMI ties a packaging line together — filler, capper, labeller and conveyors under one sequence, built and tested before it ships.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.401Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.401Z",
         "_status": "published"
       },
@@ -16812,7 +16812,7 @@
           "description": "How condition monitoring is put on rotating equipment — vibration and temperature sensors, drive data and alarm thresholds that turn a failure into a planned repair.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.363Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.362Z",
         "_status": "published"
       },
@@ -17922,7 +17922,7 @@
           "description": "How a CNC control retrofit is done — replacing the control, drives and motors on a mechanically sound machine tool, and re-proving accuracy afterwards.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.322Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.322Z",
         "_status": "published"
       },
@@ -19206,7 +19206,7 @@
           "description": "How a production line is moved off an end-of-life PLC — documenting the existing logic, converting it, and cutting over inside a planned shutdown.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.276Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.276Z",
         "_status": "published"
       },
@@ -20205,7 +20205,7 @@
           "description": "How remote tank level monitoring is put together — radar and hydrostatic transmitters, telemetry and alarms, for tanks on sites with no cabling and no permanent staff.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.186Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.186Z",
         "_status": "published"
       },
@@ -21288,7 +21288,7 @@
           "description": "How steam flow monitoring is put on a factory boiler in the UAE — vortex flowmeters, a datalogger and a cloud dashboard, installed inside a shutdown window.",
           "image": null
         },
-        "updatedAt": "2026-10-08T10:07:59.136Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.135Z",
         "_status": "published"
       },
@@ -22273,7 +22273,7 @@
           "title": "Wireless Plant Network Support UAE Services",
           "description": "Wireless Plant Network Support UAE from General Tech Automation. WirelessHART gateway integration, secure plant-wide wireless networks, 24/7 support."
         },
-        "updatedAt": "2026-10-27T10:45:12.226Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.102Z",
         "_status": "published"
       },
@@ -23354,7 +23354,7 @@
           "title": "Industrial Retrofit Solutions in UAE | GTA",
           "description": "Industrial Retrofit Solutions in UAE for VFDs, PLCs and control panels. Modernize aging equipment across Dubai, Sharjah & Abu Dhabi."
         },
-        "updatedAt": "2026-10-27T10:45:12.226Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.069Z",
         "_status": "published"
       },
@@ -25434,7 +25434,7 @@
           "title": "PLC Programming Services in UAE | General Tech",
           "description": "PLC Programming Services in UAE for ladder logic, structured text and new machine builds. Serving Dubai, Sharjah & Abu Dhabi. Get a quote."
         },
-        "updatedAt": "2026-10-27T10:45:12.226Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:59.006Z",
         "_status": "published"
       },
@@ -26515,7 +26515,7 @@
           "title": "PLC Maintenance and Troubleshooting Services UAE",
           "description": "PLC Maintenance and Troubleshooting Services in UAE for Siemens, Allen Bradley & ABB systems. Fast fault diagnosis across Dubai & Sharjah."
         },
-        "updatedAt": "2026-10-27T10:45:12.226Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:58.975Z",
         "_status": "published"
       },
@@ -27322,7 +27322,7 @@
           "title": "Measurement Preventative Services in UAE | General Tech",
           "description": "Measurement Preventative Services in UAE: gas analyzer, custody transfer & metering maintenance with fast response across Dubai, Sharjah, Abu Dhabi."
         },
-        "updatedAt": "2026-10-27T10:45:12.226Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:58.936Z",
         "_status": "published"
       },
@@ -28129,7 +28129,7 @@
           "title": "Main Instrument Supplier in UAE | General Tech Automation",
           "description": "Main Instrument Supplier in UAE: capital project instrumentation, control valves & bulk supply with cost certainty across Dubai, Sharjah, Abu Dhabi."
         },
-        "updatedAt": "2026-10-27T10:45:12.226Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:58.895Z",
         "_status": "published"
       },
@@ -28936,7 +28936,7 @@
           "title": "Industrial IoT Services in UAE | General Tech Automation",
           "description": "Get expert Industrial IoT Services in UAE: smart sensors, predictive maintenance & real-time monitoring across Dubai, Sharjah, Abu Dhabi & Fujairah."
         },
-        "updatedAt": "2026-10-27T10:45:12.226Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:58.853Z",
         "_status": "published"
       },
@@ -29910,7 +29910,7 @@
           "title": "Field Instrumentation Services and Support UAE | GTA",
           "description": "Field Instrumentation Services and Support UAE by General Tech Automation. Commissioning, calibration & loop testing in 1-2 days. Get a quote today."
         },
-        "updatedAt": "2026-10-27T10:45:12.226Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:58.810Z",
         "_status": "published"
       },
@@ -30902,7 +30902,7 @@
           "title": "Digital Transformation Services UAE | GTA",
           "description": "Digital Transformation Services UAE from General Tech Automation. IT-OT integration, IoT, analytics & cyber security with Emerson. Get a roadmap today."
         },
-        "updatedAt": "2026-10-27T10:45:12.226Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:58.772Z",
         "_status": "published"
       },
@@ -31913,7 +31913,7 @@
           "title": "Custom Control Panel Design & Manufacturing UAE | GTA",
           "description": "Custom Control Panel Design & Manufacturing UAE by General Tech Automation. VFD, PLC, MCC & switchgear panels built in 10-15 days. Get a fixed quote today."
         },
-        "updatedAt": "2026-10-27T10:45:12.226Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:58.736Z",
         "_status": "published"
       },
@@ -32688,7 +32688,7 @@
           "title": "Measurement Commissioning and Start-Up Services UAE",
           "description": "Measurement Commissioning and Start-Up Services UAE from General Tech Automation — accurate installation, testing & operator training, on schedule."
         },
-        "updatedAt": "2026-10-27T10:45:12.226Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:58.694Z",
         "_status": "published"
       },
@@ -33463,7 +33463,7 @@
           "title": "CNC Machine Repair Services UAE | General Tech Automation",
           "description": "CNC Machine Repair Services UAE from General Tech Automation — expert control, servo, spindle & PLC repair with fast turnaround across the GCC."
         },
-        "updatedAt": "2026-10-27T10:45:12.226Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:58.653Z",
         "_status": "published"
       },
@@ -34327,7 +34327,7 @@
           "title": "Industrial Automation Solutions UAE | GTA",
           "description": "Industrial Automation Solutions UAE for DeltaV DCS, PLC and SCADA, and process control. Serving Dubai, Sharjah & Abu Dhabi."
         },
-        "updatedAt": "2026-10-27T10:45:12.226Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:58.613Z",
         "_status": "published"
       },
@@ -35619,7 +35619,7 @@
           "title": "Asset Data Management Services in UAE | GTA",
           "description": "Asset Data Management Services in UAE for calibration records, tag tracking and maintenance history. Serving Dubai, Sharjah & Abu Dhabi."
         },
-        "updatedAt": "2026-10-27T10:45:12.226Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:58.568Z",
         "_status": "published"
       },
@@ -36893,7 +36893,7 @@
           "title": "AMC Services for Panels, VFD, UPS & Servo Drives UAE",
           "description": "AMC Services for Panels, VFD, UPS & Servo Drives in UAE — planned, proactive maintenance across Dubai, Abu Dhabi & Sharjah. Get a quote today."
         },
-        "updatedAt": "2026-10-27T10:45:12.226Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-10-08T10:07:58.503Z",
         "_status": "published"
       },
@@ -37085,7 +37085,7 @@
           "description": "Contact General Tech Automation UAE by phone, email, or the form below to request an automation service quote or ask a question. Response within one business day.",
           "image": null
         },
-        "updatedAt": "2026-10-30T07:17:09.255Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-09-05T07:22:38.845Z",
         "_status": "published"
       },
@@ -37813,7 +37813,7 @@
           "description": "General Tech Automation is an industrial electronics repair company in UAE, headquartered in Sharjah, restoring drives, servo motors, PLCs, and control system electronics.",
           "image": null
         },
-        "updatedAt": "2026-10-30T07:17:09.255Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-09-05T07:22:38.506Z",
         "_status": "published"
       },
@@ -38395,7 +38395,7 @@
           "description": "Industrial Automation Applications by Industry UAE — control, instrumentation & automation support for oil & gas, automotive, pharma & more.",
           "image": null
         },
-        "updatedAt": "2026-10-30T07:17:09.255Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-09-05T07:21:52.345Z",
         "_status": "published"
       },
@@ -38992,7 +38992,7 @@
           "description": "Factory-authorized repair, maintenance and automation support for PLCs, servo motors, drives and panels — delivered across Dubai, Sharjah and Abu Dhabi.",
           "image": null
         },
-        "updatedAt": "2026-10-30T07:17:09.255Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-09-05T07:21:52.306Z",
         "_status": "published"
       },
@@ -42796,7 +42796,7 @@
           "description": "Industrial automation brands we service in UAE across drives, control panels, sensors, and safety systems — repair, parts and integration from our Sharjah facility.",
           "image": null
         },
-        "updatedAt": "2026-11-16T10:00:00.000Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-09-05T07:21:52.249Z",
         "_status": "published"
       },
@@ -43471,7 +43471,7 @@
           "description": "General Tech Automation is an industrial automation spare parts supplier in UAE, stocking drives, servo motors, PLC and HMI components, and control panel parts in Sharjah.",
           "image": null
         },
-        "updatedAt": "2026-10-30T07:17:09.255Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-09-05T07:21:52.206Z",
         "_status": "published"
       },
@@ -43779,8 +43779,8 @@
                 "id": "6a9be49099b931aa753ca920",
                 "link": {
                   "type": "custom",
-                  "label": "Call +971 6 543 6933",
-                  "url": "tel:+97165436933",
+                  "label": "Call +971 50 108 2323",
+                  "url": "tel:+971501082323",
                   "newTab": null,
                   "appearance": "primary"
                 }
@@ -44421,8 +44421,8 @@
                 "id": "6a869a27aebaed7b27aec267",
                 "link": {
                   "type": "custom",
-                  "label": "Get a free site assessment — Call +971 6 543 6933",
-                  "url": "tel:+97165436933",
+                  "label": "Get a free site assessment — Call +971 50 108 2323",
+                  "url": "tel:+971501082323",
                   "newTab": null,
                   "appearance": "primary"
                 }
@@ -47976,8 +47976,8 @@
                 "id": "6a869a27aebaed7b27aec27b",
                 "link": {
                   "type": "custom",
-                  "label": "Call +971 6 543 6933",
-                  "url": "tel:+97165436933",
+                  "label": "Call +971 50 108 2323",
+                  "url": "tel:+971501082323",
                   "newTab": null,
                   "appearance": "primary"
                 }
@@ -48000,10 +48000,10 @@
         },
         "meta": {
           "title": "Industrial Automation Engineering Company in UAE",
-          "description": "General Tech Automation delivers PLC logic design, control architecture, HMI development and Industry 4.0 engineering across the UAE. Call +971 6 543 6933.",
+          "description": "General Tech Automation delivers PLC logic design, control architecture, HMI development and Industry 4.0 engineering across the UAE. Call +971 50 108 2323.",
           "image": null
         },
-        "updatedAt": "2026-12-04T12:39:34.322Z",
+        "updatedAt": "2026-12-04T12:44:44.540Z",
         "createdAt": "2026-08-18T08:53:50.868Z",
         "_status": "published"
       },
