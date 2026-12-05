@@ -46,7 +46,7 @@ export const serviceSchema = (page: Page, serviceType?: string) => {
       '@id': ORGANISATION,
       name: 'General Tech Automation',
       url: `${SITE}/`,
-      telephone: '+971-6-543-6933',
+      telephone: '+971-50-108-2323',
       email: 'mathews@generaltechuae.com',
       priceRange: '$$',
       address: {

@@ -16,7 +16,7 @@ export const homeSchema = {
       url: 'https://www.generaltechautomation.ae/',
       description:
         'Industrial automation engineering company in the UAE delivering PLC programming, SCADA development, HMI design, DCS engineering, control panel manufacturing, and Industry 4.0 solutions.',
-      telephone: '+971-6-543-6933',
+      telephone: '+971-50-108-2323',
       priceRange: '$$',
       areaServed: [
         { '@type': 'AdministrativeArea', name: 'Dubai' },

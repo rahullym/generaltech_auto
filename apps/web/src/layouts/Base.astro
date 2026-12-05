@@ -52,8 +52,8 @@ const pageTitle = title
 const pageDescription = description || settings.defaultSeo?.description || settings.tagline
 const pageImage = image ?? settings.defaultSeo?.image ?? '/og-image.png'
 
-// The office line in Site Settings is a landline, so WhatsApp goes to the
-// mobile. wa.me needs a bare international number — no plus or spaces.
+// Same number as Site Settings' contact phone (+971 50 108 2323).
+// wa.me needs a bare international number — no plus or spaces.
 const whatsapp = '971501082323'
 
 // SSR: let the CDN serve published pages while keeping drafts private.
