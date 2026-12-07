@@ -70140,6 +70140,129 @@
                       }
                     ],
                     "direction": "ltr"
+                  },
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "direction": "ltr",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Related Advantech products:",
+                        "format": 1,
+                        "style": "",
+                        "detail": 0,
+                        "mode": "normal",
+                        "version": 1
+                      },
+                      {
+                        "type": "text",
+                        "text": " ",
+                        "format": 0,
+                        "style": "",
+                        "detail": 0,
+                        "mode": "normal",
+                        "version": 1
+                      },
+                      {
+                        "type": "link",
+                        "format": "",
+                        "indent": 0,
+                        "version": 3,
+                        "direction": "ltr",
+                        "fields": {
+                          "linkType": "custom",
+                          "url": "https://www.generaltechshop.ae/products/advantech-wireless-i-o-module-wise-4210",
+                          "newTab": false
+                        },
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "WISE-4210 wireless I/O node",
+                            "format": 0,
+                            "style": "",
+                            "detail": 0,
+                            "mode": "normal",
+                            "version": 1
+                          }
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "text": ", ",
+                        "format": 0,
+                        "style": "",
+                        "detail": 0,
+                        "mode": "normal",
+                        "version": 1
+                      },
+                      {
+                        "type": "link",
+                        "format": "",
+                        "indent": 0,
+                        "version": 3,
+                        "direction": "ltr",
+                        "fields": {
+                          "linkType": "custom",
+                          "url": "https://www.generaltechshop.ae/products/advantech-wireless-i-o-module-wise-4012",
+                          "newTab": false
+                        },
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "WISE-4012 wireless I/O node",
+                            "format": 0,
+                            "style": "",
+                            "detail": 0,
+                            "mode": "normal",
+                            "version": 1
+                          }
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "text": ", the UTX-3117 IoT gateway and WISE-PaaS / WebAccess — see the ",
+                        "format": 0,
+                        "style": "",
+                        "detail": 0,
+                        "mode": "normal",
+                        "version": 1
+                      },
+                      {
+                        "type": "link",
+                        "format": "",
+                        "indent": 0,
+                        "version": 3,
+                        "direction": "ltr",
+                        "fields": {
+                          "linkType": "custom",
+                          "url": "https://www.generaltechshop.ae/collections/advantech",
+                          "newTab": false
+                        },
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "full Advantech range",
+                            "format": 0,
+                            "style": "",
+                            "detail": 0,
+                            "mode": "normal",
+                            "version": 1
+                          }
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "text": " on the General Tech shop.",
+                        "format": 0,
+                        "style": "",
+                        "detail": 0,
+                        "mode": "normal",
+                        "version": 1
+                      }
+                    ]
                   }
                 ],
                 "direction": "ltr"
@@ -70520,7 +70643,7 @@
           "description": "Application note: Advantech WISE-4210 / WISE-4012 wireless sensor nodes, UTX-3117 fanless IoT gateway and WISE-PaaS / WebAccess dashboard for remote tank farm, pipeline pressure and tank inventory monitoring in the UAE. Low-power telemetry, BOM and architecture.",
           "image": null
         },
-        "updatedAt": "2026-12-04T12:30:44.787Z",
+        "updatedAt": "2026-12-07T04:19:07.000Z",
         "createdAt": "2026-12-04T12:30:44.786Z",
         "_status": "published"
       },
@@ -70797,6 +70920,97 @@
                       }
                     ],
                     "direction": "ltr"
+                  },
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "direction": "ltr",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Related Advantech products:",
+                        "format": 1,
+                        "style": "",
+                        "detail": 0,
+                        "mode": "normal",
+                        "version": 1
+                      },
+                      {
+                        "type": "text",
+                        "text": " ",
+                        "format": 0,
+                        "style": "",
+                        "detail": 0,
+                        "mode": "normal",
+                        "version": 1
+                      },
+                      {
+                        "type": "link",
+                        "format": "",
+                        "indent": 0,
+                        "version": 3,
+                        "direction": "ltr",
+                        "fields": {
+                          "linkType": "custom",
+                          "url": "https://www.generaltechshop.ae/products/advantech-managed-poe-industrial-ethernet-switch-eki-7710g-2cp",
+                          "newTab": false
+                        },
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "EKI-7710G-2CP managed industrial switch",
+                            "format": 0,
+                            "style": "",
+                            "detail": 0,
+                            "mode": "normal",
+                            "version": 1
+                          }
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "text": ", the MIC-1810 / SRP-PHM420 edge DAQ, WebAccess/MCM and the TPC-1251T panel — see the ",
+                        "format": 0,
+                        "style": "",
+                        "detail": 0,
+                        "mode": "normal",
+                        "version": 1
+                      },
+                      {
+                        "type": "link",
+                        "format": "",
+                        "indent": 0,
+                        "version": 3,
+                        "direction": "ltr",
+                        "fields": {
+                          "linkType": "custom",
+                          "url": "https://www.generaltechshop.ae/collections/advantech",
+                          "newTab": false
+                        },
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "full Advantech range",
+                            "format": 0,
+                            "style": "",
+                            "detail": 0,
+                            "mode": "normal",
+                            "version": 1
+                          }
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "text": " on the General Tech shop.",
+                        "format": 0,
+                        "style": "",
+                        "detail": 0,
+                        "mode": "normal",
+                        "version": 1
+                      }
+                    ]
                   }
                 ],
                 "direction": "ltr"
@@ -71184,7 +71398,7 @@
           "description": "Application note: Advantech MIC-1810 / SRP-PHM420 edge DAQ, WebAccess/MCM machine condition monitoring, TPC-1251T panel and EKI-7710G-2CP switch for predictive maintenance of pumps and rotating assets in UAE desalination and treatment plants.",
           "image": null
         },
-        "updatedAt": "2026-12-04T12:30:44.717Z",
+        "updatedAt": "2026-12-07T04:19:07.000Z",
         "createdAt": "2026-12-04T12:30:44.717Z",
         "_status": "published"
       },
@@ -71443,6 +71657,129 @@
                       }
                     ],
                     "direction": "ltr"
+                  },
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "direction": "ltr",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Related Advantech products:",
+                        "format": 1,
+                        "style": "",
+                        "detail": 0,
+                        "mode": "normal",
+                        "version": 1
+                      },
+                      {
+                        "type": "text",
+                        "text": " ",
+                        "format": 0,
+                        "style": "",
+                        "detail": 0,
+                        "mode": "normal",
+                        "version": 1
+                      },
+                      {
+                        "type": "link",
+                        "format": "",
+                        "indent": 0,
+                        "version": 3,
+                        "direction": "ltr",
+                        "fields": {
+                          "linkType": "custom",
+                          "url": "https://www.generaltechshop.ae/products/advantech-intelligent-rtu-adam-3600",
+                          "newTab": false
+                        },
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "ADAM-3600 intelligent RTU",
+                            "format": 0,
+                            "style": "",
+                            "detail": 0,
+                            "mode": "normal",
+                            "version": 1
+                          }
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "text": ", ",
+                        "format": 0,
+                        "style": "",
+                        "detail": 0,
+                        "mode": "normal",
+                        "version": 1
+                      },
+                      {
+                        "type": "link",
+                        "format": "",
+                        "indent": 0,
+                        "version": 3,
+                        "direction": "ltr",
+                        "fields": {
+                          "linkType": "custom",
+                          "url": "https://www.generaltechshop.ae/products/advantech-remote-i-o-module-adam-4055",
+                          "newTab": false
+                        },
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "ADAM-4055 isolated digital I/O module",
+                            "format": 0,
+                            "style": "",
+                            "detail": 0,
+                            "mode": "normal",
+                            "version": 1
+                          }
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "text": ", and the ECU-4784 and ECU-4553 substation gateways — see the ",
+                        "format": 0,
+                        "style": "",
+                        "detail": 0,
+                        "mode": "normal",
+                        "version": 1
+                      },
+                      {
+                        "type": "link",
+                        "format": "",
+                        "indent": 0,
+                        "version": 3,
+                        "direction": "ltr",
+                        "fields": {
+                          "linkType": "custom",
+                          "url": "https://www.generaltechshop.ae/collections/advantech",
+                          "newTab": false
+                        },
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "full Advantech range",
+                            "format": 0,
+                            "style": "",
+                            "detail": 0,
+                            "mode": "normal",
+                            "version": 1
+                          }
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "text": " on the General Tech shop.",
+                        "format": 0,
+                        "style": "",
+                        "detail": 0,
+                        "mode": "normal",
+                        "version": 1
+                      }
+                    ]
                   }
                 ],
                 "direction": "ltr"
@@ -71823,7 +72160,7 @@
           "description": "Application note: Advantech ECU-4784 power automation server, ECU-4553 communication gateway, ADAM-3600 and ADAM-4055 for unmanned substation and microgrid monitoring in the UAE. DNP3 to IEC 61850 mapping, BOM and architecture.",
           "image": null
         },
-        "updatedAt": "2026-12-04T12:30:44.657Z",
+        "updatedAt": "2026-12-07T04:19:07.000Z",
         "createdAt": "2026-12-04T12:30:44.657Z",
         "_status": "published"
       },
@@ -72100,6 +72437,129 @@
                       }
                     ],
                     "direction": "ltr"
+                  },
+                  {
+                    "type": "paragraph",
+                    "format": "",
+                    "indent": 0,
+                    "version": 1,
+                    "direction": "ltr",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Related Advantech products:",
+                        "format": 1,
+                        "style": "",
+                        "detail": 0,
+                        "mode": "normal",
+                        "version": 1
+                      },
+                      {
+                        "type": "text",
+                        "text": " ",
+                        "format": 0,
+                        "style": "",
+                        "detail": 0,
+                        "mode": "normal",
+                        "version": 1
+                      },
+                      {
+                        "type": "link",
+                        "format": "",
+                        "indent": 0,
+                        "version": 3,
+                        "direction": "ltr",
+                        "fields": {
+                          "linkType": "custom",
+                          "url": "https://www.generaltechshop.ae/products/advantech-intelligent-rtu-adam-3600",
+                          "newTab": false
+                        },
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "ADAM-3600 intelligent RTU",
+                            "format": 0,
+                            "style": "",
+                            "detail": 0,
+                            "mode": "normal",
+                            "version": 1
+                          }
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "text": ", ",
+                        "format": 0,
+                        "style": "",
+                        "detail": 0,
+                        "mode": "normal",
+                        "version": 1
+                      },
+                      {
+                        "type": "link",
+                        "format": "",
+                        "indent": 0,
+                        "version": 3,
+                        "direction": "ltr",
+                        "fields": {
+                          "linkType": "custom",
+                          "url": "https://www.generaltechshop.ae/products/advantech-remote-i-o-module-adam-4117",
+                          "newTab": false
+                        },
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "ADAM-4117 analog input module",
+                            "format": 0,
+                            "style": "",
+                            "detail": 0,
+                            "mode": "normal",
+                            "version": 1
+                          }
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "text": " and the rest of the ADAM series, plus WebAccess/SCADA, IPC-610H and SmartFlex ICR-3200 — see the ",
+                        "format": 0,
+                        "style": "",
+                        "detail": 0,
+                        "mode": "normal",
+                        "version": 1
+                      },
+                      {
+                        "type": "link",
+                        "format": "",
+                        "indent": 0,
+                        "version": 3,
+                        "direction": "ltr",
+                        "fields": {
+                          "linkType": "custom",
+                          "url": "https://www.generaltechshop.ae/collections/advantech",
+                          "newTab": false
+                        },
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "full Advantech range",
+                            "format": 0,
+                            "style": "",
+                            "detail": 0,
+                            "mode": "normal",
+                            "version": 1
+                          }
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "text": " on the General Tech shop.",
+                        "format": 0,
+                        "style": "",
+                        "detail": 0,
+                        "mode": "normal",
+                        "version": 1
+                      }
+                    ]
                   }
                 ],
                 "direction": "ltr"
@@ -72558,7 +73018,7 @@
           "description": "Application note: Advantech ADAM-3600-C2G RTU, ADAM-4117, ICR-3200 LTE router, WebAccess/SCADA and IPC-610H for smart water grid and pumping station telemetry across the UAE and MEA. Exact part numbers, architecture and BOM.",
           "image": null
         },
-        "updatedAt": "2026-12-04T12:30:44.577Z",
+        "updatedAt": "2026-12-07T04:19:07.000Z",
         "createdAt": "2026-12-04T12:30:44.577Z",
         "_status": "published"
       },
