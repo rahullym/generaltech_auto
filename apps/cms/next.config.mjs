@@ -1,4 +1,11 @@
+import { createRequire } from 'node:module'
+
 import { withPayload } from '@payloadcms/next/withPayload'
+
+// AWS Amplify Hosting build (`pnpm run build:amplify`): Next's deployment
+// adapter writes the .amplify bundle. Vercel builds skip it.
+const amplify = process.env.DEPLOY_TARGET === 'amplify'
+const require = createRequire(import.meta.url)
 
 // The admin panel is used through the website's domain, which proxies `/admin`
 // and `/api` here — but its scripts and styles must not come that way. The
@@ -21,6 +28,7 @@ const assetURL =
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   ...(assetURL ? { assetPrefix: assetURL.replace(/\/+$/, '') } : {}),
+  ...(amplify ? { adapterPath: require.resolve('@aws-amplifygen3/adapter-nextjs') } : {}),
   // The CMS renders no public pages of its own; Astro owns the frontend.
   // Only the admin panel and the REST/GraphQL API live here.
   images: {

@@ -14,3 +14,6 @@ media/
 
 # Throwaway theme-comparison route; keep it local, never deploy it.
 apps/web/src/pages/style-lab.astro
+
+# AWS Amplify build output
+.amplify/

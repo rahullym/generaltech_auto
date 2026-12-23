@@ -1,3 +1,5 @@
+import './lib/rds-ca'
+
 import path from 'path'
 import { fileURLToPath } from 'url'
 
@@ -12,6 +14,7 @@ import {
   LinkFeature,
   UploadFeature,
 } from '@payloadcms/richtext-lexical'
+import { s3Storage } from '@payloadcms/storage-s3'
 import { vercelBlobStorage } from '@payloadcms/storage-vercel-blob'
 import { buildConfig } from 'payload'
 import sharp from 'sharp'
@@ -109,6 +112,27 @@ export default buildConfig({
       // than through this app.
       collections: { media: { disablePayloadAccessControl: true } },
       token: process.env.BLOB_READ_WRITE_TOKEN,
+    }),
+    // On AWS uploads go to a private S3 bucket instead, and the app serves them
+    // at /api/media/file/<name>. File names are the same as in the Blob store.
+    s3Storage({
+      enabled: Boolean(process.env.S3_BUCKET),
+      collections: {
+        media: {
+          // Rows copied from Vercel may still hold a Blob address, which
+          // Payload would otherwise return as it is.
+          generateFileURL: ({ filename }) =>
+            `${serverURL}/api/media/file/${encodeURIComponent(filename)}`,
+        },
+      },
+      bucket: process.env.S3_BUCKET || '',
+      config: {
+        region: process.env.S3_REGION || 'us-east-1',
+        credentials: {
+          accessKeyId: process.env.S3_ACCESS_KEY_ID || '',
+          secretAccessKey: process.env.S3_SECRET_ACCESS_KEY || '',
+        },
+      },
     }),
     seoPlugin({
       collections: ['pages', 'posts', 'docs'],

@@ -1,0 +1,53 @@
+# Copies the live Neon database into generaltech_auto on teknoppy-website-dbs and
+# compares row counts. Replaces everything in the target; the source is only read.
+#   aws codebuild start-build --project-name teknoppy-db-tasks --buildspec-override file://scripts/aws-db-copy.yml
+# Redeploy the CMS afterwards so that any newer migrations run.
+version: 0.2
+env:
+  secrets-manager:
+    ADMIN_PW: "teknoppy-website-dbs/admin:password"
+    ADMIN_USER: "teknoppy-website-dbs/admin:username"
+    DB_HOST: "teknoppy-website-dbs/admin:host"
+    APP_PW: "teknoppy-website-dbs/generaltech_auto:password"
+    SRC_URL: "teknoppy-website-dbs/generaltech_auto-source:url"
+phases:
+  install:
+    commands:
+      - install -d /usr/share/postgresql-common/pgdg
+      - curl -fsSo /usr/share/postgresql-common/pgdg/apt.postgresql.org.asc https://www.postgresql.org/media/keys/ACCC4CF8.asc
+      - echo "deb [signed-by=/usr/share/postgresql-common/pgdg/apt.postgresql.org.asc] https://apt.postgresql.org/pub/repos/apt jammy-pgdg main" > /etc/apt/sources.list.d/pgdg.list
+      - apt-get update -qq && apt-get install -y -qq postgresql-client-18 > /dev/null
+  build:
+    commands:
+      - |
+        cat > /tmp/run.sh <<'SH'
+        set -euo pipefail
+        D=generaltech_auto
+        export PGSSLMODE=require
+        adm() { PGPASSWORD="$ADMIN_PW" psql -h "$DB_HOST" -U "$ADMIN_USER" -v ON_ERROR_STOP=1 -v app_pw="$APP_PW" -q "$@"; }
+        adm -d postgres <<'SQL'
+        SELECT 'CREATE ROLE generaltech_auto LOGIN' WHERE NOT EXISTS (SELECT FROM pg_roles WHERE rolname='generaltech_auto') \gexec
+        ALTER ROLE generaltech_auto WITH LOGIN PASSWORD :'app_pw';
+        GRANT generaltech_auto TO CURRENT_USER;
+        SELECT 'CREATE DATABASE generaltech_auto OWNER generaltech_auto' WHERE NOT EXISTS (SELECT FROM pg_database WHERE datname='generaltech_auto') \gexec
+        REVOKE ALL ON DATABASE generaltech_auto FROM PUBLIC;
+        GRANT CONNECT ON DATABASE generaltech_auto TO generaltech_auto;
+        SQL
+        echo "role and database ready"
+        # Dump first; the target is only cleared once a complete dump exists.
+        if ! pg_dump --no-owner --no-acl -Fc -f /tmp/src.dump "$SRC_URL" 2>/tmp/err; then
+          echo "DUMP FAILED:"; sed -E 's#postgres(ql)?://[^ ]*#***#g; s/password[^ ]*//Ig' /tmp/err | head -5; exit 3
+        fi
+        ls -l /tmp/src.dump
+        export PGPASSWORD="$APP_PW"
+        T="host=$DB_HOST dbname=$D user=$D sslmode=require"
+        psql "$T" -v ON_ERROR_STOP=1 -qc "DROP SCHEMA public CASCADE; CREATE SCHEMA public;"
+        pg_restore --no-owner --no-acl --exit-on-error -l /tmp/src.dump | grep -v -E 'SCHEMA - public|EXTENSION|COMMENT - EXTENSION' > /tmp/list
+        pg_restore --no-owner --no-acl --exit-on-error -L /tmp/list -d "$T" /tmp/src.dump
+        Q="select format('select %L, count(*) from %I.%I;', schemaname||'.'||tablename, schemaname, tablename) from pg_tables where schemaname not in ('pg_catalog','information_schema') order by 1"
+        psql "$SRC_URL" -Atc "$Q" | psql "$SRC_URL" -At > /tmp/s
+        psql "$T" -Atc "$Q" | psql "$T" -At > /tmp/t
+        diff /tmp/s /tmp/t && echo "ROW COUNTS IDENTICAL: $(wc -l < /tmp/t) tables, $(awk -F'|' '{s+=$2} END{print s}' /tmp/t) rows"
+        grep -E '^public\.(pages|posts|docs|categories|media|users|_pages_v|payload_migrations)\|' /tmp/t
+        SH
+        bash /tmp/run.sh
