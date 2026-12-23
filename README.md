@@ -180,7 +180,7 @@ Website variables (`aws amplifygen3 var set`, then deploy again):
   `/_next` are proxied to it (`apps/web/src/lib/amplify/cms-proxy.ts`). Never
   point it at a CMS with an empty database: that is a successful answer, not an
   outage, so the blog and docs lists would be blank. Remove the variable
-  (`aws amplifygen3 var delete`) and redeploy to serve the snapshot alone.
+  (`aws amplifygen3 var unset`) and redeploy to serve the snapshot alone.
 - `SNAPSHOT_MEDIA_URL` — `/api/media/file`, so images named in the snapshot come
   from the S3 bucket instead of Vercel Blob. Leave it unset on Vercel.
 - `PUBLIC_SITE_URL` — the live address, for canonical links and the sitemap.
