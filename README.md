@@ -157,6 +157,39 @@ from the hosted CMS now and then:
 PAYLOAD_URL=https://generaltech-auto-admin-origin.vercel.app pnpm --filter web snapshot
 ```
 
+### AWS
+
+A copy of both apps runs on AWS Amplify Hosting (account 807770661892,
+us-east-1) on test addresses only; the domain is still served by Vercel. The
+same code builds for both hosts.
+
+| | |
+|---|---|
+| Website | Amplify app `generaltech-auto`, `apps/web/amplify.jsonc` |
+| CMS | Amplify app `generaltech-auto-admin`, `apps/cms/amplify.jsonc` |
+| Database | `generaltech_auto` on the shared RDS server `teknoppy-website-dbs` |
+| Uploads | S3 bucket `generaltech-auto-media-807770661892`, served by the CMS at `/api/media/file/<name>` |
+
+```bash
+aws amplifygen3 deploy --app generaltech-auto --env preview --filter apps/web --config amplify.jsonc
+```
+
+Website variables (`aws amplifygen3 var set`, then deploy again):
+
+- `PAYLOAD_URL` — the CMS's address. Pages read it, and `/admin`, `/api` and
+  `/_next` are proxied to it (`apps/web/src/lib/amplify/cms-proxy.ts`). Never
+  point it at a CMS with an empty database: that is a successful answer, not an
+  outage, so the blog and docs lists would be blank. Remove the variable
+  (`aws amplifygen3 var delete`) and redeploy to serve the snapshot alone.
+- `SNAPSHOT_MEDIA_URL` — `/api/media/file`, so images named in the snapshot come
+  from the S3 bucket instead of Vercel Blob. Leave it unset on Vercel.
+- `PUBLIC_SITE_URL` — the live address, for canonical links and the sitemap.
+- `PAYLOAD_API_KEY`, `PAYLOAD_PREVIEW_SECRET` — only for draft previews.
+
+`scripts/aws-db-copy.yml` replaces the AWS database with a fresh copy of Neon;
+run it again right before moving the domain, because edits made in the live
+admin after the last copy are not on AWS.
+
 ## Contact form
 
 The contact page posts straight from the browser to

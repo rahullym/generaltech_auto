@@ -1,0 +1,14 @@
+// AWS Amplify Hosting build of the website. Vercel keeps using scripts/vercel-build.sh.
+// Deploy from the repository root:
+//   aws amplifygen3 deploy --app generaltech-auto --env preview --filter apps/web --config amplify.jsonc
+// Variables (`aws amplifygen3 var set`) are listed in README "Hosting".
+{
+  "name": "generaltech-auto",
+  "env": { "production": {}, "preview": {} },
+  "deploy": {
+    "install": "npm install --global pnpm@10.33.0 && pnpm install --frozen-lockfile --filter web",
+    "build": "pnpm run build:amplify",
+    "output_directory": ".amplify",
+    "root_directory": "apps/web"
+  }
+}

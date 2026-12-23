@@ -9,13 +9,27 @@
  * (including through arrays and relationships), sorting on one field, and
  * pagination. Anything else is a snapshot bug rather than a silent wrong answer.
  */
+import { SNAPSHOT_MEDIA_URL } from 'astro:env/server'
+
 import data from '../data/snapshot.json'
 
 import type { Global, PaginatedDocs } from './types'
 
 type Doc = Record<string, unknown>
 
-const snapshot = data as unknown as {
+/**
+ * Images in the snapshot link to the Vercel Blob store. On AWS the same files,
+ * under the same names, come from the CMS's own bucket instead.
+ */
+const withMediaFrom = (base: string): unknown =>
+  JSON.parse(
+    JSON.stringify(data).replace(
+      /https:\/\/[\w-]+\.public\.blob\.vercel-storage\.com(?=\/)/g,
+      base.replace(/\/+$/, ''),
+    ),
+  )
+
+const snapshot = (SNAPSHOT_MEDIA_URL ? withMediaFrom(SNAPSHOT_MEDIA_URL) : data) as unknown as {
   generatedAt: string
   collections: Record<string, Doc[]>
   globals: Record<string, unknown>

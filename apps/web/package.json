@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "astro dev --port 4331",
     "build": "astro build",
+    "build:amplify": "DEPLOY_TARGET=amplify astro build",
     "preview": "astro preview",
     "start": "node ./dist/server/entry.mjs",
     "typecheck": "astro check",
@@ -15,6 +16,7 @@
     "sync:industries": "node scripts/sync-industries-snapshot.mjs"
   },
   "dependencies": {
+    "@aws-amplifygen3/adapter-astro": "1.0.1",
     "@astrojs/node": "11.1.2",
     "@astrojs/rss": "4.0.19",
     "@astrojs/vercel": "^11.0.7",

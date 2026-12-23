@@ -1,8 +1,49 @@
 // @ts-check
+import { readdir, readFile, writeFile } from 'node:fs/promises'
+
 import node from '@astrojs/node'
 import vercel from '@astrojs/vercel'
 import tailwindcss from '@tailwindcss/vite'
 import { defineConfig, envField } from 'astro/config'
+
+// AWS Amplify Hosting (`pnpm --filter web build:amplify`). The adapter is only
+// loaded there, so Vercel and Node builds do not need it.
+const onAmplify = process.env.DEPLOY_TARGET === 'amplify'
+const amplify = onAmplify ? (await import('@aws-amplifygen3/adapter-astro')).default : null
+
+/**
+ * The /admin, /api and /_next proxy that Vercel gets from scripts/proxy-cms.mjs.
+ * @type {import('astro').AstroIntegration}
+ */
+const amplifyRoutes = {
+  name: 'amplify-routes',
+  hooks: {
+    'astro:config:setup': ({ injectRoute, addMiddleware }) => {
+      const entrypoint = './src/lib/amplify/cms-proxy.ts'
+      for (const pattern of ['/admin/[...path]', '/api/[...path]', '/_next/[...path]']) {
+        injectRoute({ pattern, entrypoint, prerender: false })
+      }
+      addMiddleware({ entrypoint: new URL('./src/lib/amplify/noindex.ts', import.meta.url), order: 'pre' })
+    },
+    // The adapter lists its route for static files after the pages' own
+    // catch-all, `[...slug]`, which then answers 404 for everything in public/.
+    // Name those files and folders ahead of it.
+    'astro:build:done': async () => {
+      const file = new URL('./.amplify/deployment-manifest.json', import.meta.url)
+      const manifest = JSON.parse(await readFile(file, 'utf8'))
+      const entries = await readdir(new URL('./public/', import.meta.url), { withFileTypes: true })
+      const compute = { kind: 'compute', computeName: 'default' }
+      manifest.routes.unshift(
+        ...entries.map((entry) => ({
+          source: `^/${entry.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}${entry.isDirectory() ? '/.+' : ''}$`,
+          target: { kind: 'static', cacheControl: 'public, max-age=3600' },
+          fallback: compute,
+        })),
+      )
+      await writeFile(file, JSON.stringify(manifest, null, 2))
+    },
+  },
+}
 
 export default defineConfig({
   // Canonical origin. Everything that has to name the site absolutely — the
@@ -27,7 +68,8 @@ export default defineConfig({
   // Vercel sets VERCEL=1 in its build container. Everywhere else — local
   // `pnpm start`, Docker, a plain VPS — the standalone Node server is what
   // runs, so the adapter is chosen rather than swapped.
-  adapter: process.env.VERCEL ? vercel() : node({ mode: 'standalone' }),
+  adapter: process.env.VERCEL ? vercel() : amplify ? amplify() : node({ mode: 'standalone' }),
+  integrations: onAmplify ? [amplifyRoutes] : [],
 
   env: {
     schema: {
@@ -42,6 +84,13 @@ export default defineConfig({
         optional: true,
       }),
       PAYLOAD_API_KEY: envField.string({
+        context: 'server',
+        access: 'secret',
+        optional: true,
+      }),
+      // Where the images in the snapshot are read from, when that is not the
+      // Vercel Blob store their links name. On AWS: /api/media/file
+      SNAPSHOT_MEDIA_URL: envField.string({
         context: 'server',
         access: 'secret',
         optional: true,
