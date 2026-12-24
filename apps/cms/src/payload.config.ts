@@ -83,6 +83,10 @@ export default buildConfig({
     pool: {
       // Vercel's Neon integration names the pooled connection DATABASE_URL.
       connectionString: process.env.DATABASE_URI || process.env.DATABASE_URL,
+      // Every running copy of the CMS opens its own pool on the shared database server, so keep each one small.
+      max: 3,
+      idleTimeoutMillis: 5_000,
+      connectionTimeoutMillis: 10_000,
     },
     push: process.env.NODE_ENV === 'development',
     migrationDir: path.resolve(dirname, 'migrations'),
