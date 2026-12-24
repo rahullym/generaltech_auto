@@ -98,7 +98,7 @@ const CMS_MEDIA = /^https:\/\//.test(PAYLOAD_URL)
 const parse = <T>(body: string): T =>
   JSON.parse(correctSlugs(CMS_MEDIA ? body.replaceAll(CMS_MEDIA, '/api/media/') : body)) as T
 
-const request = async <T>(path: string, draft = false): Promise<T> => {
+const request = async <T>(path: string, draft = false, retried = false): Promise<T> => {
   const url = `${PAYLOAD_URL}/api${path}`
 
   if (draft && !PAYLOAD_API_KEY) {
@@ -127,6 +127,12 @@ const request = async <T>(path: string, draft = false): Promise<T> => {
     throw error
   }
 
+  // Too many requests at once: the CMS is up, so one short wait is usually enough.
+  if (res.status === 429 && !retried) {
+    await new Promise((done) => setTimeout(done, 300 + Math.random() * 500))
+    return request<T>(path, draft, true)
+  }
+
   if (!res.ok) {
     throw new PayloadError(`Payload responded ${res.status} for ${path}`, res.status, url)
   }
@@ -135,14 +141,14 @@ const request = async <T>(path: string, draft = false): Promise<T> => {
 }
 
 /**
- * True when the CMS could not be reached at all, or answered with a server
+ * True when the CMS could not be reached at all, was too busy, or answered with a server
  * error — as opposed to answering "no such document", which is a real answer.
  *
  * The site then answers from the committed snapshot, so an outage of the CMS
  * shows visitors slightly old content rather than an error page.
  */
 const unreachable = (error: unknown): boolean =>
-  error instanceof PayloadError ? error.status >= 500 : true
+  error instanceof PayloadError ? error.status >= 500 || error.status === 429 : true
 
 let warned = false
 
