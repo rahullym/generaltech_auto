@@ -183,12 +183,15 @@ Website variables (`aws amplifygen3 var set`, then deploy again):
   (`aws amplifygen3 var unset`) and redeploy to serve the snapshot alone.
 - `SNAPSHOT_MEDIA_URL` — `/api/media/file`, so images named in the snapshot come
   from the S3 bucket instead of Vercel Blob. Leave it unset on Vercel.
+- Pages never print the CMS's own address: `apps/web/src/lib/payload.ts` turns its
+  media links into `/api/media/file/…` on this site.
 - `PUBLIC_SITE_URL` — the live address, for canonical links and the sitemap.
 - `PAYLOAD_API_KEY`, `PAYLOAD_PREVIEW_SECRET` — only for draft previews.
 
 `scripts/aws-db-copy.yml` replaces the AWS database with a fresh copy of Neon;
 run it again right before moving the domain, because edits made in the live
-admin after the last copy are not on AWS.
+admin after the last copy are not on AWS. Then run `scripts/aws-content-fixes.yml`,
+which corrects mistakes in the live content.
 
 ## Contact form
 

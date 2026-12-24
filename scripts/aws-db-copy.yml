@@ -2,6 +2,7 @@
 # compares row counts. Replaces everything in the target; the source is only read.
 #   aws codebuild start-build --project-name teknoppy-db-tasks --buildspec-override file://scripts/aws-db-copy.yml
 # Redeploy the CMS afterwards so that any newer migrations run.
+# Then run scripts/aws-content-fixes.yml, which corrects mistakes in the live content.
 version: 0.2
 env:
   secrets-manager:

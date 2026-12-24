@@ -27,7 +27,6 @@ const CMS = process.env.PAYLOAD_URL ?? 'http://localhost:3010'
 const COLLECTIONS = [
   { slug: 'pages', depth: 2, limit: 200 },
   { slug: 'posts', depth: 2, limit: 500 },
-  { slug: 'docs', depth: 1, limit: 500 },
   { slug: 'categories', depth: 0, limit: 200 },
 ]
 const GLOBALS = [

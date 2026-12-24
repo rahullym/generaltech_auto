@@ -65,6 +65,13 @@ export default defineConfig({
   // immediately. Individual routes can still opt into `prerender = true`.
   output: 'server',
 
+  redirects: {
+    // Sample text from the first setup; the real page is /about_us.
+    '/about': '/about_us',
+    // Saved with the whole address as its slug. See src/lib/slug-corrections.ts.
+    '/blog/httpswwwgeneraltechautomationaeblogplc-programming-cost-uae': '/blog/plc-programming-cost-uae',
+  },
+
   // Vercel sets VERCEL=1 in its build container. Everywhere else — local
   // `pnpm start`, Docker, a plain VPS — the standalone Node server is what
   // runs, so the adapter is chosen rather than swapped.

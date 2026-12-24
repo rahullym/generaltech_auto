@@ -1,6 +1,6 @@
 import type { CollectionConfig } from 'payload'
 
-import { editors, publishedOrAuthenticated } from '../access'
+import { authenticated, editors } from '../access'
 import { slugField } from '../fields/slug'
 import { previewUrl } from '../lib/preview'
 
@@ -19,7 +19,9 @@ export const Docs: CollectionConfig = {
     preview: (doc) => previewUrl('docs', doc?.slug as string),
   },
   access: {
-    read: publishedOrAuthenticated,
+    // Internal setup notes: the website no longer has a /docs section, and the
+    // public API must not serve them either.
+    read: authenticated,
     create: editors,
     update: editors,
     delete: editors,

@@ -1,0 +1,28 @@
+# Corrections to content copied from the live CMS, applied to generaltech_auto on
+# teknoppy-website-dbs. Run after every scripts/aws-db-copy.yml; running it again
+# changes nothing.
+#   aws codebuild start-build --project-name teknoppy-db-tasks --buildspec-override file://scripts/aws-content-fixes.yml
+version: 0.2
+env:
+  secrets-manager:
+    DB_HOST: "teknoppy-website-dbs/admin:host"
+    APP_PW: "teknoppy-website-dbs/generaltech_auto:password"
+phases:
+  install:
+    commands:
+      - command -v psql > /dev/null || (apt-get update -qq && apt-get install -y -qq postgresql-client > /dev/null)
+  build:
+    commands:
+      - |
+        export PGPASSWORD="$APP_PW"
+        psql "host=$DB_HOST dbname=generaltech_auto user=generaltech_auto sslmode=require" -v ON_ERROR_STOP=1 <<'SQL'
+        BEGIN;
+        -- The article's address was saved as the whole web address.
+        UPDATE posts SET slug = 'plc-programming-cost-uae'
+         WHERE slug = 'httpswwwgeneraltechautomationaeblogplc-programming-cost-uae';
+        UPDATE _posts_v SET version_slug = 'plc-programming-cost-uae'
+         WHERE version_slug = 'httpswwwgeneraltechautomationaeblogplc-programming-cost-uae';
+        COMMIT;
+        SELECT 'FIXED ' || id || ' ' || slug || ' ' || _status || ' ' || updated_at FROM posts WHERE slug = 'plc-programming-cost-uae';
+        SELECT 'WRONG LEFT ' || count(*) FROM posts WHERE slug LIKE 'https%';
+        SQL

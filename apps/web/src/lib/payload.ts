@@ -1,7 +1,8 @@
 import { PAYLOAD_API_KEY, PAYLOAD_URL } from 'astro:env/server'
 
+import { correctSlugs, storedSlug } from './slug-corrections'
 import { findInSnapshot, generatedAt, globalFromSnapshot, hasCollection } from './snapshot'
-import type { Doc, Global, Page, PaginatedDocs, Post, Category } from './types'
+import type { Global, Page, PaginatedDocs, Post, Category } from './types'
 
 export type FindArgs = {
   /** Payload `where` query, serialised into the querystring. */
@@ -83,6 +84,20 @@ const TIMEOUT_MS = 8000
 const BREAK_MS = 30_000
 let brokenUntil = 0
 
+/**
+ * A CMS that keeps its uploads behind itself (S3, on AWS) returns media as
+ * absolute addresses on its own hostname. Pages use the same file through this
+ * site's /api proxy instead, so they never name the CMS's address and keep
+ * working when it changes. A local CMS has no proxy in front of it and is left
+ * alone, and Vercel Blob addresses never match.
+ */
+const CMS_MEDIA = /^https:\/\//.test(PAYLOAD_URL)
+  ? `${PAYLOAD_URL.replace(/\/+$/, '')}/api/media/`
+  : null
+
+const parse = <T>(body: string): T =>
+  JSON.parse(correctSlugs(CMS_MEDIA ? body.replaceAll(CMS_MEDIA, '/api/media/') : body)) as T
+
 const request = async <T>(path: string, draft = false): Promise<T> => {
   const url = `${PAYLOAD_URL}/api${path}`
 
@@ -116,7 +131,7 @@ const request = async <T>(path: string, draft = false): Promise<T> => {
     throw new PayloadError(`Payload responded ${res.status} for ${path}`, res.status, url)
   }
 
-  return (await res.json()) as T
+  return parse<T>(await res.text())
 }
 
 /**
@@ -330,20 +345,17 @@ export const findGlobal = async <T extends Global>(
 export const getPage = (slug: string, args?: Omit<FindArgs, 'where' | 'limit'>) =>
   findBySlug<Page>('pages', slug, { depth: 2, ...args })
 
-export const getPost = (slug: string, args?: Omit<FindArgs, 'where' | 'limit'>) =>
-  findBySlug<Post>('posts', slug, { depth: 2, ...args })
-
-export const getDoc = (slug: string, args?: Omit<FindArgs, 'where' | 'limit'>) =>
-  findBySlug<Doc>('docs', slug, { depth: 1, ...args })
+export const getPost = async (slug: string, args?: Omit<FindArgs, 'where' | 'limit'>) => {
+  const options = { depth: 2, ...args }
+  const post = await findBySlug<Post>('posts', slug, options)
+  const stored = storedSlug(slug)
+  return post || !stored ? post : findBySlug<Post>('posts', stored, options)
+}
 
 export const listPosts = (args: FindArgs = {}) =>
   find<Post>('posts', { sort: '-publishedAt', depth: 1, limit: 12, ...args })
 
 export const listCategories = (args: FindArgs = {}) =>
   find<Category>('categories', { sort: 'title', limit: 100, ...args })
-
-/** Docs are fetched flat and nested client-side; see `lib/docsTree.ts`. */
-export const listDocs = (args: FindArgs = {}) =>
-  find<Doc>('docs', { sort: 'order', depth: 0, limit: 500, ...args })
 
 export { PayloadError }

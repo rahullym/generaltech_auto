@@ -116,19 +116,6 @@ export type Post = {
   updatedAt: string
 }
 
-export type Doc = {
-  id: string
-  title: string
-  slug: string
-  description?: string
-  content: RichTextValue
-  parent?: string | number | Doc | null
-  order: number
-  meta?: SeoMeta
-  _status?: 'draft' | 'published'
-  updatedAt: string
-}
-
 export type PaginatedDocs<T> = {
   docs: T[]
   totalDocs: number

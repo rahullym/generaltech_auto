@@ -4,8 +4,7 @@
  * `@astrojs/sitemap` only sees routes it can enumerate at build time, which
  * under SSR is the handful of static ones — it was publishing four URLs and
  * none of the real ones. This walks the actual content instead: every published
- * page — the service pages and application examples among them — every post
- * and every doc.
+ * page — the service pages and application examples among them — and every post.
  *
  * Retired service paths are deliberately absent. They answer with a permanent
  * redirect, and a sitemap is a list of canonical URLs, not of everything that
@@ -15,7 +14,7 @@ import { publicOrigin } from '@/lib/origin'
 import { find } from '@/lib/payload'
 
 import type { APIRoute } from 'astro'
-import type { Doc, Page, Post } from '@/lib/types'
+import type { Page, Post } from '@/lib/types'
 
 export const prerender = false
 
@@ -66,16 +65,6 @@ export const GET: APIRoute = async ({ site, url }) => {
       path: `blog/${post.slug}`,
       lastmod: post.updatedAt,
       priority: '0.5',
-      changefreq: 'yearly',
-    })
-  }
-
-  const docs = await find<Doc>('docs', { limit: 500, depth: 0 })
-  for (const doc of docs.docs) {
-    entries.push({
-      path: `docs/${doc.slug}`,
-      lastmod: doc.updatedAt,
-      priority: '0.4',
       changefreq: 'yearly',
     })
   }

@@ -1,10 +1,9 @@
-import type { Doc, LinkValue } from './types'
+import type { LinkValue } from './types'
 
 /** Route prefix each collection is served under by Astro. */
 const PREFIX: Record<string, string> = {
   pages: '',
   posts: '/blog',
-  docs: '/docs',
 }
 
 /** Builds the frontend path for a collection document. */
@@ -59,47 +58,3 @@ export const formatDate = (value: string, locale = 'en-US'): string =>
 /** Reading time in minutes, from a plain-text body. */
 export const readingTime = (text: string): number =>
   Math.max(1, Math.round(text.split(/\s+/).filter(Boolean).length / 225))
-
-export type DocNode = Doc & { children: DocNode[] }
-
-/**
- * Turns the flat docs list into a tree. Payload returns `parent` as an id at
- * depth 0, which is exactly what we need to build nesting in one pass.
- */
-export const buildDocsTree = (docs: Doc[]): DocNode[] => {
-  const byId = new Map<string, DocNode>()
-  const roots: DocNode[] = []
-
-  for (const doc of docs) {
-    byId.set(String(doc.id), { ...doc, children: [] })
-  }
-
-  for (const doc of docs) {
-    const node = byId.get(String(doc.id))
-    if (!node) continue
-
-    const parentId =
-      typeof doc.parent === 'string' || typeof doc.parent === 'number'
-        ? String(doc.parent)
-        : doc.parent && typeof doc.parent === 'object'
-          ? String(doc.parent.id)
-          : null
-
-    const parent = parentId ? byId.get(parentId) : undefined
-
-    if (parent) parent.children.push(node)
-    else roots.push(node)
-  }
-
-  const sortTree = (nodes: DocNode[]): DocNode[] => {
-    nodes.sort((a, b) => a.order - b.order || a.title.localeCompare(b.title))
-    nodes.forEach((n) => sortTree(n.children))
-    return nodes
-  }
-
-  return sortTree(roots)
-}
-
-/** Flattens the tree back into reading order, for prev/next links. */
-export const flattenDocsTree = (nodes: DocNode[]): DocNode[] =>
-  nodes.flatMap((node) => [node, ...flattenDocsTree(node.children)])
