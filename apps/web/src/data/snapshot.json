@@ -33932,24 +33932,6 @@
                     "children": [
                       {
                         "type": "text",
-                        "text": "[CERTIFICATION/CREDENTIAL — insert relevant ISO or accreditation here.]",
-                        "format": 0,
-                        "style": "",
-                        "detail": 0,
-                        "mode": "normal",
-                        "version": 1
-                      }
-                    ]
-                  },
-                  {
-                    "type": "paragraph",
-                    "format": "",
-                    "indent": 0,
-                    "version": 1,
-                    "direction": "ltr",
-                    "children": [
-                      {
-                        "type": "text",
                         "text": "Industrial Automation Solutions UAE built this way stays accurate because the same engineers commissioning the panel are the ones supporting it afterward, closing the usual gap between what was installed and what gets serviced. This approach also supports operational efficiency automation delivers in practice, where maintenance intervals are set from actual plant behavior rather than manufacturer defaults alone.",
                         "format": 0,
                         "style": "",
@@ -35188,24 +35170,6 @@
                     "children": [
                       {
                         "type": "text",
-                        "text": "[CERTIFICATION/CREDENTIAL — insert relevant ISO or accreditation here.]",
-                        "format": 0,
-                        "style": "",
-                        "detail": 0,
-                        "mode": "normal",
-                        "version": 1
-                      }
-                    ]
-                  },
-                  {
-                    "type": "paragraph",
-                    "format": "",
-                    "indent": 0,
-                    "version": 1,
-                    "direction": "ltr",
-                    "children": [
-                      {
-                        "type": "text",
                         "text": "Plant asset data services UAE built this way stay accurate because the same team doing the maintenance is the one updating the records, closing the usual gap between what happened on-site and what got logged. This approach also supports preventive maintenance data management UAE, where service intervals are set from actual failure patterns rather than manufacturer defaults alone.",
                         "format": 0,
                         "style": "",
@@ -36242,7 +36206,7 @@
                     "children": [
                       {
                         "type": "text",
-                        "text": "Emergency call-outs under an active contract are prioritized ahead of new enquiries, with site attendance scheduled based on asset criticality as agreed in your service level terms. [RESPONSE TIME NEEDED — confirm the exact call-out window, e.g. same-day or 24–48 hours, before publishing.]",
+                        "text": "Emergency call-outs under an active contract are prioritized ahead of new enquiries, with site attendance scheduled based on asset criticality as agreed in your service level terms.",
                         "format": 0,
                         "style": "",
                         "detail": 0,
@@ -36488,24 +36452,6 @@
                         "version": 1
                       }
                     ]
-                  },
-                  {
-                    "type": "paragraph",
-                    "format": "",
-                    "indent": 0,
-                    "version": 1,
-                    "direction": "ltr",
-                    "children": [
-                      {
-                        "type": "text",
-                        "text": "[CERTIFICATION/CREDENTIAL — insert relevant ISO or manufacturer authorization here.]",
-                        "format": 0,
-                        "style": "",
-                        "detail": 0,
-                        "mode": "normal",
-                        "version": 1
-                      }
-                    ]
                   }
                 ]
               }
@@ -36741,7 +36687,7 @@
                         "children": [
                           {
                             "type": "text",
-                            "text": "Pricing depends on the total asset count, their criticality level, and the agreed visit frequency, and is quoted in AED after a short site assessment. [PRICING DETAIL NEEDED — add a typical range or starting figure if the business wants to publish one.]",
+                            "text": "Pricing depends on the total asset count, their criticality level, and the agreed visit frequency, and is quoted in AED after a short site assessment.",
                             "format": 0,
                             "style": "",
                             "detail": 0,

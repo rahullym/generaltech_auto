@@ -22,7 +22,20 @@ phases:
          WHERE slug = 'httpswwwgeneraltechautomationaeblogplc-programming-cost-uae';
         UPDATE _posts_v SET version_slug = 'plc-programming-cost-uae'
          WHERE version_slug = 'httpswwwgeneraltechautomationaeblogplc-programming-cost-uae';
+        -- Notes to the client in square brackets, never meant for visitors. The site's saved copy
+        -- (apps/web/src/data/snapshot.json) has them removed too.
+        CREATE FUNCTION pg_temp.tidy(doc jsonb) RETURNS jsonb LANGUAGE sql AS $f$
+          SELECT regexp_replace(jsonb_set(doc, '{root,children}', coalesce((
+            SELECT jsonb_agg(c ORDER BY i) FROM jsonb_array_elements(doc #> '{root,children}') WITH ORDINALITY AS e(c, i)
+             WHERE NOT (jsonb_array_length(coalesce(c -> 'children', '[]')) = 1 AND c #>> '{children,0,text}' ~ '^\s*\[CERTIFICATION/CREDENTIAL[^]]*\]\s*$')
+          ), '[]'))::text, '\s*\[(PRICING DETAIL|RESPONSE TIME) NEEDED[^]"]*\]', '', 'g')::jsonb
+        $f$;
+        UPDATE pages_blocks_rich_text SET content = pg_temp.tidy(content) WHERE content::text ~ '\[(CERTIFICATION/CREDENTIAL|PRICING DETAIL NEEDED|RESPONSE TIME NEEDED)';
+        UPDATE _pages_v_blocks_rich_text SET content = pg_temp.tidy(content) WHERE content::text ~ '\[(CERTIFICATION/CREDENTIAL|PRICING DETAIL NEEDED|RESPONSE TIME NEEDED)';
+        UPDATE pages_blocks_faq_items SET answer = pg_temp.tidy(answer) WHERE answer::text ~ '\[(CERTIFICATION/CREDENTIAL|PRICING DETAIL NEEDED|RESPONSE TIME NEEDED)';
+        UPDATE _pages_v_blocks_faq_items SET answer = pg_temp.tidy(answer) WHERE answer::text ~ '\[(CERTIFICATION/CREDENTIAL|PRICING DETAIL NEEDED|RESPONSE TIME NEEDED)';
         COMMIT;
         SELECT 'FIXED ' || id || ' ' || slug || ' ' || _status || ' ' || updated_at FROM posts WHERE slug = 'plc-programming-cost-uae';
+        SELECT 'NOTES LEFT ' || count(*) FROM (SELECT content::text FROM pages_blocks_rich_text UNION ALL SELECT content::text FROM _pages_v_blocks_rich_text UNION ALL SELECT answer::text FROM pages_blocks_faq_items UNION ALL SELECT answer::text FROM _pages_v_blocks_faq_items) AS t(doc) WHERE doc ~ '(CERTIFICATION/CREDENTIAL|DETAIL NEEDED|TIME NEEDED)';
         SELECT 'WRONG LEFT ' || count(*) FROM posts WHERE slug LIKE 'https%';
         SQL
