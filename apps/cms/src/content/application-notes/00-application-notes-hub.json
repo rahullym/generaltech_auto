@@ -3,7 +3,7 @@
   "slug": "solutions/application-notes",
   "meta": {
     "title": "Advantech Application Notes & IIoT Solutions UAE | General Tech Automation",
-    "description": "Application notes built on Advantech reference architectures — ADAM-3600 water telemetry, ECU-4784 substation automation, WebAccess/MCM pump condition monitoring and WISE-4210 tank farm sensing — with exact part numbers, system architectures and bills of materials for UAE and MEA sites."
+    "description": "Application notes built on Advantech reference architectures — ADAM-3600 water telemetry, ECU-4784 substation automation, WebAccess/MCM pump condition monitoring, ANPR gates, e-gates, retail and hospital systems — with exact part numbers, system architectures and bills of materials for UAE and MEA sites."
   },
   "layout": [
     {
@@ -11,7 +11,7 @@
       "variant": "centered",
       "eyebrow": "Solutions",
       "heading": "Advantech Application Notes *for UAE industry*",
-      "subheading": "Smart Water • Power & Substations • Remote Asset Monitoring • Factory Utilities",
+      "subheading": "Smart Water • Power & Substations • Building Management • Access & Parking • Retail • Healthcare",
       "actions": [
         {
           "label": "Request a technical quote",
@@ -39,7 +39,7 @@
       "type": "applications",
       "source": "notes",
       "eyebrow": "Application notes",
-      "heading": "Four architectures, *with part numbers*",
+      "heading": "Reference architectures, *with part numbers*",
       "intro": "Open a note for the topology, the bill of materials and the questions each one usually raises."
     },
     {

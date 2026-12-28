@@ -17,7 +17,7 @@ interface Props {
   heading?: string | null
   intro?: string | null
   footnote?: string | null
-  rows: { id?: string; partNumber: string; role: string; description?: string | null }[]
+  rows: { id?: string; partNumber: string; role: string; description?: string | null; datasheet?: string | null }[]
 }
 
 const { eyebrow, heading, intro, footnote, rows = [] } = Astro.props
@@ -25,7 +25,8 @@ const { eyebrow, heading, intro, footnote, rows = [] } = Astro.props
 // The enquiry mobile; wa.me needs the bare international number.
 const WHATSAPP = '971501082323'
 const TEL = 'tel:+971501082323'
-const parts = rows.map((row) => row.partNumber).join(', ')
+// Only the parts we quote; "BMS, existing on site" is not one of them.
+const parts = rows.filter((row) => !row.datasheet).map((row) => row.partNumber).join(', ')
 const whatsapp = (text: string) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`
 const actions = [
   { type: 'custom', label: 'Request a technical quote', url: '/contact_us', appearance: 'primary' },
@@ -67,14 +68,18 @@ const actions = [
                 <td class="px-6 py-5 font-semibold">{row.role}</td>
                 <td class="px-6 py-5">{row.description}</td>
                 <td class="whitespace-nowrap px-6 py-5">
-                  <a
-                    href={whatsapp(`Hello General Tech, please send the ${row.partNumber} datasheet.`)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="text-[12px] font-bold uppercase tracking-[0.12em] text-general-red hover:text-general-black"
-                  >
-                    Request datasheet
-                  </a>
+                  {row.datasheet ? (
+                    <span class="whitespace-normal">{row.datasheet}</span>
+                  ) : (
+                    <a
+                      href={whatsapp(`Hello General Tech, please send the ${row.partNumber} datasheet.`)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="text-[12px] font-bold uppercase tracking-[0.12em] text-general-red hover:text-general-black"
+                    >
+                      Request datasheet
+                    </a>
+                  )}
                 </td>
               </tr>
             ))
@@ -89,14 +94,18 @@ const actions = [
               <span class="font-mono text-[15px] font-bold text-general-red">{row.partNumber}</span>
               <span class="font-semibold">{row.role}</span>
               {row.description && <span>{row.description}</span>}
-              <a
-                href={whatsapp(`Hello General Tech, please send the ${row.partNumber} datasheet.`)}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="mt-1 text-[12px] font-bold uppercase tracking-[0.12em] text-general-red"
-              >
-                Request datasheet
-              </a>
+              {row.datasheet ? (
+                <span class="text-general-black/70">{row.datasheet}</span>
+              ) : (
+                <a
+                  href={whatsapp(`Hello General Tech, please send the ${row.partNumber} datasheet.`)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="mt-1 text-[12px] font-bold uppercase tracking-[0.12em] text-general-red"
+                >
+                  Request datasheet
+                </a>
+              )}
             </li>
           ))
         }

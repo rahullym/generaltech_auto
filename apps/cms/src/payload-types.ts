@@ -775,6 +775,10 @@ export interface BillOfMaterialsBlock {
      */
     role: string;
     description?: string | null;
+    /**
+     * Leave empty to offer a "Request datasheet" link. For a part that has no datasheet of its own, say why instead, e.g. Included, Selected per site.
+     */
+    datasheet?: string | null;
     id?: string | null;
   }[];
   /**
@@ -1629,6 +1633,7 @@ export interface BillOfMaterialsBlockSelect<T extends boolean = true> {
         partNumber?: T;
         role?: T;
         description?: T;
+        datasheet?: T;
         id?: T;
       };
   footnote?: T;

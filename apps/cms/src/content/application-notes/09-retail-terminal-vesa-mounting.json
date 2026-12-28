@@ -1,0 +1,213 @@
+{
+  "order": 9,
+  "title": "Retail Terminal VESA Mounting with Advantech ARES Series Wall Mounts and Desk Stands",
+  "slug": "solutions/application-notes/retail-terminal-vesa-mounting",
+  "cardTitle": "Retail Terminal VESA Mounting",
+  "cardBlurb": "Standardise retail terminal and kiosk mounting with Advantech ARES VESA wall mounts and desk stands. Future-proof, low-profile.",
+  "cardImage": "note-retail-terminal-vesa-mounting.jpg",
+  "sectors": [
+    "Retail",
+    "Self-Service Kiosks",
+    "POS Terminals"
+  ],
+  "meta": {
+    "title": "Retail Terminal VESA Mounts UAE | Advantech ARES Series",
+    "description": "Standardise retail terminal and kiosk mounting with Advantech ARES VESA wall mounts and desk stands. Future-proof, low-profile. Get a quote in the UAE."
+  },
+  "layout": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "eyebrow": "Application note · Advantech",
+      "heading": "Retail Terminal VESA Mounting *with Advantech ARES Series Wall Mounts and Desk Stands*",
+      "subheading": "Retail • Self-Service Kiosks • POS Terminals • VESA 75 / 100 • Digital Signage • UAE",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "Inquire on WhatsApp (+971 50 108 2323)",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20I%20am%20interested%20in%20the%20Retail%20Terminal%20VESA%20Mounting%20application%20note.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "heading": "In the *store*",
+      "body": [
+        "- **Space:** busy aisles, counters and pillars with little room\n- **Terminals:** mixed brands, changing every few years\n- **Cables:** strain and tangling at the pivot point\n- **Mounts:** Advantech ARES-1204G wall mount and ARES-2424X desk stand\n- **Rollout:** hundreds of stores across several regions"
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "lede": true,
+      "heading": "The *application*",
+      "body": [
+        "As stores add interactive terminals and self-service points, every screen needs a mount that fits the fixture, keeps aisles clear and survives daily use. Custom brackets made for one terminal model become scrap when the next generation arrives.",
+        "This application note is based on a global retail chain that standardised on [Advantech](/brands) ARES Series **VESA mounting solutions** across its stores. UAE retailers, mall operators and kiosk integrators can use the same standard kit approach.",
+        "**The challenge:** keep terminals low-profile in crowded stores, accept terminals from different brands and future generations, reduce cable wear, and source everything from one vendor that can support many regions.",
+        "The retailer adopted the ARES Series as its standard: the ARES-1204G tilt and swivel wall mount with a tug-resistant patented VESA bracket, and the ARES-2424X desk stand for 75×75 and 100×100 mm VESA screens up to 21.5 inches. Universal VESA support lets third-party terminals and Advantech UTC touch computers fit the same mounts, while a patented pivot design reduces cable strain.",
+        "See the other equipment we supply on our [products](/products) page."
+      ]
+    },
+    {
+      "type": "diagram",
+      "variant": "chain",
+      "eyebrow": "System architecture",
+      "heading": "From store fixture *to working terminal*",
+      "nodes": [
+        {
+          "icon": "building",
+          "title": "Fixture",
+          "note": "Wall, pillar, counter, desk, pole or kiosk location chosen for shopper flow."
+        },
+        {
+          "icon": "wrench",
+          "title": "Mount",
+          "note": "ARES wall mount or desk stand fitted as a standard kit."
+        },
+        {
+          "icon": "cog",
+          "title": "VESA interface",
+          "note": "75×75 or 100×100 mm pattern accepts any compliant terminal."
+        },
+        {
+          "icon": "screen",
+          "title": "Terminal",
+          "note": "Third-party terminals or Advantech UTC touch computers."
+        },
+        {
+          "icon": "clipboard",
+          "title": "Lifecycle",
+          "note": "New terminal generations drop onto the same mounts."
+        }
+      ],
+      "footnote": "The rollout covered stores in Western, Southern, Northern and Central & Eastern Europe, North America, Oceania and South Korea."
+    },
+    {
+      "type": "bom",
+      "eyebrow": "Bill of materials",
+      "heading": "Bill of *materials*",
+      "intro": "Core hardware used in this application. Mount type is chosen per screen size and location.",
+      "rows": [
+        {
+          "partNumber": "ARES-1204G",
+          "role": "Wall mount",
+          "description": "Tilt and swivel wall mount with tug-resistant patented VESA bracket"
+        },
+        {
+          "partNumber": "ARES-2424X",
+          "role": "Desk stand",
+          "description": "VESA 75×75 / 100×100, tilt -2° to +180°, screens up to 21.5\""
+        },
+        {
+          "partNumber": "ARES Series",
+          "role": "Modular mounts",
+          "description": "Multi-axis tilt, swivel and height options for walls, desks, poles and kiosks"
+        },
+        {
+          "partNumber": "UTC series",
+          "role": "Touch terminal",
+          "description": "Advantech touch computers for a single-vendor terminal and mount package"
+        }
+      ],
+      "footnote": "Mount load ratings and VESA patterns are checked against each terminal before ordering."
+    },
+    {
+      "type": "features",
+      "heading": "What the retailer *gains*",
+      "columns": "2",
+      "items": [
+        {
+          "icon": "screen",
+          "title": "Space-saving installs",
+          "description": "Low-profile mounts keep terminals close to walls and fixtures."
+        },
+        {
+          "icon": "refresh",
+          "title": "Future-proof hardware",
+          "description": "Universal VESA mounts accept the next terminal generation without rework."
+        },
+        {
+          "icon": "shield",
+          "title": "Longer service life",
+          "description": "The patented pivot reduces cable strain and tangling."
+        },
+        {
+          "icon": "cog",
+          "title": "One supplier",
+          "description": "Terminals, mounts, installation engineering and warranty from one source."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Common questions *about retail terminal mounts*",
+      "items": [
+        {
+          "q": "What is a VESA mount?",
+          "a": [
+            "A mount that uses a standard hole pattern, such as 75×75 or 100×100 mm, so any compliant screen or terminal can attach to it."
+          ]
+        },
+        {
+          "q": "Do ARES mounts only fit Advantech terminals?",
+          "a": [
+            "No. They are universal VESA mounts that also fit third-party terminals, such as HP, as well as Advantech UTC touch computers."
+          ]
+        },
+        {
+          "q": "What size screens does the ARES-2424X support?",
+          "a": [
+            "Screens up to 21.5 inches with 75×75 or 100×100 mm VESA, tilting from -2° to +180°."
+          ]
+        },
+        {
+          "q": "Why standardise mounts across all stores?",
+          "a": [
+            "Every branch uses the same kit, installation is faster and new terminals fit without custom brackets."
+          ]
+        },
+        {
+          "q": "Where else can ARES mounts be used?",
+          "a": [
+            "Self-service kiosks, digital signage, healthcare carts and public transit information terminals."
+          ]
+        },
+        {
+          "q": "Can you supply terminals and mounts together in the UAE?",
+          "a": [
+            "Yes. General Tech Automation supplies Advantech touch computers and ARES mounts as one package, with support across the UAE."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "variant": "dark",
+      "eyebrow": "Next step",
+      "heading": "Rolling out terminals across your *stores?*",
+      "body": "Send us your terminal models, screen sizes and store layouts. We will recommend a standard mounting kit and send a quote.",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "WhatsApp +971 50 108 2323",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20please%20send%20a%20quote%20for%20the%20Retail%20Terminal%20VESA%20Mounting%20application.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    }
+  ]
+}

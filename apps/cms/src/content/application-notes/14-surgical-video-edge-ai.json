@@ -1,0 +1,216 @@
+{
+  "order": 14,
+  "title": "Real-Time 4K Surgical Video Capture for AI with the Advantech USM-300 Edge Computer",
+  "slug": "solutions/application-notes/surgical-video-edge-ai",
+  "cardTitle": "Surgical Video Edge AI",
+  "cardBlurb": "Capture and encode live 4K laparoscopic video for cloud AI with the Advantech USM-300 and NVIDIA RTX A1000.",
+  "cardImage": "note-surgical-video-edge-ai.jpg",
+  "sectors": [
+    "Operating Rooms",
+    "Surgical AI",
+    "4K Video Capture"
+  ],
+  "meta": {
+    "title": "Surgical Video Edge AI Computer UAE | Advantech USM-300",
+    "description": "Capture and encode live 4K laparoscopic video for cloud AI with the Advantech USM-300 and NVIDIA RTX A1000. Technical quote for UAE hospitals."
+  },
+  "layout": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "eyebrow": "Application note · Advantech",
+      "heading": "Real-Time 4K Surgical Video Capture for AI *with the Advantech USM-300 Edge Computer*",
+      "subheading": "Operating Rooms • Surgical AI • 4K Video Capture • NVIDIA RTX A1000 • Edge to Cloud • UAE",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "Inquire on WhatsApp (+971 50 108 2323)",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20I%20am%20interested%20in%20the%20Surgical%20Video%20Edge%20AI%20application%20note.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "heading": "In the operating *room*",
+      "body": [
+        "- **Video sources:** laparoscopic and endoscopic camera systems\n- **Latency:** no visible lag allowed on the surgeon's monitor\n- **Space:** crowded surgical towers\n- **Computer:** Advantech USM-300 medical-grade edge AI\n- **Cloud:** encrypted stream to AWS and Azure"
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "lede": true,
+      "heading": "The *application*",
+      "body": [
+        "Surgical AI platforms learn from real operating room video, but getting that video out of the OR reliably is hard. The hardware has to be medical-grade, fast enough to encode 4K live, and small enough for a laparoscopy tower.",
+        "This application note is based on Theator, a surgical intelligence company, which uses the [Advantech](/brands) USM-300 as its **surgical video edge AI** computer. Its platform analyses procedures, flags critical moments and builds an indexed video library with analytics for surgeons and hospitals.",
+        "**The challenge:** capture and encode live 4K surgical video with no noticeable delay for the surgeon, log metadata, stream securely to the cloud, and fit into space-constrained surgical towers.",
+        "The USM-300 combines a 13th Gen Intel Core i7 with an NVIDIA RTX A1000 GPU. A 4K capture card takes live video from laparoscopic and endoscopic systems, the GPU handles real-time encoding and local stream management, and the CPU handles data acquisition and metadata logging. Encrypted video goes to cloud services on AWS and Azure, where heavy AI inference runs. The same computer is used in surgical microscopes, covered in our [Surgical Microscope Medical Panel PC application note](/solutions/application-notes/surgical-microscope-medical-panel-pc).",
+        "See also our [3D Surgical Display application note](/solutions/application-notes/3d-surgical-display)."
+      ]
+    },
+    {
+      "type": "diagram",
+      "variant": "chain",
+      "eyebrow": "System architecture",
+      "heading": "From the laparoscope *to the AI platform*",
+      "nodes": [
+        {
+          "icon": "sensor",
+          "title": "Source",
+          "note": "Laparoscopic or endoscopic camera sends live video to the surgeon's monitor."
+        },
+        {
+          "icon": "logger",
+          "title": "Capture",
+          "note": "A 4K capture card in the USM-300 takes the same feed without visible lag."
+        },
+        {
+          "icon": "cpu",
+          "title": "Edge encoding",
+          "note": "The NVIDIA RTX A1000 encodes video in real time; the CPU logs metadata."
+        },
+        {
+          "icon": "shield",
+          "title": "Secure stream",
+          "note": "Encrypted video goes to AWS and Azure."
+        },
+        {
+          "icon": "cloud",
+          "title": "Cloud AI",
+          "note": "The surgical AI platform analyses procedures and builds an indexed library."
+        }
+      ],
+      "footnote": "Splitting encoding at the edge and inference in the cloud keeps the OR hardware compact and responsive."
+    },
+    {
+      "type": "bom",
+      "eyebrow": "Bill of materials",
+      "heading": "Bill of *materials*",
+      "intro": "Core hardware used in this application. Storage and accessories are confirmed per project.",
+      "rows": [
+        {
+          "partNumber": "USM-300",
+          "role": "Medical edge AI computer",
+          "description": "Compact medical-grade computer, tower or standalone, for surgical carts"
+        },
+        {
+          "partNumber": "Intel Core i7 (13th Gen)",
+          "role": "Processing",
+          "description": "Data acquisition, metadata logging and stream management",
+          "datasheet": "Included"
+        },
+        {
+          "partNumber": "NVIDIA RTX A1000",
+          "role": "GPU",
+          "description": "Real-time 4K video encoding and local stream management",
+          "datasheet": "Included"
+        },
+        {
+          "partNumber": "4K capture card",
+          "role": "Video input",
+          "description": "Live capture from laparoscopic and endoscopic systems",
+          "datasheet": "Configured per project"
+        }
+      ],
+      "footnote": "The AI software, clinical validation and approvals sit with the platform provider and hospital. We supply and support the hardware."
+    },
+    {
+      "type": "features",
+      "heading": "What the hospital *gains*",
+      "columns": "2",
+      "items": [
+        {
+          "icon": "screen",
+          "title": "Live 4K capture",
+          "description": "Surgical video captured in 4K with no visible lag for the surgeon."
+        },
+        {
+          "icon": "network",
+          "title": "Efficient edge-to-cloud",
+          "description": "Encoding at the edge, heavy AI in the cloud."
+        },
+        {
+          "icon": "cabinet",
+          "title": "Compact footprint",
+          "description": "Fits crowded surgical towers and scales across theatres."
+        },
+        {
+          "icon": "shield",
+          "title": "Secure data flow",
+          "description": "Video is encrypted before it leaves the OR."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Common questions *about surgical video edge AI*",
+      "items": [
+        {
+          "q": "What is a surgical video edge AI computer?",
+          "a": [
+            "A medical-grade computer in the OR that captures, encodes and streams surgical video so an AI platform can analyse it."
+          ]
+        },
+        {
+          "q": "Why is a GPU needed at the edge?",
+          "a": [
+            "Real-time 4K encoding is demanding. The RTX A1000 handles it so the surgeon's monitor shows no noticeable delay."
+          ]
+        },
+        {
+          "q": "Does the AI run on the USM-300?",
+          "a": [
+            "In this deployment the USM-300 captures, encodes and streams; heavy AI inference runs in the cloud on AWS and Azure."
+          ]
+        },
+        {
+          "q": "Which video sources can connect?",
+          "a": [
+            "Here, a 4K capture card took feeds from laparoscopic and endoscopic systems. Other sources are checked during selection."
+          ]
+        },
+        {
+          "q": "Is the video secure?",
+          "a": [
+            "Yes. Video is encrypted before it is streamed to the cloud."
+          ]
+        },
+        {
+          "q": "Can you supply the USM-300 in the UAE?",
+          "a": [
+            "Yes. General Tech Automation supplies and supports Advantech medical edge computers across the UAE."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "variant": "dark",
+      "eyebrow": "Next step",
+      "heading": "Building a surgical AI or video *system?*",
+      "body": "Tell us your video sources, workload and space limits. We will recommend a USM-300 configuration and send a technical quote.",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "WhatsApp +971 50 108 2323",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20please%20send%20a%20quote%20for%20the%20Surgical%20Video%20Edge%20AI%20application.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    }
+  ]
+}

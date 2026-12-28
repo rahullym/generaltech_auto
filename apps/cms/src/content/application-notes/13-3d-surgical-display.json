@@ -1,0 +1,216 @@
+{
+  "order": 13,
+  "title": "3D Surgical Visualisation with the Advantech PAX-332 32-Inch 4K Medical Display",
+  "slug": "solutions/application-notes/3d-surgical-display",
+  "cardTitle": "3D Surgical Display",
+  "cardBlurb": "32-inch 4K stereoscopic Advantech PAX-332 for endoscopy, microscopy and robotic surgery. ±10° viewing, <3% crosstalk.",
+  "cardImage": "note-3d-surgical-display.jpg",
+  "sectors": [
+    "Operating Rooms",
+    "Robotic Surgery",
+    "Endoscopy"
+  ],
+  "meta": {
+    "title": "3D Surgical Display UAE | Advantech PAX-332 4K Monitor",
+    "description": "32-inch 4K stereoscopic Advantech PAX-332 for endoscopy, microscopy and robotic surgery. ±10° viewing, <3% crosstalk. Get a quote in the UAE."
+  },
+  "layout": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "eyebrow": "Application note · Advantech",
+      "heading": "3D Surgical Visualisation *with the Advantech PAX-332 32-Inch 4K Medical Display*",
+      "subheading": "Operating Rooms • Robotic Surgery • Endoscopy • Stereoscopic 3D • 12G-SDI • UAE",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "Inquire on WhatsApp (+971 50 108 2323)",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20I%20am%20interested%20in%20the%203D%20Surgical%20Display%20application%20note.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "heading": "In the operating *room*",
+      "body": [
+        "- **Procedures:** minimally invasive, robotic, endoscopic and microscope-guided\n- **Viewing:** boom-mounted screens watched from several positions\n- **Comfort:** long procedures cause visual fatigue\n- **Integration:** must connect to imaging, navigation, PACS and robotic systems\n- **Display:** Advantech PAX-332, 32\" 4K stereoscopic"
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "lede": true,
+      "heading": "The *application*",
+      "body": [
+        "A flat 2D screen hides depth, and in minimally invasive and robotic surgery depth is what the surgeon needs most. A 3D display must also stay accurate for everyone around the table and stay comfortable through long procedures.",
+        "This application note covers the [Advantech](/brands) PAX-332 **3D surgical display** and how it fits into the operating room. It is based on Advantech's product launch rather than a single customer project.",
+        "**The challenge:** give surgical teams sharp stereoscopic images with accurate depth from different viewing positions, limit ghosting and eye strain, and connect to existing OR video systems while meeting medical standards.",
+        "The PAX-332 combines a 32-inch 4K UHD panel with polarised 3D in SBS, LBL, TAB and Simulcast formats. A ±10° viewing angle keeps boom-mounted displays accurate from different positions, crosstalk below 3% limits ghosting, and flicker-free technology reduces fatigue. Inputs include HDMI, DisplayPort 1.4 and dual 12G-SDI, with DICOM preset support and SDVoE compatibility. It meets IEC/EN 60601-1 and 60601-1-2 and has an IP65 front panel.",
+        "See also our [Surgical Video Edge AI application note](/solutions/application-notes/surgical-video-edge-ai)."
+      ]
+    },
+    {
+      "type": "diagram",
+      "variant": "chain",
+      "eyebrow": "System architecture",
+      "heading": "From the surgical camera *to the team's eyes*",
+      "nodes": [
+        {
+          "icon": "sensor",
+          "title": "Source",
+          "note": "Endoscope, surgical microscope or robotic system outputs a 3D video signal."
+        },
+        {
+          "icon": "cable",
+          "title": "Routing",
+          "note": "Signal arrives over HDMI, DisplayPort, 12G-SDI or an SDVoE video network."
+        },
+        {
+          "icon": "screen",
+          "title": "Display",
+          "note": "The PAX-332 renders 4K polarised 3D with under 3% crosstalk."
+        },
+        {
+          "icon": "wrench",
+          "title": "Mounting",
+          "note": "The display sits on a surgical boom in the team's line of sight."
+        },
+        {
+          "icon": "clipboard",
+          "title": "Viewing",
+          "note": "Surgeons and staff wear polarised glasses and see accurate depth within ±10°."
+        }
+      ],
+      "footnote": "The same display also suits surgical training and simulation."
+    },
+    {
+      "type": "bom",
+      "eyebrow": "Bill of materials",
+      "heading": "Bill of *materials*",
+      "intro": "Core hardware covered in this application. Mounting and accessories are confirmed per theatre.",
+      "rows": [
+        {
+          "partNumber": "PAX-332",
+          "role": "3D surgical display",
+          "description": "32\" 4K UHD, polarised 3D (SBS, LBL, TAB, Simulcast), ±10° viewing, <3% crosstalk"
+        },
+        {
+          "partNumber": "Video inputs",
+          "role": "Connectivity",
+          "description": "HDMI, DisplayPort 1.4, dual 12G-SDI, DICOM preset, SDVoE compatible",
+          "datasheet": "Included"
+        },
+        {
+          "partNumber": "Compliance",
+          "role": "Medical standards",
+          "description": "IEC/EN 60601-1 and 60601-1-2, IP65 front, RoHS, REACH",
+          "datasheet": "Included"
+        },
+        {
+          "partNumber": "Polarised 3D glasses",
+          "role": "Viewing",
+          "description": "Passive glasses for surgeons and OR staff",
+          "datasheet": "Confirm with Advantech"
+        }
+      ],
+      "footnote": "Clinical use and integration with surgical systems are agreed with the hospital and equipment providers. We supply and support the display."
+    },
+    {
+      "type": "features",
+      "heading": "What the surgical team *gains*",
+      "columns": "2",
+      "items": [
+        {
+          "icon": "screen",
+          "title": "Better depth perception",
+          "description": "Stereoscopic 4K improves spatial awareness and tissue differentiation."
+        },
+        {
+          "icon": "dashboard",
+          "title": "Accurate from many positions",
+          "description": "±10° viewing angle suits boom-mounted screens."
+        },
+        {
+          "icon": "shield",
+          "title": "Less visual fatigue",
+          "description": "Flicker-free technology and low crosstalk for long procedures."
+        },
+        {
+          "icon": "network",
+          "title": "Easy OR integration",
+          "description": "HDMI, DisplayPort, 12G-SDI and SDVoE connect existing systems."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Common questions *about 3D surgical displays*",
+      "items": [
+        {
+          "q": "What is a 3D surgical display?",
+          "a": [
+            "A medical-grade monitor that shows stereoscopic images from endoscopes, microscopes or robotic systems, giving depth that 2D screens cannot."
+          ]
+        },
+        {
+          "q": "Why does viewing angle matter?",
+          "a": [
+            "OR displays are viewed by several people from different positions. A ±10° angle keeps the 3D image accurate for all of them."
+          ]
+        },
+        {
+          "q": "What does crosstalk below 3% mean?",
+          "a": [
+            "Very little leakage between left-eye and right-eye images, so less ghosting."
+          ]
+        },
+        {
+          "q": "Which inputs does the PAX-332 have?",
+          "a": [
+            "HDMI, DisplayPort 1.4 and dual 12G-SDI, with DICOM preset support and SDVoE compatibility."
+          ]
+        },
+        {
+          "q": "Is it certified for the operating room?",
+          "a": [
+            "It meets IEC/EN 60601-1 and 60601-1-2 and has an IP65-rated front panel."
+          ]
+        },
+        {
+          "q": "Can you supply the PAX-332 in the UAE?",
+          "a": [
+            "Yes. General Tech Automation supplies and supports Advantech medical displays across the UAE."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "variant": "dark",
+      "eyebrow": "Next step",
+      "heading": "Upgrading operating room *visualisation?*",
+      "body": "Tell us your imaging sources, theatre layout and mounting plan. We will recommend a display setup and send a quote.",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "WhatsApp +971 50 108 2323",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20please%20send%20a%20quote%20for%20the%203D%20Surgical%20Display%20application.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    }
+  ]
+}

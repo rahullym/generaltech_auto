@@ -11,6 +11,7 @@
     "start": "node ./dist/server/entry.mjs",
     "typecheck": "astro check",
     "snapshot": "node scripts/snapshot.mjs",
+    "sync:notes": "node scripts/sync-notes-snapshot.mjs",
     "sync:pages": "tsx scripts/sync-cms-pages.mts",
     "sync:services": "node scripts/sync-services-snapshot.mjs",
     "sync:industries": "node scripts/sync-industries-snapshot.mjs"

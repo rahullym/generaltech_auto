@@ -1,0 +1,215 @@
+{
+  "order": 10,
+  "title": "Ward Medication Management with the Advantech AMiS-870 Automated Dispensing Cabinet",
+  "slug": "solutions/application-notes/automated-medication-dispensing-cabinet",
+  "cardTitle": "Automated Medication Dispensing Cabinet",
+  "cardBlurb": "Cut ward medication delivery from 90 to 10 minutes with the Advantech AMiS-870: RFID bins, dual locks, live inventory.",
+  "cardImage": "note-automated-medication-dispensing-cabinet.jpg",
+  "sectors": [
+    "Hospitals",
+    "Pharmacy Automation",
+    "Controlled Drugs"
+  ],
+  "meta": {
+    "title": "Automated Dispensing Cabinet UAE | Advantech AMiS-870",
+    "description": "Cut ward medication delivery from 90 to 10 minutes with the Advantech AMiS-870: RFID bins, dual locks, live inventory. Get a quote in the UAE."
+  },
+  "layout": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "eyebrow": "Application note · Advantech",
+      "heading": "Ward Medication Management *with the Advantech AMiS-870 Automated Dispensing Cabinet*",
+      "subheading": "Hospitals • Pharmacy Automation • RFID Bins • Controlled Drugs • Real-Time Inventory • UAE",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "Inquire on WhatsApp (+971 50 108 2323)",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20I%20am%20interested%20in%20the%20Automated%20Medication%20Dispensing%20Cabinet%20application%20note.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "heading": "On the *ward*",
+      "body": [
+        "- **Delivery time:** 90 minutes per medication delivery before the cabinet\n- **Staffing:** shortages of nurses and night-shift pharmacists\n- **Risk:** complex regimens, interruptions and high-alert drugs\n- **Cabinet:** Advantech AMiS-870 at the nursing station\n- **Software:** medTRx ADC web-based inventory"
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "lede": true,
+      "heading": "The *application*",
+      "body": [
+        "When ward medication depends on trips to the central pharmacy, nurses wait, pharmacists work late and the chance of error grows. [Advantech](/brands) cites WHO figures of 0.3% to 9.1% for medication errors and 1.6% to 2.1% for dispensing errors.",
+        "This application note is based on a hospital that installed an **automated medication dispensing cabinet** at the nursing station. UAE hospitals and clinics working on pharmacy automation can apply the same setup.",
+        "**The challenge:** store routine and controlled medication securely on the ward, track every bin, keep the pharmacy informed of stock in real time, and reduce dependence on night-shift pharmacists.",
+        "The Advantech AMiS-870 sits at the nursing station with 96 RFID-enabled bins by default and flexible drawer sizes for controlled medications, routine medications and supplies. Bins can be assigned by medication type or patient ID. Every bin has a dual lock, a central key plus an electronic lock. The cabinet links to web-based medTRx ADC software for real-time inventory, connects to a Windows application over USB, and offers an Open API for hospital system integration.",
+        "See also our [Smart Hospital Ward application note](/solutions/application-notes/smart-hospital-ward-iward)."
+      ]
+    },
+    {
+      "type": "diagram",
+      "variant": "chain",
+      "eyebrow": "System architecture",
+      "heading": "From central pharmacy *to the patient's bedside*",
+      "nodes": [
+        {
+          "icon": "clipboard",
+          "title": "Pharmacy restock",
+          "note": "The central pharmacy fills the cabinet in larger batches, including controlled, PRN and STAT items."
+        },
+        {
+          "icon": "cabinet",
+          "title": "Secure storage",
+          "note": "Medication goes into RFID bins assigned by drug type or patient."
+        },
+        {
+          "icon": "shield",
+          "title": "Nurse access",
+          "note": "Nurses open only the bins they are authorised for, with dual-lock security."
+        },
+        {
+          "icon": "dashboard",
+          "title": "Live inventory",
+          "note": "medTRx ADC tracks stock in real time."
+        },
+        {
+          "icon": "alert",
+          "title": "Restock alerts",
+          "note": "Pharmacists get alerts for depleted or low-stock bins."
+        }
+      ],
+      "footnote": "The hospital reports that time per medication delivery fell from 90 minutes to 10 minutes."
+    },
+    {
+      "type": "bom",
+      "eyebrow": "Bill of materials",
+      "heading": "Bill of *materials*",
+      "intro": "Core hardware and software used in this application. Drawer layout is configured per ward.",
+      "rows": [
+        {
+          "partNumber": "AMiS-870",
+          "role": "Dispensing cabinet",
+          "description": "Automated dispensing cabinet with 96 RFID bins by default and flexible drawers"
+        },
+        {
+          "partNumber": "RFID bins",
+          "role": "Tracked storage",
+          "description": "Bins assigned by medication type or patient ID for traceability",
+          "datasheet": "Included"
+        },
+        {
+          "partNumber": "Dual lock",
+          "role": "Bin security",
+          "description": "Central key plus electronic lock on every bin",
+          "datasheet": "Included"
+        },
+        {
+          "partNumber": "medTRx ADC",
+          "role": "Inventory software",
+          "description": "Web-based real-time inventory with low-stock alerts, USB Windows app, Open API"
+        }
+      ],
+      "footnote": "Medication policies, controlled-drug rules and HIS integration are agreed with the hospital pharmacy. We supply and support the hardware."
+    },
+    {
+      "type": "features",
+      "heading": "What the hospital *gains*",
+      "columns": "2",
+      "items": [
+        {
+          "icon": "gauge",
+          "title": "90 to 10 minutes",
+          "description": "Hospital-reported time per medication delivery dropped from 90 to 10 minutes."
+        },
+        {
+          "icon": "refresh",
+          "title": "Bigger, fewer deliveries",
+          "description": "The pharmacy supplies more per trip, including controlled, PRN and STAT items."
+        },
+        {
+          "icon": "cog",
+          "title": "Less night-shift pressure",
+          "description": "Lower reliance on night-shift pharmacists eases staffing gaps."
+        },
+        {
+          "icon": "shield",
+          "title": "Better traceability",
+          "description": "RFID bins and dual locks support tracking and compliance."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Common questions *about dispensing cabinets*",
+      "items": [
+        {
+          "q": "What is an automated dispensing cabinet?",
+          "a": [
+            "A secure, computer-controlled cabinet on the ward that stores medication in tracked bins, so nurses can access it while the pharmacy monitors stock remotely."
+          ]
+        },
+        {
+          "q": "How many bins does the AMiS-870 have?",
+          "a": [
+            "96 RFID-enabled bins by default, with flexible drawer sizes for different medications and supplies."
+          ]
+        },
+        {
+          "q": "How are controlled drugs secured?",
+          "a": [
+            "Each bin has a dual lock: a central key plus an electronic lock."
+          ]
+        },
+        {
+          "q": "How does the pharmacy know when to restock?",
+          "a": [
+            "medTRx ADC software shows real-time inventory and alerts pharmacists to depleted or low-stock bins."
+          ]
+        },
+        {
+          "q": "Can it connect to our hospital information system?",
+          "a": [
+            "Yes. It offers an Open API for integration, plus a USB link to a Windows application."
+          ]
+        },
+        {
+          "q": "Can you supply dispensing cabinets in the UAE?",
+          "a": [
+            "Yes. General Tech Automation supplies and supports Advantech medication management hardware across the UAE."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "variant": "dark",
+      "eyebrow": "Next step",
+      "heading": "Automate medication on your *wards*",
+      "body": "Tell us your ward count, medication volumes and pharmacy workflow. We will recommend a cabinet configuration and send a quote.",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "WhatsApp +971 50 108 2323",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20please%20send%20a%20quote%20for%20the%20Automated%20Medication%20Dispensing%20Cabinet%20application.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    }
+  ]
+}

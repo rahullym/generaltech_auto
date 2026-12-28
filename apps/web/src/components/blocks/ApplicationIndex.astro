@@ -24,7 +24,12 @@ interface Props {
 const { source, eyebrow, heading, intro, footnote } = Astro.props
 
 const NOTES = '/solutions/application-notes/'
-const items = (await listApplications()).filter((item) => item.href.startsWith(NOTES) === (source === 'notes'))
+const all = (await listApplications()).filter((item) => item.href.startsWith(NOTES) === (source === 'notes'))
+// The full list lives on the hub; anywhere else the notes are a taster that links to it.
+const HUB = NOTES.replace(/\/$/, '')
+const FEATURED = 6
+const taster = source === 'notes' && Astro.url.pathname.replace(/\/$/, '') !== HUB && all.length > FEATURED
+const items = taster ? all.slice(0, FEATURED) : all
 const pad = (value: number) => String(value).padStart(2, '0')
 ---
 
@@ -118,6 +123,17 @@ const pad = (value: number) => String(value).padStart(2, '0')
             </a>
           ))}
         </div>
+
+        {taster && (
+          <p class="mt-12">
+            <a
+              href={HUB}
+              class="text-[13px] font-bold uppercase tracking-[0.16em] text-general-red transition-colors duration-300 hover:text-general-black"
+            >
+              See all {all.length} application notes
+            </a>
+          </p>
+        )}
 
         {footnote && (
           <p class="mt-12 max-w-3xl text-[14px] leading-[1.8] text-general-black">{footnote}</p>

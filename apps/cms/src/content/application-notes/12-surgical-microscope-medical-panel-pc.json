@@ -1,0 +1,214 @@
+{
+  "order": 12,
+  "title": "Surgical Microscope Computing with the Advantech POC-8 Medical Panel PC and USM-300",
+  "slug": "solutions/application-notes/surgical-microscope-medical-panel-pc",
+  "cardTitle": "Surgical Microscope Medical Panel PC",
+  "cardBlurb": "Upgrade surgical microscopes with the Advantech POC-8 medical panel PC and USM-300: GPU autofocus, ECC memory, full recording.",
+  "cardImage": "note-surgical-microscope-medical-panel-pc.jpg",
+  "sectors": [
+    "Medical Device OEM",
+    "Ophthalmic Surgery",
+    "Edge AI"
+  ],
+  "meta": {
+    "title": "Medical Panel PC for Surgical Microscopes | Advantech POC-8",
+    "description": "Upgrade surgical microscopes with the Advantech POC-8 medical panel PC and USM-300: GPU autofocus, ECC memory, full recording. Technical quote in the UAE."
+  },
+  "layout": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "eyebrow": "Application note · Advantech",
+      "heading": "Surgical Microscope Computing *with the Advantech POC-8 Medical Panel PC and USM-300*",
+      "subheading": "Medical Device OEM • Ophthalmic Surgery • Medical Panel PC • Edge AI • ECC Memory • UAE",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "Inquire on WhatsApp (+971 50 108 2323)",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20I%20am%20interested%20in%20the%20Surgical%20Microscope%20Medical%20Panel%20PC%20application%20note.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "heading": "On the *microscope*",
+      "body": [
+        "- **Old platform:** Intel 5th Gen panel PC with a single capture card\n- **New lighting:** needed far more GPU computing\n- **Reliability:** manufacturer required ECC memory\n- **Space:** edge computer had to fit a hard-shell enclosure under a cart\n- **Hygiene:** top-mounted panel needed a cleaner I/O design"
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "lede": true,
+      "heading": "The *application*",
+      "body": [
+        "Surgical microscopes are moving from eyepiece-only viewing to on-screen magnified images with GPU-assisted focus. That puts heavy computing into a device where space, reliability and hygiene all matter.",
+        "This application note is based on an ophthalmic equipment manufacturer with over 80 years in the field and distribution to more than 180 countries, which upgraded its high-end surgical microscope with an [Advantech](/brands) **medical panel PC** and edge AI computer.",
+        "**The challenge:** deliver enough computing for new lighting and autofocus, add ECC memory, fit an edge computer into a tight enclosure under a mobile cart, and clean up the I/O on a top-mounted panel PC.",
+        "The POC-8 medical panel PC shows magnified eye images on screen and uses GPU computation to track focal points for auto and manual focus. The USM-300 medical-grade edge AI computer collects full surgical images, supports external transmission and integrates with medical information systems. Both share one motherboard, so the manufacturer needed no hardware redevelopment and could use one software architecture and API. Advantech added ECC memory to the board, redesigned the I/O panel with wiring routed through the monitor arm, and reshaped the USM-300 to fit the cart. A related surgical video use of the USM-300 is covered in our [Surgical Video Edge AI application note](/solutions/application-notes/surgical-video-edge-ai)."
+      ]
+    },
+    {
+      "type": "diagram",
+      "variant": "chain",
+      "eyebrow": "System architecture",
+      "heading": "From the microscope optics *to the hospital record*",
+      "nodes": [
+        {
+          "icon": "sensor",
+          "title": "Optics",
+          "note": "The surgical microscope captures live magnified eye images."
+        },
+        {
+          "icon": "screen",
+          "title": "Viewing",
+          "note": "The POC-8 panel PC displays the image and runs GPU focal tracking."
+        },
+        {
+          "icon": "logger",
+          "title": "Recording",
+          "note": "The USM-300 collects full surgical images."
+        },
+        {
+          "icon": "cpu",
+          "title": "Shared platform",
+          "note": "Both run on one motherboard with ECC memory and a single API."
+        },
+        {
+          "icon": "database",
+          "title": "Records",
+          "note": "Images are transmitted and linked to medical information systems."
+        }
+      ],
+      "footnote": "Maintenance for both devices runs through a single Advantech service window."
+    },
+    {
+      "type": "bom",
+      "eyebrow": "Bill of materials",
+      "heading": "Bill of *materials*",
+      "intro": "Core hardware used in this application. Customisations are agreed per OEM project.",
+      "rows": [
+        {
+          "partNumber": "POC-8",
+          "role": "Medical panel PC",
+          "description": "On-screen magnified imaging with GPU autofocus tracking, redesigned I/O"
+        },
+        {
+          "partNumber": "USM-300",
+          "role": "Edge AI computer",
+          "description": "Medical-grade edge computer for surgical image capture and medical IT integration"
+        },
+        {
+          "partNumber": "Shared motherboard",
+          "role": "Common platform",
+          "description": "One board for both devices, ECC memory, unified software and API",
+          "datasheet": "OEM customisation"
+        },
+        {
+          "partNumber": "Custom enclosure",
+          "role": "Cart fit",
+          "description": "Reworked internals, corner cutouts, relocated power button",
+          "datasheet": "OEM customisation"
+        }
+      ],
+      "footnote": "Device design, clinical validation and regulatory approval stay with the manufacturer. We coordinate supply and customisation requests with Advantech."
+    },
+    {
+      "type": "features",
+      "heading": "What the manufacturer *gains*",
+      "columns": "2",
+      "items": [
+        {
+          "icon": "screen",
+          "title": "Clearer, larger images",
+          "description": "Surgeons rely less on the eyepiece and see magnified images on screen."
+        },
+        {
+          "icon": "gauge",
+          "title": "Faster site identification",
+          "description": "GPU focal tracking helps locate surgical sites quickly and precisely."
+        },
+        {
+          "icon": "dashboard",
+          "title": "Full procedure recording",
+          "description": "The USM-300 captures complete surgical images for records."
+        },
+        {
+          "icon": "cog",
+          "title": "Lower development cost",
+          "description": "A shared motherboard avoided hardware redevelopment."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Common questions *about medical panel PCs*",
+      "items": [
+        {
+          "q": "What does a medical panel PC do on a surgical microscope?",
+          "a": [
+            "It shows magnified images on screen and runs functions such as autofocus, so the surgeon does not rely only on the eyepiece."
+          ]
+        },
+        {
+          "q": "Why share one motherboard across two devices?",
+          "a": [
+            "One board means one software architecture and API, with no separate hardware redevelopment."
+          ]
+        },
+        {
+          "q": "Why use ECC memory?",
+          "a": [
+            "ECC memory detects and corrects memory errors, improving reliability for medical imaging."
+          ]
+        },
+        {
+          "q": "What does the USM-300 add?",
+          "a": [
+            "Full surgical image capture, external transmission and integration with medical information systems."
+          ]
+        },
+        {
+          "q": "Can Advantech medical computers be customised?",
+          "a": [
+            "Yes. In this project the I/O panel, memory and enclosure were all modified for the manufacturer."
+          ]
+        },
+        {
+          "q": "Can you supply Advantech medical computers in the UAE?",
+          "a": [
+            "Yes. General Tech Automation supplies Advantech medical computers and coordinates OEM projects with Advantech."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "variant": "dark",
+      "eyebrow": "Next step",
+      "heading": "Building computing into medical *equipment?*",
+      "body": "Share your imaging workload, enclosure size and integration needs. We will recommend Advantech platforms and send a technical quote.",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "WhatsApp +971 50 108 2323",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20please%20send%20a%20quote%20for%20the%20Surgical%20Microscope%20Medical%20Panel%20PC%20application.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    }
+  ]
+}

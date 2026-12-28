@@ -1,0 +1,263 @@
+{
+  "order": 7,
+  "title": "ANPR Camera Automation for Boom Barriers, Gate Access and Parking with Advantech EPC-C301",
+  "slug": "solutions/application-notes/anpr-camera-automation",
+  "cardTitle": "ANPR Camera System for Vehicle Access and Parking",
+  "cardBlurb": "ANPR camera automation reads number plates and opens boom barriers, logs entries and raises alerts, built on Advantech EPC-C301.",
+  "cardImage": "note-anpr-camera-automation.jpg",
+  "sectors": [
+    "Boom Barrier Control",
+    "Gated Communities",
+    "Parking & Car Parks"
+  ],
+  "meta": {
+    "title": "ANPR Camera Automation UAE | Boom Barrier & Parking",
+    "description": "ANPR camera automation reads number plates and opens boom barriers, logs entries and raises alerts, built on Advantech EPC-C301. Get a quote in the UAE."
+  },
+  "layout": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "eyebrow": "Application note · Advantech",
+      "heading": "ANPR Camera Automation for Boom Barriers, Gate Access and Parking *with Advantech EPC-C301*",
+      "subheading": "ANPR Camera Automation • Boom Barrier Control • Gated Communities • Parking & Car Parks • Toll & Border • UAE",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "Inquire on WhatsApp (+971 50 108 2323)",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20I%20am%20interested%20in%20the%20ANPR%20Camera%20System%20for%20Vehicle%20Access%20and%20Parking%20application%20note.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "heading": "At the *gate*",
+      "body": [
+        "- **Entry and exit:** guards check vehicles and lift barriers by hand\n- **Peripherals:** ANPR cameras, barrier gates, card readers, keypads, receipt printers\n- **Environment:** outdoor heat, glare, night-time and dusty conditions\n- **Gate computer:** Advantech EPC-C301 fanless embedded PC\n- **High-throughput lanes:** Advantech MIO-5380 with MXM GPU for AI-heavy sites"
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "lede": true,
+      "heading": "The *application*",
+      "body": [
+        "An ANPR camera application uses optical character recognition (OCR) and computer vision to read vehicle number plates from live or recorded video, then triggers actions automatically: opening boom barriers, logging entry and exit times, matching plates against allow lists or databases, and raising alerts, all without manual checks.",
+        "Every manual gate check adds a queue: a guard reads the plate, checks a list, writes it down and lifts the barrier. This application note shows how General Tech Automation builds ANPR camera automation in the UAE around [Advantech](/brands) embedded computers, based on Advantech's published ANPR and border LPR references.",
+        "**The challenge:** read plates reliably outdoors in UAE heat, glare and darkness, connect cameras, barriers and payment devices at each lane, and log every vehicle without slowing traffic or relying on a guard.",
+        "For standard car park and gate lanes, the Advantech EPC-C301 fanless embedded PC runs the ANPR software at the lane. It uses an 8th Gen Intel Core i7-8665UE or i5-8365UE, measures 170 × 118 × 70 mm, runs from -20 to 60°C and connects cameras, gate equipment, card readers, keypads and receipt printers through 4 USB 2.0 ports and 4 UARTs. Evaluation kits add a VEGA-330 Intel Movidius accelerator with the OpenVINO toolkit for AI inference. For high-throughput or harsh sites such as border crossings, the Advantech MIO-5380 single board computer with an AMD Ryzen AI Embedded P100 runs from -40 to 85°C and accepts a discrete NVIDIA MXM GPU for heavier AI models. Related vehicle-side access control is covered in our [Airport E-Gate Biometric Computer application note](/solutions/application-notes/airport-e-gate-biometric-computer).",
+        "For touch terminals and kiosks at the entrance, see our [Retail Terminal VESA Mounting application note](/solutions/application-notes/retail-terminal-vesa-mounting)."
+      ]
+    },
+    {
+      "type": "features",
+      "heading": "Common ANPR camera automation use *cases*",
+      "columns": "3",
+      "items": [
+        {
+          "title": "Access control and gated communities",
+          "description": "Allow-listed plates open the boom barrier hands-free; unknown vehicles are routed to the guard or to remote approval."
+        },
+        {
+          "title": "Car parks and malls",
+          "description": "Ticketless entry and exit, with plate-based parking fees and length-of-stay records."
+        },
+        {
+          "title": "Logistics yards and industrial sites",
+          "description": "Truck arrivals logged automatically, with plates linked to delivery and weighbridge records."
+        },
+        {
+          "title": "Hotels, offices and residences",
+          "description": "Guest and staff vehicles recognised on arrival; visitor plates registered for the day."
+        },
+        {
+          "title": "Toll, traffic and border lanes",
+          "description": "Free-flow plate capture and watch-list alerts on high-throughput lanes using the MIO-5380."
+        },
+        {
+          "title": "Security and watch lists",
+          "description": "Instant alerts when a blocked or flagged plate appears at any gate."
+        }
+      ]
+    },
+    {
+      "type": "diagram",
+      "variant": "chain",
+      "eyebrow": "System architecture",
+      "heading": "From a plate in the camera *to an open barrier*",
+      "nodes": [
+        {
+          "icon": "sensor",
+          "title": "Capture",
+          "note": "An IR ANPR camera at the lane captures the vehicle and plate, day and night."
+        },
+        {
+          "icon": "cpu",
+          "title": "Recognition",
+          "note": "The EPC-C301 (or MIO-5380 for heavy AI) runs the ANPR engine and reads the plate."
+        },
+        {
+          "icon": "shield",
+          "title": "Decision",
+          "note": "The plate is checked against an allow list, a parking account or a watch list."
+        },
+        {
+          "icon": "cabinet",
+          "title": "Gate control",
+          "note": "A digital output or PLC signal opens the barrier; card readers, keypads and printers handle exceptions and payment."
+        },
+        {
+          "icon": "database",
+          "title": "Record",
+          "note": "Plate, image and time are logged to the parking or access control server for reports and billing."
+        }
+      ],
+      "footnote": "Running recognition at the lane keeps the barrier response fast even when the central server or network is busy."
+    },
+    {
+      "type": "bom",
+      "eyebrow": "Bill of materials",
+      "heading": "Bill of *materials*",
+      "intro": "Core hardware used in this application. The computer is chosen by lane count and AI load; cameras and barriers are selected per site.",
+      "rows": [
+        {
+          "partNumber": "EPC-C301",
+          "role": "Lane ANPR computer",
+          "description": "Fanless, 8th Gen Intel Core i7-8665UE / i5-8365UE, 170×118×70 mm, -20~60°C, 4× USB 2.0, 4× UART, desk/wall/DIN-rail mount"
+        },
+        {
+          "partNumber": "VEGA-330",
+          "role": "AI accelerator",
+          "description": "Intel Movidius accelerator card with OpenVINO toolkit for faster plate recognition"
+        },
+        {
+          "partNumber": "MIO-5380",
+          "role": "High-performance AI SBC",
+          "description": "AMD Ryzen AI Embedded P100, -40~85°C, MXM GPU expansion via MIOe-UMXM, conformal coating, EdgeBMC remote management"
+        },
+        {
+          "partNumber": "ANPR camera + barrier",
+          "role": "Field devices",
+          "description": "IR ANPR camera, barrier gate, card reader / keypad / receipt printer as required",
+          "datasheet": "Selected per site"
+        }
+      ],
+      "footnote": "ANPR software, camera model and barrier type are confirmed after a lane survey. Access control and parking software are agreed with the site operator."
+    },
+    {
+      "type": "features",
+      "heading": "What the site *gains*",
+      "columns": "2",
+      "items": [
+        {
+          "icon": "refresh",
+          "title": "Faster entry and exit",
+          "description": "Plates are read and barriers opened automatically, so queues shrink."
+        },
+        {
+          "icon": "shield",
+          "title": "Lower guard workload",
+          "description": "Routine vehicles pass on their own; staff handle only exceptions."
+        },
+        {
+          "icon": "dashboard",
+          "title": "Complete vehicle log",
+          "description": "Every movement is stored with plate, image and time for audits and billing."
+        },
+        {
+          "icon": "gauge",
+          "title": "Built for UAE conditions",
+          "description": "Fanless, wide-temperature hardware for outdoor lanes and gatehouses."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Common questions *about ANPR camera applications*",
+      "items": [
+        {
+          "q": "What is ANPR camera automation?",
+          "a": [
+            "ANPR camera automation uses OCR and computer vision to read number plates and then trigger actions, such as opening a boom barrier, logging the entry time, charging parking or sending an alert, with no manual check."
+          ]
+        },
+        {
+          "q": "What is an ANPR camera system?",
+          "a": [
+            "It is a camera and computer setup that reads vehicle number plates automatically and uses them to open gates, charge parking, log visits or flag vehicles on a watch list."
+          ]
+        },
+        {
+          "q": "Where are ANPR camera applications used?",
+          "a": [
+            "Car parks, residential and industrial compounds, logistics yards, toll and traffic monitoring, hotels, malls and border or secure-site checkpoints."
+          ]
+        },
+        {
+          "q": "Does recognition run on the camera or on a computer?",
+          "a": [
+            "Both options exist. Running ANPR on an embedded PC like the EPC-C301 at the lane allows stronger AI models and easier integration with gates, card readers and printers."
+          ]
+        },
+        {
+          "q": "How far away can an ANPR camera read a plate?",
+          "a": [
+            "It depends on the camera's lens, resolution and mounting angle. Lane cameras are positioned and focused for the capture zone at each gate during the site survey."
+          ]
+        },
+        {
+          "q": "How is the plate data stored?",
+          "a": [
+            "Plate text, image and time are logged on the lane computer and sent to the parking or access control server. Retention and access rules are set by the site operator."
+          ]
+        },
+        {
+          "q": "Can ANPR work at night and in UAE heat?",
+          "a": [
+            "Yes, with IR cameras and wide-temperature hardware. The EPC-C301 runs from -20 to 60°C and the MIO-5380 from -40 to 85°C."
+          ]
+        },
+        {
+          "q": "Can ANPR open our existing barrier gates?",
+          "a": [
+            "Usually yes. The computer or a PLC sends a digital signal to the barrier controller; we confirm wiring during the survey."
+          ]
+        },
+        {
+          "q": "Do you install ANPR systems in the UAE?",
+          "a": [
+            "Yes. General Tech Automation supplies Advantech ANPR computers and integrates cameras, barriers and access control across the UAE, with [AMC support](/amc-services-panels-vfd-ups-servo-drives-uae)."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "variant": "dark",
+      "eyebrow": "Next step",
+      "heading": "Automate your gates and car park with *ANPR*",
+      "body": "Send us your lane count, barrier type and how vehicles should be approved or charged. Our engineers will recommend an ANPR setup and send a technical quote.",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "WhatsApp +971 50 108 2323",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20please%20send%20a%20quote%20for%20the%20ANPR%20Camera%20System%20for%20Vehicle%20Access%20and%20Parking%20application.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    }
+  ]
+}

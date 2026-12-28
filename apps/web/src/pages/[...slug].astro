@@ -3,6 +3,7 @@ import BlockRenderer from '@/components/BlockRenderer.astro'
 import Base from '@/layouts/Base.astro'
 import { getPage } from '@/lib/payload'
 import { isPreview } from '@/lib/preview'
+import { isNote, noteSchema } from '@/lib/note-schema'
 import { serviceRedirect } from '@/lib/service-pages'
 import { serviceSchema } from '@/lib/service-schema'
 
@@ -69,6 +70,17 @@ const heroFirst = first?.blockType === 'hero' && first?.variant !== 'split'
         slot="head"
         type="application/ld+json"
         set:html={JSON.stringify(serviceSchema(service, service.service?.serviceType || undefined))}
+      />
+    )
+  }
+
+  {
+    isNote(page) && (
+      <script
+        is:inline
+        slot="head"
+        type="application/ld+json"
+        set:html={JSON.stringify(noteSchema(page))}
       />
     )
   }

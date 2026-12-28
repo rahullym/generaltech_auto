@@ -1,0 +1,216 @@
+{
+  "order": 8,
+  "title": "Airport E-Gate Biometric Access Control with the Advantech MIC-770 V3 Fanless Computer",
+  "slug": "solutions/application-notes/airport-e-gate-biometric-computer",
+  "cardTitle": "Airport E-Gate Biometric Computing",
+  "cardBlurb": "Power biometric airport e-gates with the fanless Advantech MIC-770 V3: real-time face, fingerprint and passport checks.",
+  "cardImage": "note-airport-e-gate-biometric-computer.jpg",
+  "sectors": [
+    "Airports",
+    "Biometric E-Gates",
+    "Access Control"
+  ],
+  "meta": {
+    "title": "Airport E-Gate Biometric Computer UAE | Advantech MIC-770",
+    "description": "Power biometric airport e-gates with the fanless Advantech MIC-770 V3: real-time face, fingerprint and passport checks. Get a technical quote in the UAE."
+  },
+  "layout": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "eyebrow": "Application note · Advantech",
+      "heading": "Airport E-Gate Biometric Access Control *with the Advantech MIC-770 V3 Fanless Computer*",
+      "subheading": "Airports • Biometric E-Gates • Access Control • Facial Recognition • Fanless Embedded PC • UAE",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "Inquire on WhatsApp (+971 50 108 2323)",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20I%20am%20interested%20in%20the%20Airport%20E-Gate%20Biometric%20Computing%20application%20note.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "heading": "At the *e-gate*",
+      "body": [
+        "- **Camera load:** multiple high-resolution video streams per gate\n- **Biometrics:** facial recognition, fingerprint and passport checks\n- **Space:** tight e-gate housings with no room for large PCs\n- **Computer:** Advantech MIC-770 V3, one per gate\n- **Scale:** 45 gates at a Middle East airport"
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "lede": true,
+      "heading": "The *application*",
+      "body": [
+        "Automated e-gates move passengers through immigration faster, but only if the computer inside each gate keeps up. Facial recognition, fingerprint scanning and passport reading all run at once, on several high-resolution camera streams, inside a cramped housing.",
+        "This application note is based on a leading Middle East airport where integrator Amplicon Middle East deployed 45 **fanless embedded computers** to power its e-gate network. The same design suits UAE airports, free zones and secure facilities.",
+        "**The challenge:** the old e-gate computers lagged under simultaneous video streams and peripherals, supply delays from the previous vendor held up rollout and maintenance, and oversized units did not fit the gate housings.",
+        "Each e-gate runs an [Advantech](/brands) MIC-770 V3, a compact, fanless and rugged system built around a 12th, 13th or 14th Gen Intel Core socket (LGA 1700). It connects IP cameras over Ethernet and biometric and document readers over USB or Ethernet, processes checks at the gate, and reports to the central access control server. Edge processing at the gate keeps response time low even when the network is busy.",
+        "See the other equipment we supply on our [products](/products) page."
+      ]
+    },
+    {
+      "type": "diagram",
+      "variant": "chain",
+      "eyebrow": "System architecture",
+      "heading": "From a passport scan *to an open gate*",
+      "nodes": [
+        {
+          "icon": "sensor",
+          "title": "Peripherals",
+          "note": "IP cameras, fingerprint scanners, passport readers and RFID readers at each gate."
+        },
+        {
+          "icon": "cpu",
+          "title": "Edge computer",
+          "note": "The MIC-770 V3 inside the gate runs facial recognition and biometric matching in real time."
+        },
+        {
+          "icon": "network",
+          "title": "Network",
+          "note": "Gate computers connect through network switches to local data servers."
+        },
+        {
+          "icon": "database",
+          "title": "Central server",
+          "note": "The access control server handles authentication records and logging."
+        },
+        {
+          "icon": "shield",
+          "title": "Gate action",
+          "note": "Verified passengers pass; exceptions are flagged to immigration staff."
+        }
+      ],
+      "footnote": "45 MIC-770 V3 units now run the airport's full e-gate network."
+    },
+    {
+      "type": "bom",
+      "eyebrow": "Bill of materials",
+      "heading": "Bill of *materials*",
+      "intro": "Core hardware used in this application. CPU, memory and storage are configured per workload.",
+      "rows": [
+        {
+          "partNumber": "MIC-770 V3",
+          "role": "E-gate edge computer",
+          "description": "Compact fanless system, Intel Core 12th/13th/14th Gen (LGA 1700), rugged for continuous duty"
+        },
+        {
+          "partNumber": "IP cameras",
+          "role": "Face capture",
+          "description": "High-resolution cameras connected over Ethernet",
+          "datasheet": "Integrator supplied"
+        },
+        {
+          "partNumber": "Biometric / document readers",
+          "role": "Identity checks",
+          "description": "Fingerprint, passport and RFID readers over USB or Ethernet",
+          "datasheet": "Integrator supplied"
+        },
+        {
+          "partNumber": "Access control server",
+          "role": "Central records",
+          "description": "Local data and control servers for authentication and logging",
+          "datasheet": "Integrator supplied"
+        }
+      ],
+      "footnote": "Biometric software and gate mechanics come from the e-gate integrator. We supply and support the computing hardware."
+    },
+    {
+      "type": "features",
+      "heading": "What the airport *gains*",
+      "columns": "2",
+      "items": [
+        {
+          "icon": "refresh",
+          "title": "Faster passenger flow",
+          "description": "Real-time biometrics shorten queues at immigration counters."
+        },
+        {
+          "icon": "cpu",
+          "title": "No more lag",
+          "description": "Enough processing headroom for several camera streams per gate."
+        },
+        {
+          "icon": "cabinet",
+          "title": "Fits the housing",
+          "description": "A compact fanless unit goes inside the gate with no dust-clogged fans."
+        },
+        {
+          "icon": "shield",
+          "title": "Reliable supply",
+          "description": "Dependable delivery and support keep the rollout and spares on schedule."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Common questions *about e-gate computers*",
+      "items": [
+        {
+          "q": "Why use a fanless computer in an e-gate?",
+          "a": [
+            "Fanless systems have no fan to clog or fail, run quietly and fit sealed, compact housings in busy terminals."
+          ]
+        },
+        {
+          "q": "Which processors does the MIC-770 V3 support?",
+          "a": [
+            "12th, 13th and 14th Gen Intel Core processors through an LGA 1700 socket."
+          ]
+        },
+        {
+          "q": "Does biometric matching run at the gate or on a server?",
+          "a": [
+            "In this design, capture and real-time processing run on the gate computer, with results sent to the central access control server."
+          ]
+        },
+        {
+          "q": "What devices connect to it?",
+          "a": [
+            "IP cameras over Ethernet, plus fingerprint, passport and RFID readers over USB or Ethernet."
+          ]
+        },
+        {
+          "q": "Can it be used for other access control systems?",
+          "a": [
+            "Yes. The same platform suits turnstiles, secure entrances and video analytics in free zones and critical facilities."
+          ]
+        },
+        {
+          "q": "Can you supply MIC-770 systems in the UAE?",
+          "a": [
+            "Yes. General Tech Automation supplies, configures and supports Advantech embedded computers for integrators across the UAE."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "variant": "dark",
+      "eyebrow": "Next step",
+      "heading": "Building e-gates or access control *systems?*",
+      "body": "Share your camera count, biometric devices and enclosure size. We will recommend a MIC-770 configuration and send a technical quote.",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "WhatsApp +971 50 108 2323",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20please%20send%20a%20quote%20for%20the%20Airport%20E-Gate%20Biometric%20Computing%20application.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    }
+  ]
+}
