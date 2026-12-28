@@ -1,0 +1,215 @@
+{
+  "order": 6,
+  "title": "RO Plant PLC to BMS Integration with the Advantech ECU-1251 Modbus to BACnet Gateway",
+  "slug": "solutions/application-notes/ro-plant-plc-to-bms-integration",
+  "cardTitle": "RO Plant PLC to BMS Integration",
+  "cardBlurb": "Connect RO plant PLCs to your BMS with an Advantech Modbus to BACnet gateway. Central monitoring and control, no PLC replacement.",
+  "cardImage": "note-ro-plant-plc-to-bms-integration.jpg",
+  "sectors": [
+    "Water Treatment",
+    "Reverse Osmosis",
+    "HVAC & BMS"
+  ],
+  "meta": {
+    "title": "RO Plant PLC to BMS Integration UAE | Advantech ECU-1251",
+    "description": "Connect RO plant PLCs to your BMS with an Advantech Modbus to BACnet gateway. Central monitoring and control, no PLC replacement. Technical quote in UAE."
+  },
+  "layout": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "eyebrow": "Application note · Advantech",
+      "heading": "RO Plant PLC to BMS Integration *with the Advantech ECU-1251 Modbus to BACnet Gateway*",
+      "subheading": "Water Treatment • Reverse Osmosis • HVAC & BMS • Modbus RTU/TCP • BACnet IP/MSTP • UAE",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "Inquire on WhatsApp (+971 50 108 2323)",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20I%20am%20interested%20in%20the%20RO%20Plant%20PLC%20to%20BMS%20Integration%20application%20note.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "heading": "At the *facility*",
+      "body": [
+        "- **RO plant:** run by third-party PLCs on Modbus\n- **Building Management System:** speaks BACnet, cannot read the PLCs\n- **Existing assets:** PLCs and BMS to stay in place\n- **Gateway:** Advantech ECU-1251TL-R10AAE\n- **Network:** unmanaged Ethernet switches linking PLCs, gateway and BMS"
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "lede": true,
+      "heading": "The *application*",
+      "body": [
+        "Many facilities run a reverse osmosis plant on its own PLCs while the HVAC and Building Management System runs on BACnet. The two never talk, so operators walk to the plant to check RO units that should already be on the BMS screen.",
+        "This application note is based on a government facility in Kuwait, where a **Modbus to BACnet gateway** connected RO plant PLCs to the BMS without replacing either. The same approach applies to UAE facilities, district cooling plants and water treatment sites.",
+        "**The challenge:** connect third-party PLCs on the RO plant to the BMS over industry-standard protocols, so RO units can be monitored and controlled centrally, while keeping the existing infrastructure.",
+        "An [Advantech](/brands) ECU-1251TL-R10AAE industrial gateway sits between the PLCs and the BMS. It reads PLC data over Modbus RTU/TCP and presents it to the BMS over BACnet IP/MSTP. Unmanaged switches connect the BMS and multiple PLCs on one Ethernet network. Operators then see and control the RO units from the BMS, alongside HVAC. For a building-level version of the same gateway approach, see our [Solar Water Monitoring BMS application note](/solutions/application-notes/solar-water-monitoring-bms).",
+        "See also our [Smart Water Grid & Pump Station Telemetry](/solutions/application-notes/smart-water-pumping-station-telemetry) application note."
+      ]
+    },
+    {
+      "type": "diagram",
+      "variant": "chain",
+      "eyebrow": "System architecture",
+      "heading": "From an isolated RO skid *to the BMS screen*",
+      "nodes": [
+        {
+          "icon": "tank",
+          "title": "Plant",
+          "note": "Reverse osmosis units run by existing third-party PLCs."
+        },
+        {
+          "icon": "network",
+          "title": "PLC network",
+          "note": "PLCs connect through unmanaged Ethernet switches over Modbus RTU/TCP."
+        },
+        {
+          "icon": "gateway",
+          "title": "Gateway",
+          "note": "The Advantech ECU-1251TL-R10AAE maps PLC registers to BACnet objects."
+        },
+        {
+          "icon": "building",
+          "title": "BMS",
+          "note": "The Building Management System reads and writes RO data over BACnet IP/MSTP."
+        },
+        {
+          "icon": "clipboard",
+          "title": "Operator",
+          "note": "Staff monitor and control RO units from the BMS alongside HVAC."
+        }
+      ],
+      "footnote": "The original Kuwait project was delivered on schedule and within budget, with testing, validation and staff training."
+    },
+    {
+      "type": "bom",
+      "eyebrow": "Bill of materials",
+      "heading": "Bill of *materials*",
+      "intro": "Core hardware used in this application. Switch type and point counts are sized per site.",
+      "rows": [
+        {
+          "partNumber": "ECU-1251TL-R10AAE",
+          "role": "Protocol gateway",
+          "description": "Industrial communication gateway bridging Modbus RTU/TCP to BACnet IP/MSTP"
+        },
+        {
+          "partNumber": "EKI-2528 series",
+          "role": "Network switch",
+          "description": "8-port unmanaged industrial Ethernet switch connecting PLCs, gateway and BMS"
+        },
+        {
+          "partNumber": "Third-party PLCs",
+          "role": "RO plant control",
+          "description": "Existing controllers on the reverse osmosis units, kept in place",
+          "datasheet": "Existing on site"
+        },
+        {
+          "partNumber": "BMS",
+          "role": "Supervision",
+          "description": "Central monitoring and control of RO units and HVAC",
+          "datasheet": "Existing on site"
+        }
+      ],
+      "footnote": "The switch model is a typical selection; the source project did not name it. Gateway sizing and point mapping are confirmed after a site survey."
+    },
+    {
+      "type": "features",
+      "heading": "What the facility *gains*",
+      "columns": "2",
+      "items": [
+        {
+          "icon": "dashboard",
+          "title": "Central RO monitoring",
+          "description": "RO plant data appears on the BMS alongside HVAC."
+        },
+        {
+          "icon": "signal",
+          "title": "Remote control",
+          "description": "Operators control RO units from the BMS without walking to the plant."
+        },
+        {
+          "icon": "shield",
+          "title": "Existing assets kept",
+          "description": "Working PLCs stay in place, avoiding replacement cost and reprogramming."
+        },
+        {
+          "icon": "network",
+          "title": "Standard protocols",
+          "description": "Modbus and BACnet keep the system open for future equipment."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Common questions *about PLC to BMS integration*",
+      "items": [
+        {
+          "q": "What does a Modbus to BACnet gateway do?",
+          "a": [
+            "It translates data between Modbus, used by most PLCs and plant equipment, and BACnet, used by most building management systems, so they can share data."
+          ]
+        },
+        {
+          "q": "Do we need to replace our PLCs?",
+          "a": [
+            "No. The gateway reads existing PLC registers, so working controllers and programs stay as they are."
+          ]
+        },
+        {
+          "q": "Which protocols does the ECU-1251 bridge?",
+          "a": [
+            "Modbus RTU and Modbus TCP on the plant side to BACnet IP and BACnet MSTP on the BMS side."
+          ]
+        },
+        {
+          "q": "Can the BMS also send commands to the RO plant?",
+          "a": [
+            "Yes. Mapped points can be written as well as read, so operators can control RO units from the BMS."
+          ]
+        },
+        {
+          "q": "What other equipment can be integrated this way?",
+          "a": [
+            "Chillers, pumps, generators, meters and any equipment with a Modbus interface can be brought into a BACnet BMS."
+          ]
+        },
+        {
+          "q": "Do you deliver PLC to BMS integration in the UAE?",
+          "a": [
+            "Yes. General Tech Automation surveys, maps, configures and commissions gateway integrations across the UAE, with [AMC support](/amc-services-panels-vfd-ups-servo-drives-uae)."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "variant": "dark",
+      "eyebrow": "Next step",
+      "heading": "Connect your plant equipment *to the BMS*",
+      "body": "Send us your PLC models, point list and BMS platform. Our engineers will recommend a gateway and integration plan and send a technical quote.",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "WhatsApp +971 50 108 2323",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20please%20send%20a%20quote%20for%20the%20RO%20Plant%20PLC%20to%20BMS%20Integration%20application.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    }
+  ]
+}

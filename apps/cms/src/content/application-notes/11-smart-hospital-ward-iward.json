@@ -1,0 +1,213 @@
+{
+  "order": 11,
+  "title": "Smart Hospital Ward and Contactless Infant Monitoring with Advantech iWard",
+  "slug": "solutions/application-notes/smart-hospital-ward-iward",
+  "cardTitle": "Smart Hospital Ward",
+  "cardBlurb": "Connect room controls, contactless infant monitoring, RTLS bassinets and nursing dashboards with Advantech iWard. Smart ward hardware supplied in the UAE.",
+  "cardImage": "note-smart-hospital-ward-iward.jpg",
+  "sectors": [
+    "Hospitals",
+    "Maternity & Postpartum",
+    "Nursing Dashboard"
+  ],
+  "meta": {
+    "title": "Smart Hospital Ward Solution UAE | Advantech iWard",
+    "description": "Connect room controls, contactless infant monitoring, RTLS bassinets and nursing dashboards with Advantech iWard. Smart ward hardware supplied in the UAE."
+  },
+  "layout": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "eyebrow": "Application note · Advantech",
+      "heading": "Smart Hospital Ward and Contactless Infant Monitoring *with Advantech iWard*",
+      "subheading": "Hospitals • Maternity & Postpartum • Contactless Vital Signs • RTLS • Nursing Dashboard • UAE",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "Inquire on WhatsApp (+971 50 108 2323)",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20I%20am%20interested%20in%20the%20Smart%20Hospital%20Ward%20application%20note.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "heading": "In the postpartum *ward*",
+      "body": [
+        "- **Mothers:** need rest and easy access to room services\n- **Babies:** need continuous heart and breathing monitoring\n- **Bassinets:** need location tracking and restricted-area alerts\n- **Nurses:** had information spread across separate systems\n- **Platform:** Advantech iWard, from room to nursing station"
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "lede": true,
+      "heading": "The *application*",
+      "body": [
+        "A postpartum ward has three groups to serve at once: mothers who need rest and services, babies who need constant watching, and nurses who need the full picture at a glance. When each runs on a separate system, staff spend time searching instead of caring.",
+        "This application note is based on Mennonite Christian Hospital's postpartum care centre, which built a **smart hospital ward** on [Advantech](/brands) iWard. UAE hospitals planning smart maternity units can use the same structure.",
+        "**The challenge:** give mothers easy control of their room and services, monitor every infant continuously without contact, track bassinet location, and combine everything for nurses on one screen.",
+        "Mothers use their own phone to control lights, curtains and air conditioning, book meals, view education content and watch a live video feed of their baby, which can also be cast to the in-room TV. Contactless sensors track infant heart and respiratory rates and alert staff to abnormal readings. RTLS-enabled bassinets record location and alert if a bassinet enters a restricted area, and e-paper cards show bedside information. The iWard nursing station brings rooming-in reports, maternal information, infant data, nursery CCTV, staff schedules and locations, cleaning status and evacuation information onto one view.",
+        "See also our [Automated Dispensing Cabinet application note](/solutions/application-notes/automated-medication-dispensing-cabinet)."
+      ]
+    },
+    {
+      "type": "diagram",
+      "variant": "chain",
+      "eyebrow": "System architecture",
+      "heading": "From the mother's room *to the nursing station*",
+      "nodes": [
+        {
+          "icon": "phone",
+          "title": "Room services",
+          "note": "Mothers control room settings and book services from their phone."
+        },
+        {
+          "icon": "sensor",
+          "title": "Infant monitoring",
+          "note": "Contactless sensors track heart and respiratory rates."
+        },
+        {
+          "icon": "signal",
+          "title": "Location tracking",
+          "note": "RTLS bassinets report position and restricted-area alerts."
+        },
+        {
+          "icon": "database",
+          "title": "Data platform",
+          "note": "iWard collects room, infant and staff data in one system."
+        },
+        {
+          "icon": "dashboard",
+          "title": "Nursing view",
+          "note": "Dashboards and mobile views give nurses the full picture and alerts."
+        }
+      ],
+      "footnote": "iWard components in this deployment included the Nursing Dashboard, Patient Information Terminal, Nursing Control Station and iWard Mobile."
+    },
+    {
+      "type": "bom",
+      "eyebrow": "Bill of materials",
+      "heading": "Bill of *materials*",
+      "intro": "Core iWard components used in this application. Sensors and integrations are confirmed per hospital.",
+      "rows": [
+        {
+          "partNumber": "Nursing Dashboard",
+          "role": "Ward overview",
+          "description": "Single screen with infant data, CCTV, staffing and room status"
+        },
+        {
+          "partNumber": "Patient Information Terminal",
+          "role": "Bedside",
+          "description": "In-room terminal for patient information and services"
+        },
+        {
+          "partNumber": "Nursing Control Station",
+          "role": "Workflow and alerts",
+          "description": "Central point for nursing workflow and alarm handling"
+        },
+        {
+          "partNumber": "iWard Mobile",
+          "role": "Staff on the move",
+          "description": "Ward information and alerts on mobile devices"
+        }
+      ],
+      "footnote": "Clinical workflows, data privacy and HIS integration are agreed with the hospital and its software partners. We supply and support the hardware."
+    },
+    {
+      "type": "features",
+      "heading": "What the ward *gains*",
+      "columns": "2",
+      "items": [
+        {
+          "icon": "screen",
+          "title": "Easier stays for mothers",
+          "description": "Room controls, meals, education and baby video in one place on their phone."
+        },
+        {
+          "icon": "shield",
+          "title": "Continuous infant safety",
+          "description": "Contactless vitals and RTLS bassinets alert staff when something changes."
+        },
+        {
+          "icon": "dashboard",
+          "title": "One view for nurses",
+          "description": "Infant data, CCTV, staffing and room status on a single screen."
+        },
+        {
+          "icon": "cog",
+          "title": "Smoother operations",
+          "description": "Fewer separate systems for care teams to check during a shift."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Common questions *about smart hospital wards*",
+      "items": [
+        {
+          "q": "What is a smart hospital ward?",
+          "a": [
+            "A ward where room services, patient information, monitoring devices and nursing dashboards are connected on one platform."
+          ]
+        },
+        {
+          "q": "How does contactless infant monitoring work?",
+          "a": [
+            "Sensors track heart and respiratory rates without attaching anything to the baby, and alert staff to abnormal readings."
+          ]
+        },
+        {
+          "q": "What does RTLS do in a maternity ward?",
+          "a": [
+            "Real-time location tags on bassinets show where each baby is and alert staff if a bassinet enters a restricted area."
+          ]
+        },
+        {
+          "q": "What does the nursing station see?",
+          "a": [
+            "Rooming-in reports, maternal information, live infant data, nursery CCTV, staff schedules and locations, cleaning status and evacuation information."
+          ]
+        },
+        {
+          "q": "Can it use the messaging apps common in the UAE?",
+          "a": [
+            "The original hospital used LINE for mothers' room controls. Channels for UAE deployments are agreed with the hospital and software partner."
+          ]
+        },
+        {
+          "q": "Can you supply iWard hardware in the UAE?",
+          "a": [
+            "Yes. General Tech Automation supplies and supports Advantech smart hospital hardware across the UAE."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "variant": "dark",
+      "eyebrow": "Next step",
+      "heading": "Planning a smart ward or maternity *unit?*",
+      "body": "Tell us about your wards, workflows and existing systems. We will recommend iWard hardware for your project and send a quote.",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "WhatsApp +971 50 108 2323",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20please%20send%20a%20quote%20for%20the%20Smart%20Hospital%20Ward%20application.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "order": 5,
+  "title": "Solar Hot and Cold Water Monitoring for Residential Buildings with Advantech TPC-1051WP and EKI-1242",
+  "slug": "solutions/application-notes/solar-water-monitoring-bms",
+  "cardTitle": "Solar Water Monitoring BMS",
+  "cardBlurb": "Add real-time hot and cold water monitoring to an existing solar system with Advantech HMI, a BACnet gateway and a PLC.",
+  "cardImage": "note-solar-water-monitoring-bms.jpg",
+  "sectors": [
+    "Residential Buildings",
+    "Solar Water Heating",
+    "BMS"
+  ],
+  "meta": {
+    "title": "Solar Water Monitoring BMS UAE | Advantech TPC-1051WP",
+    "description": "Add real-time hot and cold water monitoring to an existing solar system with Advantech HMI, a BACnet gateway and a PLC. Get a technical quote in the UAE."
+  },
+  "layout": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "eyebrow": "Application note · Advantech",
+      "heading": "Solar Hot and Cold Water Monitoring for Residential Buildings *with Advantech TPC-1051WP and EKI-1242*",
+      "subheading": "Residential Buildings • Solar Water Heating • Building Management System • Modbus TCP to BACnet • WebAccess/HMI • UAE",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "Inquire on WhatsApp (+971 50 108 2323)",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20I%20am%20interested%20in%20the%20Solar%20Water%20Monitoring%20BMS%20application%20note.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "heading": "In the *building*",
+      "body": [
+        "- **Legacy solar water system:** kept in place, no replacement\n- **Pumps and valves:** controlled by a Schneider PLC\n- **Protocol gap:** PLC on Modbus TCP, building systems on BACnet\n- **Operator screen:** Advantech TPC-1051WP-E3AE 10.1\" touch panel\n- **Software:** Advantech WebAccess/HMI, 300-tag licence"
+      ]
+    },
+    {
+      "type": "prose",
+      "layout": "editorial",
+      "lede": true,
+      "heading": "The *application*",
+      "body": [
+        "UAE residential buildings get some of the strongest sunshine in the world, which makes solar water heating an easy win. But a solar system nobody can see is a system nobody can tune. Without real-time hot and cold water monitoring, panels underperform, pumps run longer than needed and water is wasted.",
+        "This application note shows how a residential building in the UAE added a **building management system for water monitoring** on top of its existing solar system, using [Advantech](/brands) HMI and gateway hardware with a Schneider PLC.",
+        "**The challenge:** keep the legacy solar system, add live monitoring and control of hot and cold water use, cut water waste, give residents more control and convenience, and do it at low running cost.",
+        "A Schneider PLC controls the pumps and valves. An Advantech EKI-1242 gateway converts the PLC's Modbus TCP data to BACnet so it can sit alongside other building systems. An Advantech TPC-1051WP-E3AE touch panel running WebAccess/HMI gives the operator a live view of the water system and direct control of pumps and valves. The same Modbus to BACnet approach is used for plant-to-BMS integration in our [RO plant gateway application note](/solutions/application-notes/ro-plant-plc-to-bms-integration), and pump-side telemetry is covered in [Smart Water Grid & Pump Station Telemetry](/solutions/application-notes/smart-water-pumping-station-telemetry).",
+        "The PLC work behind a system like this is described on our [PLC programming](/plc-programming-services-uae) page."
+      ]
+    },
+    {
+      "type": "diagram",
+      "variant": "chain",
+      "eyebrow": "System architecture",
+      "heading": "From the solar loop *to one touch screen*",
+      "nodes": [
+        {
+          "icon": "pipe",
+          "title": "Field",
+          "note": "Pumps, valves and water lines on the existing solar hot water system."
+        },
+        {
+          "icon": "cpu",
+          "title": "Control",
+          "note": "A Schneider PLC runs the pumps and valves and reads their status."
+        },
+        {
+          "icon": "gateway",
+          "title": "Gateway",
+          "note": "The Advantech EKI-1242 converts Modbus TCP data to BACnet, with up to 64 Modbus client connections and dual power inputs."
+        },
+        {
+          "icon": "screen",
+          "title": "HMI",
+          "note": "The Advantech TPC-1051WP-E3AE panel runs WebAccess/HMI and shows live hot and cold water data."
+        },
+        {
+          "icon": "clipboard",
+          "title": "Operator",
+          "note": "Staff monitor use, respond to alarms and control pumps and valves from the panel, with password-protected access."
+        }
+      ],
+      "footnote": "Because the panel connects directly to automation controllers, the system needs no separate SCADA server for a single building."
+    },
+    {
+      "type": "bom",
+      "eyebrow": "Bill of materials",
+      "heading": "Bill of *materials*",
+      "intro": "Core hardware and software used in this application. Quantities and tag counts are sized per building.",
+      "rows": [
+        {
+          "partNumber": "TPC-1051WP-E3AE",
+          "role": "Operator HMI",
+          "description": "10.1\" industrial multi-touch thin client, Intel Atom E3827 1.75 GHz, 4 GB DDR3L, IP66 front, panel mount"
+        },
+        {
+          "partNumber": "EKI-1242 IBNMS",
+          "role": "Protocol gateway",
+          "description": "Modbus RTU/TCP and BACnet IP/MSTP gateway, 64 Modbus client connections, dual power, DIN-rail or wall mount"
+        },
+        {
+          "partNumber": "WebAccess/HMI (300 tags)",
+          "role": "HMI software",
+          "description": "Multi-language HMI with macros and password protection, connects directly to controllers"
+        },
+        {
+          "partNumber": "Schneider PLC",
+          "role": "Pump and valve control",
+          "description": "Controls and monitors pumps, valves and other water system components",
+          "datasheet": "Selected per site"
+        }
+      ],
+      "footnote": "PLC model, I/O count and tag licence are confirmed after a site survey of the existing solar system."
+    },
+    {
+      "type": "features",
+      "heading": "What the building *gains*",
+      "columns": "2",
+      "items": [
+        {
+          "icon": "screen",
+          "title": "Real-time water visibility",
+          "description": "Hot and cold water use is visible live on one touch panel, instead of found later on the bill."
+        },
+        {
+          "icon": "gauge",
+          "title": "Better solar performance",
+          "description": "Monitoring shows when the solar loop is underperforming, so it can be tuned."
+        },
+        {
+          "icon": "refresh",
+          "title": "Less water waste",
+          "description": "Direct control of pumps and valves cuts unnecessary running and use."
+        },
+        {
+          "icon": "cog",
+          "title": "Low running cost",
+          "description": "The legacy solar system stays, and the added hardware is reliable and low-maintenance."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Common questions *about water monitoring BMS*",
+      "items": [
+        {
+          "q": "Can this be added to an existing solar water system?",
+          "a": [
+            "Yes. In this application the legacy solar system was kept, and the PLC, gateway and HMI were added on top for monitoring and control."
+          ]
+        },
+        {
+          "q": "Do I need a SCADA server on site?",
+          "a": [
+            "Not for a single building. The TPC-1051WP panel runs WebAccess/HMI and connects directly to the PLC."
+          ]
+        },
+        {
+          "q": "Why is a Modbus to BACnet gateway needed?",
+          "a": [
+            "The PLC communicates over Modbus, while building systems commonly use BACnet. The EKI-1242 translates between them so both can share data."
+          ]
+        },
+        {
+          "q": "Can we use a PLC brand other than Schneider?",
+          "a": [
+            "Usually yes. Any PLC that speaks Modbus RTU or TCP can be connected. We confirm compatibility during the site survey."
+          ]
+        },
+        {
+          "q": "How many signals can the HMI handle?",
+          "a": [
+            "This application used a 300-tag WebAccess/HMI licence. Larger buildings can use a bigger licence."
+          ]
+        },
+        {
+          "q": "Do you install this across the UAE?",
+          "a": [
+            "Yes. General Tech Automation designs, builds and commissions PLC, HMI and BMS systems in Dubai, Sharjah, Abu Dhabi and the Northern Emirates, with [AMC support](/amc-services-panels-vfd-ups-servo-drives-uae)."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "variant": "dark",
+      "eyebrow": "Next step",
+      "heading": "Get live water monitoring *for your building*",
+      "body": "Send us details of your solar system, pumps and any existing controls. Our engineers will recommend a monitoring and control design and send a technical quote.",
+      "actions": [
+        {
+          "label": "Request a technical quote",
+          "url": "/contact_us",
+          "appearance": "primary"
+        },
+        {
+          "label": "WhatsApp +971 50 108 2323",
+          "url": "https://wa.me/971501082323?text=Hello%20General%20Tech%2C%20please%20send%20a%20quote%20for%20the%20Solar%20Water%20Monitoring%20BMS%20application.",
+          "appearance": "secondary",
+          "newTab": true
+        }
+      ]
+    }
+  ]
+}
