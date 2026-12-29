@@ -174,6 +174,12 @@ same code builds for both hosts.
 aws amplifygen3 deploy --app generaltech-auto --env preview --filter apps/web --config amplify.jsonc
 ```
 
+`--env production` is the version the domain will use (`generaltech-auto.amplify.app`
+and `generaltech-auto-admin.amplify.app`); `--env preview` is the test copy. Only the
+website app gets the domain. It passes `/admin`, `/api` and `/_next` to the CMS app, so
+the live CMS has `FRONTEND_URL` and `NEXT_PUBLIC_SERVER_URL` set to
+`https://www.generaltechautomation.ae`: sign in there, not on its amplify.app address.
+
 Website variables (`aws amplifygen3 var set`, then deploy again):
 
 - `PAYLOAD_URL` — the CMS's address. Pages read it, and `/admin`, `/api` and

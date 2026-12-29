@@ -1,3 +1,4 @@
+import { PUBLIC_SITE_URL } from 'astro:env/client'
 import { PAYLOAD_API_KEY, PAYLOAD_URL } from 'astro:env/server'
 
 import { correctSlugs, storedSlug } from './slug-corrections'
@@ -86,17 +87,18 @@ let brokenUntil = 0
 
 /**
  * A CMS that keeps its uploads behind itself (S3, on AWS) returns media as
- * absolute addresses on its own hostname. Pages use the same file through this
+ * absolute addresses on its own hostname, or on this site's once the CMS is told
+ * that editors reach it there. Pages use the same file through this
  * site's /api proxy instead, so they never name the CMS's address and keep
  * working when it changes. A local CMS has no proxy in front of it and is left
  * alone, and Vercel Blob addresses never match.
  */
 const CMS_MEDIA = /^https:\/\//.test(PAYLOAD_URL)
-  ? `${PAYLOAD_URL.replace(/\/+$/, '')}/api/media/`
-  : null
+  ? [PAYLOAD_URL.replace(/\/+$/, ''), PUBLIC_SITE_URL.replace(/\/+$/, '')].map((origin) => `${origin}/api/media/`)
+  : []
 
 const parse = <T>(body: string): T =>
-  JSON.parse(correctSlugs(CMS_MEDIA ? body.replaceAll(CMS_MEDIA, '/api/media/') : body)) as T
+  JSON.parse(correctSlugs(CMS_MEDIA.reduce((text, address) => text.replaceAll(address, '/api/media/'), body))) as T
 
 const request = async <T>(path: string, draft = false, retried = false): Promise<T> => {
   const url = `${PAYLOAD_URL}/api${path}`

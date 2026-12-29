@@ -23,7 +23,7 @@ const amplifyRoutes = {
       for (const pattern of ['/admin/[...path]', '/api/[...path]', '/_next/[...path]']) {
         injectRoute({ pattern, entrypoint, prerender: false })
       }
-      addMiddleware({ entrypoint: new URL('./src/lib/amplify/noindex.ts', import.meta.url), order: 'pre' })
+      addMiddleware({ entrypoint: new URL('./src/lib/amplify/host.ts', import.meta.url), order: 'pre' })
     },
     // The adapter lists its route for static files after the pages' own
     // catch-all, `[...slug]`, which then answers 404 for everything in public/.
@@ -77,6 +77,19 @@ export default defineConfig({
   // runs, so the adapter is chosen rather than swapped.
   adapter: process.env.VERCEL ? vercel() : amplify ? amplify() : node({ mode: 'standalone' }),
   integrations: onAmplify ? [amplifyRoutes] : [],
+
+  // On Amplify Astro has to be told which addresses it answers for. Otherwise it
+  // takes every request for "localhost" and its cross-site check then refuses
+  // picture uploads sent from the admin panel.
+  ...(onAmplify
+    ? {
+        security: {
+          allowedDomains: ['www.generaltechautomation.ae', 'generaltechautomation.ae', '**.amplify.app'].map(
+            (hostname) => ({ hostname, protocol: 'https' }),
+          ),
+        },
+      }
+    : {}),
 
   env: {
     schema: {

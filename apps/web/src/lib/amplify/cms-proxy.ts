@@ -29,6 +29,9 @@ const DROP_RESPONSE = new Set([
   'content-encoding',
   'content-length',
   'set-cookie',
+  // The CMS always answers from an amplify.app address and marks itself noindex.
+  // That must not reach pictures on the live domain; ./host.ts decides instead.
+  'x-robots-tag',
 ])
 
 export const ALL: APIRoute = async ({ request, url, rewrite }) => {

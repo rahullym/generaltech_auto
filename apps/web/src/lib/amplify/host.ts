@@ -1,10 +1,22 @@
-/** AWS Amplify only: keeps the *.amplify.app test address out of search engines. */
+/**
+ * AWS Amplify only.
+ *
+ * - One address per site: the domain without "www" redirects to the one with it,
+ *   as Vercel's domain settings do.
+ * - Keeps the *.amplify.app test address out of search engines.
+ */
 import { defineMiddleware } from 'astro:middleware'
 
-export const onRequest = defineMiddleware(async ({ request, url }, next) => {
+export const onRequest = defineMiddleware(async ({ url }, next) => {
+  if (url.hostname === 'generaltechautomation.ae') {
+    return new Response(null, {
+      status: 308,
+      headers: { Location: `https://www.generaltechautomation.ae${url.pathname}${url.search}` },
+    })
+  }
+
   const response = await next()
-  const hosts = [url.hostname, request.headers.get('x-forwarded-host'), request.headers.get('host')]
-  if (!hosts.some((host) => host?.split(':')[0]?.endsWith('.amplify.app'))) return response
+  if (!url.hostname.endsWith('.amplify.app')) return response
 
   const headers = new Headers(response.headers)
   headers.set('X-Robots-Tag', 'noindex, nofollow')
