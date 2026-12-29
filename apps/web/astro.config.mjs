@@ -78,9 +78,8 @@ export default defineConfig({
   adapter: process.env.VERCEL ? vercel() : amplify ? amplify() : node({ mode: 'standalone' }),
   integrations: onAmplify ? [amplifyRoutes] : [],
 
-  // On Amplify Astro has to be told which addresses it answers for. Otherwise it
-  // takes every request for "localhost" and its cross-site check then refuses
-  // picture uploads sent from the admin panel.
+  // On Amplify, name the addresses the site answers for, so that Astro.url (used by
+  // src/lib/amplify/ and the cross-site form check) is the visitor's address.
   ...(onAmplify
     ? {
         security: {
